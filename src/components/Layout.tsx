@@ -16,7 +16,10 @@ export function Layout() {
   const { lang, setLang } = useLang()
   const { pathname } = useLocation()
 
-  useEffect(() => window.scrollTo(0, 0), [pathname])
+  // Braces matter: newer browsers make scrollTo() return a Promise, which React would treat as a cleanup function.
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
 
   return (
     <div className="shell">

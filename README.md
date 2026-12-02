@@ -16,13 +16,14 @@ App complementaria no oficial para **Las Mansiones de la Locura – Segunda Edic
 
 ## Development / Desarrollo
 
-Stack: Vite + React + TypeScript, i18next (EN/ES), vite-plugin-pwa (offline web app), Capacitor (Android APK).
+Package manager: **pnpm**. Stack: Vite + React + TypeScript, i18next (EN/ES), vite-plugin-pwa (offline web app), Capacitor (Android APK).
 
 ```bash
-npm install
-npm run dev          # web dev server (also reachable from your phone on the LAN)
-npm run build        # production web build in dist/ (installable PWA)
-npm run lint
+pnpm install
+pnpm dev             # web dev server (also reachable from your phone on the LAN)
+pnpm build           # production web build in dist/ (installable PWA)
+pnpm lint
+pnpm test            # Playwright smoke tests (ES + EN) using the installed Google Chrome
 ```
 
 ### Android APK
@@ -31,7 +32,7 @@ Needs JDK 21 and the Android SDK.
 
 ```bash
 export JAVA_HOME=~/.local/jdk-21 ANDROID_HOME=~/Android/Sdk
-npm run android:apk  # → android/app/build/outputs/apk/debug/app-debug.apk
+pnpm android:apk     # → android/app/build/outputs/apk/debug/app-debug.apk
 ```
 
 ### Data / Datos

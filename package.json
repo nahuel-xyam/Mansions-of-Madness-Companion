@@ -9,8 +9,9 @@
     "lint": "oxlint",
     "preview": "vite preview --host",
     "icons": "pwa-assets-generator && capacitor-assets generate --android --assetPath resources",
-    "android:sync": "npm run build && cap sync android",
-    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug"
+    "android:sync": "pnpm build && cap sync android",
+    "android:apk": "pnpm android:sync && cd android && ./gradlew assembleDebug",
+    "test": "playwright test"
   },
   "dependencies": {
     "@capacitor/android": "^9.0.0",
@@ -24,6 +25,7 @@
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^9.0.0",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",

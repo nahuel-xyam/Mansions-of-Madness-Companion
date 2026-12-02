@@ -1,0 +1,90 @@
+import { expect, test, type Page } from '@playwright/test'
+
+// Fail any test on uncaught exceptions or console errors (a blank screen usually shows up only here).
+test.beforeEach(async ({ page }) => {
+  const problems: string[] = []
+  page.on('pageerror', (err) => problems.push(`pageerror: ${err.message}`))
+  page.on('console', (msg) => {
+    if (msg.type() === 'error') problems.push(`console: ${msg.text()}`)
+  })
+  ;(page as Page & { problems: string[] }).problems = problems
+})
+
+test.afterEach(async ({ page }) => {
+  expect((page as Page & { problems: string[] }).problems).toEqual([])
+})
+
+const isEs = (locale?: string) => locale?.startsWith('es')
+
+test('home renders in the browser language', async ({ page }, info) => {
+  await page.goto('./')
+  const es = isEs(info.project.use.locale)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(es ? /Mansiones de la Locura/ : /Mansions of Madness/)
+  await expect(page.locator('.tile')).toHaveCount(4)
+})
+
+test('navigates through every section via the bottom nav', async ({ page }, info) => {
+  const es = isEs(info.project.use.locale)
+  await page.goto('./')
+  const nav = page.locator('.bottomnav')
+  const steps = es
+    ? [['Reglas', 'Reglas'], ['Monstruos', 'Monstruos'], ['Investigadores', 'Investigadores'], ['Dados', 'Probabilidad de tirada'], ['Inicio', null]]
+    : [['Rules', 'Rules'], ['Monsters', 'Monsters'], ['Investigators', 'Investigators'], ['Dice', 'Test odds'], ['Home', null]]
+  for (const [link, heading] of steps) {
+    await nav.getByRole('link', { name: link! }).click()
+    if (heading) await expect(page.getByRole('heading', { level: 2 })).toHaveText(heading)
+    else await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  }
+})
+
+test('rules search works across languages and opens a detail page', async ({ page }) => {
+  await page.goto('./#/rules')
+  await page.getByRole('searchbox').fill('evade')
+  // In Spanish mode the English term still finds the rule (titles are searched in both languages)
+  const row = page.locator('.rule-row', { hasText: /Evade Check|Tirada de Evasión/ })
+  await expect(row).toHaveCount(1)
+  await row.click()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText(/Evade Check|Tirada de Evasión/)
+  // Related rule links navigate too
+  await page.locator('.related .chip').first().click()
+  await expect(page).toHaveURL(/#\/rules\/(?!evade-check)/)
+})
+
+test('monsters: sort, trait filter and expanding a row', async ({ page }) => {
+  await page.goto('./#/monsters')
+  await expect(page.locator('.monster')).toHaveCount(40)
+  await page.locator('.chips').nth(1).locator('.chip').nth(3).click() // phasing
+  const phasing = await page.locator('.monster').count()
+  expect(phasing).toBeGreaterThan(0)
+  expect(phasing).toBeLessThan(40)
+  await page.locator('.monster-row').first().click()
+  await expect(page.locator('.monster-detail')).toBeVisible()
+})
+
+test('investigator detail shows stats and ability', async ({ page }) => {
+  await page.goto('./#/investigators')
+  await expect(page.locator('.inv-row')).toHaveCount(40)
+  await page.locator('.inv-row', { hasText: 'Ashcan' }).click()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText('"Ashcan" Pete')
+  await expect(page.locator('.skills > div')).toHaveCount(6)
+})
+
+test('dice odds react to steppers', async ({ page }) => {
+  await page.goto('./#/dice')
+  const first = page.locator('.odds-p').first()
+  const before = await first.textContent()
+  await page.locator('.stepper').nth(1).getByRole('button', { name: '+' }).click()
+  await expect(first).not.toHaveText(before!)
+})
+
+test('language toggle and collection persist after reload', async ({ page }) => {
+  await page.goto('./#/settings')
+  await page.getByRole('button', { name: 'English' }).click()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText('Settings')
+  await page.locator('.toggle', { hasText: 'Recurring Nightmares' }).locator('input').uncheck()
+  await page.reload()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText('Settings')
+  await expect(page.locator('.toggle', { hasText: 'Recurring Nightmares' }).locator('input')).not.toBeChecked()
+  await page.goto('./#/monsters')
+  await expect(page.getByText('Shoggoth')).toHaveCount(0)
+})
