@@ -1,9 +1,16 @@
 # Source material (copyrighted FFG/Asmodee PDFs, 85 MB) — kept locally only
 files/
 
+# Official FFG art cropped from files/ by scripts/extract_official_art.py — personal use only
+src/assets/official/
+
 node_modules/
 dist/
 dev-dist/
+dist-ssr/
+*.local
+.idea
+*.sw?
 .vite/
 *.log
 .env

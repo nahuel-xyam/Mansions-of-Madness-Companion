@@ -1,0 +1,970 @@
+[
+  {
+    "id": "ashcan-pete",
+    "name": "\"Ashcan\" Pete",
+    "title": {
+      "en": "The Drifter",
+      "es": "El Vagabundo"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 4,
+      "agility": 4,
+      "observation": 4,
+      "lore": 3,
+      "influence": 2,
+      "will": 4
+    },
+    "ability": {
+      "en": "You begin the game with the Duke Unique Item.",
+      "es": "Empiezas la partida con el Objeto único Duke."
+    },
+    "expansion": "rn",
+    "esVerified": false
+  },
+  {
+    "id": "agatha-crane",
+    "name": "Agatha Crane",
+    "title": {
+      "en": "The Parapsychologist",
+      "es": "La Parapsicóloga"
+    },
+    "health": 5,
+    "sanity": 9,
+    "stats": {
+      "strength": 2,
+      "agility": 3,
+      "observation": 4,
+      "lore": 5,
+      "influence": 3,
+      "will": 4
+    },
+    "ability": {
+      "en": "After you resolve a Horror check, gain 1 Clue.",
+      "es": "Después de resolver una tirada de Horror, gana 1 Pista."
+    },
+    "expansion": "core",
+    "esVerified": false
+  },
+  {
+    "id": "agnes-baker",
+    "name": "Agnes Baker",
+    "title": {
+      "en": "The Waitress",
+      "es": "La Camarera"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 2,
+      "agility": 3,
+      "observation": 4,
+      "lore": 5,
+      "influence": 4,
+      "will": 3
+    },
+    "ability": {
+      "en": "You begin the game with the Storm of Spirits Spell.",
+      "es": "Empiezas la partida con el Hechizo Tormenta de Espíritus."
+    },
+    "expansion": "hj",
+    "esVerified": false
+  },
+  {
+    "id": "akachi-onyele",
+    "name": "Akachi Onyele",
+    "title": {
+      "en": "The Shaman",
+      "es": "La Chamana"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 2,
+      "observation": 4,
+      "lore": 4,
+      "influence": 3,
+      "will": 5
+    },
+    "ability": {
+      "en": "Effects cannot cause you to discard Clues unless you choose to.",
+      "es": "Los efectos no pueden hacerte descartar Pistas a menos que tú lo elijas."
+    },
+    "expansion": "btt",
+    "esVerified": false
+  },
+  {
+    "id": "amanda-sharpe",
+    "name": "Amanda Sharpe",
+    "title": {
+      "en": "The Student",
+      "es": "La Estudiante"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 4,
+      "lore": 4,
+      "influence": 3,
+      "will": 4
+    },
+    "ability": {
+      "en": "You may perform two additional puzzle steps while attempting a puzzle.",
+      "es": "Puedes realizar dos pasos de rompecabezas adicionales al intentar resolver un rompecabezas."
+    },
+    "expansion": "sm",
+    "esVerified": false,
+    "origin": "cotw"
+  },
+  {
+    "id": "bob-jenkins",
+    "name": "Bob Jenkins",
+    "title": {
+      "en": "The Salesman",
+      "es": "El Vendedor"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 4,
+      "lore": 2,
+      "influence": 5,
+      "will": 4
+    },
+    "ability": {
+      "en": "Once per round, when you spend an action to interact with a Person, you may flip 1 Horror facedown or discard 1 facedown Horror.",
+      "es": "Una vez por ronda, cuando gastes una acción para interactuar con un Personaje, puedes poner boca abajo 1 carta de Horror o descartar 1 carta de Horror boca abajo."
+    },
+    "expansion": "sm",
+    "esVerified": false,
+    "origin": "cotw"
+  },
+  {
+    "id": "carolyn-fern",
+    "name": "Carolyn Fern",
+    "title": {
+      "en": "The Psychologist",
+      "es": "La Psicóloga"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 2,
+      "observation": 4,
+      "lore": 3,
+      "influence": 4,
+      "will": 5
+    },
+    "ability": {
+      "en": "Action: You or another Investigator within range flip 1 Horror facedown or discard 1 facedown Horror.",
+      "es": "Acción: Tú u otro investigador dentro de tu alcance pone boca abajo 1 carta de Horror o descarta 1 carta de Horror boca abajo."
+    },
+    "expansion": "sm",
+    "esVerified": false,
+    "origin": "fa"
+  },
+  {
+    "id": "carson-sinclair",
+    "name": "Carson Sinclair",
+    "title": {
+      "en": "The Butler",
+      "es": "El Mayordomo"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 3,
+      "agility": 2,
+      "observation": 5,
+      "lore": 4,
+      "influence": 4,
+      "will": 3
+    },
+    "ability": {
+      "en": "Action: Another Investigator within range may perform 1 action. Activate this ability only once per round.",
+      "es": "Acción: Otro investigador dentro de tu alcance puede realizar 1 acción. Activa esta capacidad solo una vez por ronda."
+    },
+    "expansion": "core",
+    "esVerified": false
+  },
+  {
+    "id": "charlie-kane",
+    "name": "Charlie Kane",
+    "title": {
+      "en": "The Politician",
+      "es": "El Político"
+    },
+    "health": 5,
+    "sanity": 9,
+    "stats": {
+      "strength": 3,
+      "agility": 2,
+      "observation": 4,
+      "lore": 3,
+      "influence": 5,
+      "will": 4
+    },
+    "ability": {
+      "en": "While within range of a Person, you may convert a Magnifying Glass to an Elder Sign. Activate this ability only once per test.",
+      "es": "Mientras estés al alcance de un Personaje, puedes convertir una Investigación en un Éxito. Activa esta capacidad solo una vez por tirada."
+    },
+    "expansion": "sot",
+    "esVerified": false
+  },
+  {
+    "id": "daniela-reyes",
+    "name": "Daniela Reyes",
+    "title": {
+      "en": "The Mechanic",
+      "es": "La Mecánica"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 5,
+      "agility": 4,
+      "observation": 3,
+      "lore": 3,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "When a puzzle is solved, you may either gain 2 Clues or discard 1 Horror.",
+      "es": "Cuando se resuelve un rompecabezas, puedes ganar 2 Pistas o descartar 1 carta de Horror."
+    },
+    "expansion": "pots",
+    "esVerified": false
+  },
+  {
+    "id": "darrell-simmons",
+    "name": "Darrell Simmons",
+    "title": {
+      "en": "The Photographer",
+      "es": "El Fotógrafo"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 3,
+      "agility": 4,
+      "observation": 5,
+      "lore": 3,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "Once per round, if you would gain a Clue, you may become Focused instead.",
+      "es": "Una vez por ronda, si fueras a ganar una Pista, puedes adquirir el estado Concentrado en su lugar."
+    },
+    "expansion": "sm",
+    "esVerified": false,
+    "origin": "fa"
+  },
+  {
+    "id": "dexter-drake",
+    "name": "Dexter Drake",
+    "title": {
+      "en": "The Magician",
+      "es": "El Mago"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 3,
+      "lore": 5,
+      "influence": 4,
+      "will": 3
+    },
+    "ability": {
+      "en": "Once per round, when you gain a Spell, become Focused.",
+      "es": "Una vez por ronda, cuando ganes un Hechizo, adquieres el estado Concentrado."
+    },
+    "expansion": "sm",
+    "esVerified": false,
+    "origin": "fa"
+  },
+  {
+    "id": "diana-stanley",
+    "name": "Diana Stanley",
+    "title": {
+      "en": "The Redeemed Cultist",
+      "es": "La Sectaria Redimida"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 3,
+      "agility": 4,
+      "observation": 4,
+      "lore": 5,
+      "influence": 3,
+      "will": 2
+    },
+    "ability": {
+      "en": "If you would suffer 2 or more Horror, suffer 1 fewer Horror instead.",
+      "es": "Si fueras a sufrir 2 o más de Horror, sufres 1 de Horror menos."
+    },
+    "expansion": "soa",
+    "esVerified": false
+  },
+  {
+    "id": "father-mateo",
+    "name": "Father Mateo",
+    "title": {
+      "en": "The Priest",
+      "es": "El Sacerdote"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 2,
+      "lore": 4,
+      "influence": 4,
+      "will": 5
+    },
+    "ability": {
+      "en": "Action: Another Investigator within range becomes Focused. Activate this ability only once per round.",
+      "es": "Acción: Otro investigador dentro de tu alcance adquiere el estado Concentrado. Activa esta capacidad solo una vez por ronda."
+    },
+    "expansion": "core",
+    "esVerified": false
+  },
+  {
+    "id": "finn-edwards",
+    "name": "Finn Edwards",
+    "title": {
+      "en": "The Bootlegger",
+      "es": "El Contrabandista"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 4,
+      "lore": 3,
+      "influence": 4,
+      "will": 4
+    },
+    "ability": {
+      "en": "Once per round, you may move 1 space before or after performing a Search action.",
+      "es": "Una vez por ronda, puedes moverte 1 espacio antes o después de realizar una acción de búsqueda."
+    },
+    "expansion": "soa",
+    "esVerified": false
+  },
+  {
+    "id": "gloria-goldberg",
+    "name": "Gloria Goldberg",
+    "title": {
+      "en": "The Author",
+      "es": "La Escritora"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 2,
+      "agility": 3,
+      "observation": 4,
+      "lore": 4,
+      "influence": 4,
+      "will": 4
+    },
+    "ability": {
+      "en": "At the start of your turn, if you have no Clues, gain 1 Clue.",
+      "es": "Al comienzo de tu turno, si no tienes Pistas, gana 1 Pista."
+    },
+    "expansion": "rn",
+    "esVerified": false
+  },
+  {
+    "id": "harvey-walters",
+    "name": "Harvey Walters",
+    "title": {
+      "en": "The Professor",
+      "es": "El Profesor"
+    },
+    "health": 5,
+    "sanity": 9,
+    "stats": {
+      "strength": 3,
+      "agility": 2,
+      "observation": 4,
+      "lore": 4,
+      "influence": 4,
+      "will": 4
+    },
+    "ability": {
+      "en": "Action: Another Investigator within range gains 1 Clue. Activate this ability only once per round.",
+      "es": "Acción: Otro investigador dentro de tu alcance gana 1 Pista. Activa esta capacidad solo una vez por ronda."
+    },
+    "expansion": "rn",
+    "esVerified": false
+  },
+  {
+    "id": "jenny-barnes",
+    "name": "Jenny Barnes",
+    "title": {
+      "en": "The Dilettante",
+      "es": "La Diletante"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 3,
+      "agility": 4,
+      "observation": 3,
+      "lore": 3,
+      "influence": 5,
+      "will": 3
+    },
+    "ability": {
+      "en": "Action: If you have no Clues, gain 2 Clues and discard 1 Horror.",
+      "es": "Acción: Si no tienes Pistas, gana 2 Pistas y descarta 1 carta de Horror."
+    },
+    "expansion": "rn",
+    "esVerified": false
+  },
+  {
+    "id": "jim-culvert",
+    "name": "Jim Culvert",
+    "title": {
+      "en": "The Musician",
+      "es": "El Músico"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 3,
+      "lore": 4,
+      "influence": 4,
+      "will": 4
+    },
+    "ability": {
+      "en": "You begin the game with the Golden Trumpet Unique Item.",
+      "es": "Empiezas la partida con el Objeto único Trompeta Dorada."
+    },
+    "expansion": "hj",
+    "esVerified": false
+  },
+  {
+    "id": "joe-diamond",
+    "name": "Joe Diamond",
+    "title": {
+      "en": "The Private Eye",
+      "es": "El Detective Privado"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 4,
+      "agility": 5,
+      "observation": 3,
+      "lore": 3,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "If you spend a Clue to convert a Magnifying Glass to an Elder Sign, you may convert up to two Magnifying Glasses to Elder Signs instead.",
+      "es": "Si gastas una Pista para convertir una Investigación en un Éxito, puedes convertir hasta dos Investigaciones en Éxitos."
+    },
+    "expansion": "rn",
+    "esVerified": false
+  },
+  {
+    "id": "kate-winthrop",
+    "name": "Kate Winthrop",
+    "title": {
+      "en": "The Scientist",
+      "es": "La Científica"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 5,
+      "lore": 4,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "You begin the game with the Flux Stabilizer Unique Item.",
+      "es": "Empiezas la partida con el Objeto único Estabilizador de Flujo."
+    },
+    "expansion": "rn",
+    "esVerified": false
+  },
+  {
+    "id": "leo-anderson",
+    "name": "Leo Anderson",
+    "title": {
+      "en": "The Expedition Leader",
+      "es": "El Jefe de Expedición"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 4,
+      "agility": 4,
+      "observation": 4,
+      "lore": 2,
+      "influence": 3,
+      "will": 4
+    },
+    "ability": {
+      "en": "Once per round, when you perform a Move action, another Investigator may Move 1 space.",
+      "es": "Una vez por ronda, cuando realices una acción de movimiento, otro investigador puede moverse 1 espacio."
+    },
+    "expansion": "pots",
+    "esVerified": false
+  },
+  {
+    "id": "lily-chen",
+    "name": "Lily Chen",
+    "title": {
+      "en": "The Martial Artist",
+      "es": "La Artista Marcial"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 4,
+      "agility": 4,
+      "observation": 3,
+      "lore": 3,
+      "influence": 3,
+      "will": 4
+    },
+    "ability": {
+      "en": "While you are attacking unarmed, if a Monster would suffer 1 or more damage, it suffers 2 additional damage.",
+      "es": "Mientras ataques desarmada, si un monstruo fuera a sufrir 1 o más de Daño, sufre 2 de Daño adicionales."
+    },
+    "expansion": "sot",
+    "esVerified": false
+  },
+  {
+    "id": "mandy-thompson",
+    "name": "Mandy Thompson",
+    "title": {
+      "en": "The Researcher",
+      "es": "La Investigadora"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 2,
+      "agility": 3,
+      "observation": 5,
+      "lore": 4,
+      "influence": 4,
+      "will": 3
+    },
+    "ability": {
+      "en": "Once per round, when you gain a Clue, gain 1 additional Clue.",
+      "es": "Una vez por ronda, cuando ganes una Pista, gana 1 Pista adicional."
+    },
+    "expansion": "sm",
+    "esVerified": false,
+    "origin": "cotw"
+  },
+  {
+    "id": "marie-lambeau",
+    "name": "Marie Lambeau",
+    "title": {
+      "en": "The Entertainer",
+      "es": "La Artista"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 4,
+      "observation": 2,
+      "lore": 4,
+      "influence": 5,
+      "will": 3
+    },
+    "ability": {
+      "en": "At the start of your turn, you may cast a Spell without spending an action.",
+      "es": "Al comienzo de tu turno, puedes lanzar un Hechizo sin gastar una acción."
+    },
+    "expansion": "soa",
+    "esVerified": false
+  },
+  {
+    "id": "michael-mcglen",
+    "name": "Michael McGlen",
+    "title": {
+      "en": "The Gangster",
+      "es": "El Gánster"
+    },
+    "health": 9,
+    "sanity": 5,
+    "stats": {
+      "strength": 5,
+      "agility": 3,
+      "observation": 4,
+      "lore": 2,
+      "influence": 3,
+      "will": 4
+    },
+    "ability": {
+      "en": "Whenever a monster is defeated, become Focused.",
+      "es": "Cada vez que un monstruo sea derrotado, adquieres el estado Concentrado."
+    },
+    "expansion": "rn",
+    "esVerified": false
+  },
+  {
+    "id": "minh-thi-phan",
+    "name": "Minh Thi Phan",
+    "title": {
+      "en": "The Secretary",
+      "es": "La Secretaria"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 3,
+      "agility": 4,
+      "observation": 4,
+      "lore": 3,
+      "influence": 4,
+      "will": 3
+    },
+    "ability": {
+      "en": "Once per round, you or another Investigator within range may reroll 1 die while resolving a test.",
+      "es": "Una vez por ronda, tú u otro investigador dentro de tu alcance puede volver a tirar 1 dado al resolver una tirada."
+    },
+    "expansion": "core",
+    "esVerified": false
+  },
+  {
+    "id": "monterey-jack",
+    "name": "Monterey Jack",
+    "title": {
+      "en": "The Archaeologist",
+      "es": "El Arqueólogo"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 5,
+      "agility": 3,
+      "observation": 4,
+      "lore": 3,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "Other Investigators in your space do not need to evade Monsters.",
+      "es": "Los demás investigadores en tu espacio no necesitan evitar a los monstruos."
+    },
+    "expansion": "sm",
+    "esVerified": false,
+    "origin": "cotw"
+  },
+  {
+    "id": "norman-withers",
+    "name": "Norman Withers",
+    "title": {
+      "en": "The Astronomer",
+      "es": "El Astrónomo"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 4,
+      "lore": 4,
+      "influence": 2,
+      "will": 5
+    },
+    "ability": {
+      "en": "Action: If you are in an outdoor space, gain 2 Clues or discard 1 Horror. Activate this ability only once per round.",
+      "es": "Acción: Si estás en un espacio exterior, gana 2 Pistas o descarta 1 carta de Horror. Activa esta capacidad solo una vez por ronda."
+    },
+    "expansion": "pots",
+    "esVerified": false
+  },
+  {
+    "id": "preston-fairmont",
+    "name": "Preston Fairmont",
+    "title": {
+      "en": "The Millionaire",
+      "es": "El Millonario"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 4,
+      "agility": 4,
+      "observation": 3,
+      "lore": 2,
+      "influence": 5,
+      "will": 3
+    },
+    "ability": {
+      "en": "Once per round, when you gain an Item, you may flip 1 Horror facedown or discard 1 facedown Horror.",
+      "es": "Una vez por ronda, cuando ganes un Objeto, puedes poner boca abajo 1 carta de Horror o descartar 1 carta de Horror boca abajo."
+    },
+    "expansion": "core",
+    "esVerified": false
+  },
+  {
+    "id": "rita-young",
+    "name": "Rita Young",
+    "title": {
+      "en": "The Athlete",
+      "es": "La Atleta"
+    },
+    "health": 9,
+    "sanity": 5,
+    "stats": {
+      "strength": 5,
+      "agility": 4,
+      "observation": 3,
+      "lore": 3,
+      "influence": 2,
+      "will": 4
+    },
+    "ability": {
+      "en": "You may move 1 additional space as part of a Move action.",
+      "es": "Puedes moverte 1 espacio adicional como parte de una acción de movimiento."
+    },
+    "expansion": "core",
+    "esVerified": false
+  },
+  {
+    "id": "silas-marsh",
+    "name": "Silas Marsh",
+    "title": {
+      "en": "The Sailor",
+      "es": "El Marinero"
+    },
+    "health": 9,
+    "sanity": 5,
+    "stats": {
+      "strength": 4,
+      "agility": 5,
+      "observation": 4,
+      "lore": 2,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "Once per round, you may flip 1 Horror faceup to reroll one or all of your dice while resolving a test.",
+      "es": "Una vez por ronda, puedes poner boca arriba 1 carta de Horror para volver a tirar uno o todos tus dados al resolver una tirada."
+    },
+    "expansion": "hj",
+    "esVerified": false
+  },
+  {
+    "id": "sister-mary",
+    "name": "Sister Mary",
+    "title": {
+      "en": "The Nun",
+      "es": "La Monja"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 3,
+      "observation": 3,
+      "lore": 4,
+      "influence": 3,
+      "will": 5
+    },
+    "ability": {
+      "en": "Once per round, another Investigator within range may convert a Magnifying Glass to an Elder Sign while resolving a test.",
+      "es": "Una vez por ronda, otro investigador dentro de tu alcance puede convertir una Investigación en un Éxito al resolver una tirada."
+    },
+    "expansion": "rn",
+    "esVerified": false
+  },
+  {
+    "id": "tommy-muldoon",
+    "name": "Tommy Muldoon",
+    "title": {
+      "en": "The Rookie Cop",
+      "es": "El Policía Novato"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 4,
+      "agility": 4,
+      "observation": 4,
+      "lore": 2,
+      "influence": 4,
+      "will": 3
+    },
+    "ability": {
+      "en": "You begin the game with the Becky Unique Item.",
+      "es": "Empiezas la partida con el Objeto único Becky."
+    },
+    "expansion": "soa",
+    "esVerified": false
+  },
+  {
+    "id": "trish-scarborough",
+    "name": "Trish Scarborough",
+    "title": {
+      "en": "The Spy",
+      "es": "La Espía"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 4,
+      "agility": 4,
+      "observation": 5,
+      "lore": 2,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "Once per round, you may convert up to two Magnifying Glasses to Elder Signs while performing a Search action.",
+      "es": "Una vez por ronda, puedes convertir hasta dos Investigaciones en Éxitos al realizar una acción de búsqueda."
+    },
+    "expansion": "hj",
+    "esVerified": false
+  },
+  {
+    "id": "ursula-downs",
+    "name": "Ursula Downs",
+    "title": {
+      "en": "The Explorer",
+      "es": "La Exploradora"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 3,
+      "agility": 4,
+      "observation": 4,
+      "lore": 4,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "Once per round, you may move 1 space before or after performing an Explore action or resolving the effects of a Sight token.",
+      "es": "Una vez por ronda, puedes moverte 1 espacio antes o después de realizar una acción de exploración o de resolver los efectos de una ficha de Vistazo."
+    },
+    "expansion": "pots",
+    "esVerified": false
+  },
+  {
+    "id": "vincent-lee",
+    "name": "Vincent Lee",
+    "title": {
+      "en": "The Doctor",
+      "es": "El Doctor"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 4,
+      "agility": 2,
+      "observation": 4,
+      "lore": 3,
+      "influence": 4,
+      "will": 4
+    },
+    "ability": {
+      "en": "Action: You or another Investigator within range flip 1 Damage facedown or discard 1 facedown Damage.",
+      "es": "Acción: Tú u otro investigador dentro de tu alcance pone boca abajo 1 carta de Daño o descarta 1 carta de Daño boca abajo."
+    },
+    "expansion": "sm",
+    "esVerified": false,
+    "origin": "fa"
+  },
+  {
+    "id": "wendy-adams",
+    "name": "Wendy Adams",
+    "title": {
+      "en": "The Urchin",
+      "es": "La Pilluela"
+    },
+    "health": 6,
+    "sanity": 8,
+    "stats": {
+      "strength": 3,
+      "agility": 5,
+      "observation": 4,
+      "lore": 3,
+      "influence": 3,
+      "will": 3
+    },
+    "ability": {
+      "en": "You cannot become Stunned or Restrained.",
+      "es": "No puedes adquirir los estados Aturdido ni Inmovilizado."
+    },
+    "expansion": "core",
+    "esVerified": false
+  },
+  {
+    "id": "william-yorick",
+    "name": "William Yorick",
+    "title": {
+      "en": "The Gravedigger",
+      "es": "El Sepulturero"
+    },
+    "health": 7,
+    "sanity": 7,
+    "stats": {
+      "strength": 4,
+      "agility": 3,
+      "observation": 4,
+      "lore": 3,
+      "influence": 3,
+      "will": 4
+    },
+    "ability": {
+      "en": "Whenever a Monster is defeated, gain 1 Clue.",
+      "es": "Cada vez que un monstruo sea derrotado, gana 1 Pista."
+    },
+    "expansion": "core",
+    "esVerified": false
+  },
+  {
+    "id": "wilson-richards",
+    "name": "Wilson Richards",
+    "title": {
+      "en": "The Handyman",
+      "es": "El Manitas"
+    },
+    "health": 8,
+    "sanity": 6,
+    "stats": {
+      "strength": 5,
+      "agility": 4,
+      "observation": 3,
+      "lore": 2,
+      "influence": 4,
+      "will": 3
+    },
+    "ability": {
+      "en": "After you resolve a Horror check, become Focused.",
+      "es": "Después de resolver una tirada de Horror, adquieres el estado Concentrado."
+    },
+    "expansion": "btt",
+    "esVerified": false
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "app": {
+    "name": "Mansions of Madness Companion",
+    "short": "MoM Companion",
+    "tagline": "Quick reference for Mansions of Madness Second Edition",
+    "disclaimer": "Unofficial fan tool. Mansions of Madness is a trademark of Fantasy Flight Games."
+  },
+  "nav": {
+    "home": "Home",
+    "rules": "Rules",
+    "monsters": "Monsters",
+    "investigators": "Investigators",
+    "dice": "Dice",
+    "settings": "Settings"
+  },
+  "common": {
+    "search": "Search…",
+    "noResults": "Nothing found in the archives.",
+    "back": "Back",
+    "all": "All",
+    "related": "Related",
+    "unverifiedEs": "Spanish text not yet checked against the official cards.",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results"
+  },
+  "home": {
+    "rulesDesc": "Search the rules glossary",
+    "monstersDesc": "Awareness, horror and brawn",
+    "investigatorsDesc": "Abilities and attributes",
+    "diceDesc": "Odds of passing a test",
+    "collection": "Your collection: {{count}} of {{total}} products enabled"
+  },
+  "categories": {
+    "turn": "Round & phases",
+    "actions": "Actions",
+    "tests": "Tests & dice",
+    "monsters": "Monsters",
+    "damage": "Damage & Horror",
+    "cards": "Cards",
+    "board": "Board & features"
+  },
+  "monster": {
+    "awareness": "Awareness",
+    "horror": "Horror",
+    "brawn": "Brawn",
+    "awarenessHint": "Evade checks",
+    "horrorHint": "Horror checks",
+    "brawnHint": "Barricades, pushes",
+    "traits": {
+      "aquatic": "Aquatic",
+      "flying": "Flying",
+      "phasing": "Phasing",
+      "unstoppable": "Unstoppable"
+    },
+    "traitDesc": {
+      "aquatic": "Moves through impassable borders that represent water.",
+      "flying": "Moves through impassable borders.",
+      "phasing": "Moves through impassable borders and walls.",
+      "unstoppable": "Converts all Magnifying Glasses to Elder Signs when destroying a Barricade."
+    },
+    "sort": {
+      "name": "Name",
+      "awareness": "Awareness",
+      "horror": "Horror",
+      "brawn": "Brawn"
+    }
+  },
+  "investigator": {
+    "health": "Health",
+    "sanity": "Sanity",
+    "ability": "Ability",
+    "stats": {
+      "strength": "Strength",
+      "agility": "Agility",
+      "observation": "Observation",
+      "lore": "Lore",
+      "influence": "Influence",
+      "will": "Will"
+    },
+    "statsShort": {
+      "strength": "STR",
+      "agility": "AGL",
+      "observation": "OBS",
+      "lore": "LOR",
+      "influence": "INF",
+      "will": "WIL"
+    },
+    "sortBy": "Sort by",
+    "origin": {
+      "fa": "Forbidden Alchemy figures",
+      "cotw": "Call of the Wild figures"
+    }
+  },
+  "dice": {
+    "title": "Test odds",
+    "intro": "Each die: 3 Elder Signs, 2 Magnifying Glasses, 3 blanks. Clues turn Magnifying Glasses into Elder Signs.",
+    "dicePool": "Dice",
+    "clues": "Clues to spend",
+    "chanceAtLeast": "Chance of passing",
+    "expected": "Expected successes: {{value}}",
+    "atLeast_one": "At least {{count}} success",
+    "atLeast_other": "At least {{count}} successes"
+  },
+  "settings": {
+    "language": "Language",
+    "collection": "My collection",
+    "collectionHelp": "Only content from enabled products is shown.",
+    "conversion": "Conversion Kit",
+    "about": "About",
+    "version": "Version {{version}}"
+  }
+}

@@ -1,0 +1,29 @@
+import { HashRouter, Route, Routes } from 'react-router'
+import { Layout } from './components/Layout'
+import { Dice } from './pages/Dice'
+import { Home } from './pages/Home'
+import { InvestigatorDetail, Investigators } from './pages/Investigators'
+import { Monsters } from './pages/Monsters'
+import { RuleDetail, Rules } from './pages/Rules'
+import { Settings } from './pages/Settings'
+
+// HashRouter: works the same on static hosting, as an installed PWA and inside the Android WebView.
+export default function App() {
+  return (
+    <HashRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="rules" element={<Rules />} />
+          <Route path="rules/:id" element={<RuleDetail />} />
+          <Route path="monsters" element={<Monsters />} />
+          <Route path="investigators" element={<Investigators />} />
+          <Route path="investigators/:id" element={<InvestigatorDetail />} />
+          <Route path="dice" element={<Dice />} />
+          <Route path="settings" element={<Settings />} />
+          <Route path="*" element={<Home />} />
+        </Route>
+      </Routes>
+    </HashRouter>
+  )
+}

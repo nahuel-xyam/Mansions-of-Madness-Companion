@@ -1,0 +1,10 @@
+[
+  { "id": "core", "kind": "base", "name": { "en": "Mansions of Madness Second Edition", "es": "Las Mansiones de la Locura Segunda Edición" }, "short": { "en": "Core", "es": "Básico" } },
+  { "id": "rn", "kind": "conversion", "name": { "en": "Recurring Nightmares", "es": "Pesadillas Recurrentes" }, "short": { "en": "RN", "es": "PR" } },
+  { "id": "sm", "kind": "conversion", "name": { "en": "Suppressed Memories", "es": "Recuerdos Reprimidos" }, "short": { "en": "SM", "es": "RR" } },
+  { "id": "btt", "kind": "expansion", "name": { "en": "Beyond the Threshold", "es": "Más allá del Umbral" }, "short": { "en": "BtT", "es": "MaU" } },
+  { "id": "soa", "kind": "expansion", "name": { "en": "Streets of Arkham", "es": "Calles de Arkham" }, "short": { "en": "SoA", "es": "CdA" } },
+  { "id": "sot", "kind": "expansion", "name": { "en": "Sanctum of Twilight", "es": "El Santuario del Crepúsculo" }, "short": { "en": "SoT", "es": "SdC" } },
+  { "id": "hj", "kind": "expansion", "name": { "en": "Horrific Journeys", "es": "Viajes Escalofriantes" }, "short": { "en": "HJ", "es": "VE" } },
+  { "id": "pots", "kind": "expansion", "name": { "en": "Path of the Serpent", "es": "La Senda de la Serpiente" }, "short": { "en": "PotS", "es": "SdS" } }
+]

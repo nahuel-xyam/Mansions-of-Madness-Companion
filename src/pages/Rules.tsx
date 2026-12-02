@@ -1,0 +1,86 @@
+import { useMemo, useState } from 'react'
+import { Link, useParams } from 'react-router'
+import { useTranslation } from 'react-i18next'
+import { BackButton, Chip, ExpansionTag, SearchBox } from '../components/bits'
+import { useCollection } from '../collection'
+import { ruleById, rules } from '../data'
+import { useLang } from '../i18n'
+import { matches } from '../lib/text'
+import type { RuleCategory } from '../types'
+
+const CATEGORIES: RuleCategory[] = ['turn', 'actions', 'tests', 'monsters', 'damage', 'cards', 'board']
+
+export function Rules() {
+  const { t } = useTranslation()
+  const { lang, loc } = useLang()
+  const { has } = useCollection()
+  const [query, setQuery] = useState('')
+  const [category, setCategory] = useState<RuleCategory | 'all'>('all')
+
+  const list = useMemo(() => {
+    const other = lang === 'es' ? 'en' : 'es'
+    return rules
+      .filter((r) => has(r.expansion))
+      .filter((r) => category === 'all' || r.category === category)
+      // Search both languages, so English terms work in Spanish mode and vice versa.
+      .filter((r) => matches(query, r.title[lang], r.summary[lang], ...r.body[lang], r.title[other]))
+      .sort((a, b) => loc(a.title).localeCompare(loc(b.title), lang))
+  }, [query, category, lang, has, loc])
+
+  return (
+    <div className="page">
+      <h2>{t('nav.rules')}</h2>
+      <SearchBox value={query} onChange={setQuery} />
+      <div className="chips">
+        <Chip value="all" active={category === 'all'} onClick={setCategory}>{t('common.all')}</Chip>
+        {CATEGORIES.map((c) => (
+          <Chip key={c} value={c} active={category === c} onClick={setCategory}>{t(`categories.${c}`)}</Chip>
+        ))}
+      </div>
+      <p className="count">{t('common.results', { count: list.length })}</p>
+      {list.length === 0 && <p className="empty">{t('common.noResults')}</p>}
+      <ul className="rule-list">
+        {list.map((r) => (
+          <li key={r.id}>
+            <Link to={`/rules/${r.id}`} className="rule-row">
+              <span className="rule-title">{loc(r.title)}</span>
+              <span className="rule-summary">{loc(r.summary)}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+export function RuleDetail() {
+  const { id = '' } = useParams()
+  const { t } = useTranslation()
+  const { lang, loc } = useLang()
+  const rule = ruleById[id]
+  if (!rule) return <div className="page"><BackButton /><p className="empty">{t('common.noResults')}</p></div>
+
+  return (
+    <article className="page rule-detail">
+      <BackButton />
+      <header className="detail-head">
+        <h2>{loc(rule.title)}</h2>
+        <ExpansionTag id={rule.expansion} />
+      </header>
+      <p className="lead">{loc(rule.summary)}</p>
+      <ul className="bullets">
+        {rule.body[lang].map((line, i) => <li key={i}>{line}</li>)}
+      </ul>
+      {rule.related.length > 0 && (
+        <section className="related">
+          <h3>{t('common.related')}</h3>
+          <div className="chips">
+            {rule.related.filter((r) => ruleById[r]).map((r) => (
+              <Link key={r} to={`/rules/${r}`} className="chip">{loc(ruleById[r].title)}</Link>
+            ))}
+          </div>
+        </section>
+      )}
+    </article>
+  )
+}

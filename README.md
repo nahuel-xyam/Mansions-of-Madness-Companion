@@ -14,6 +14,34 @@ App complementaria no oficial para **Las Mansiones de la Locura – Segunda Edic
 - `master` — stable / estable
 - `development` — ongoing work; feature branches start from here / trabajo en curso; las ramas de features salen de acá
 
+## Development / Desarrollo
+
+Stack: Vite + React + TypeScript, i18next (EN/ES), vite-plugin-pwa (offline web app), Capacitor (Android APK).
+
+```bash
+npm install
+npm run dev          # web dev server (also reachable from your phone on the LAN)
+npm run build        # production web build in dist/ (installable PWA)
+npm run lint
+```
+
+### Android APK
+
+Needs JDK 21 and the Android SDK.
+
+```bash
+export JAVA_HOME=~/.local/jdk-21 ANDROID_HOME=~/Android/Sdk
+npm run android:apk  # → android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+### Data / Datos
+
+- `src/data/*.json`: rules, monsters, investigators and expansions, every text in `{ "en", "es" }`.
+- `docs/glossary.md`: canonical EN↔ES terminology.
+- `scripts/extract_investigators.py`: regenerates `investigators.json` from the source PDF in `files/`.
+- `scripts/extract_official_art.py`: crops official art from the Conversion Kit PDFs into `src/assets/official/` (**git-ignored, personal use only**). The app works without it.
+- `public/art/pd/`: public-domain art, credits in `public/art/pd/CREDITS.md`.
+
 ---
 
 Mansions of Madness is a trademark of Fantasy Flight Games. This project is not affiliated with or endorsed by Fantasy Flight Games or Asmodee.

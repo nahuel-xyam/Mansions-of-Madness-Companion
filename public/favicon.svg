@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#14110f"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#b08d57" stroke-width="14"/>
+  <!-- eye -->
+  <path d="M96 256c48-78 104-116 160-116s112 38 160 116c-48 78-104 116-160 116S144 334 96 256z" fill="#2a3a1e" stroke="#b08d57" stroke-width="12"/>
+  <circle cx="256" cy="256" r="62" fill="#c9a227"/>
+  <ellipse cx="256" cy="256" rx="16" ry="54" fill="#14110f"/>
+  <!-- tentacles -->
+  <path d="M170 372c-10 40 10 66 40 70m92-70c10 40-10 66-40 70M256 372c0 30 0 52 0 70" fill="none" stroke="#6f8f3a" stroke-width="14" stroke-linecap="round"/>
+</svg>
