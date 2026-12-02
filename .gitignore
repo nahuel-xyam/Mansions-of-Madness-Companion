@@ -1,0 +1,13 @@
+# Source material (copyrighted FFG/Asmodee PDFs, 85 MB) — kept locally only
+files/
+
+node_modules/
+dist/
+dev-dist/
+.vite/
+*.log
+.env
+.env.*
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
