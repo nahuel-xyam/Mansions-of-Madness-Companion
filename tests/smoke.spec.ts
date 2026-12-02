@@ -88,3 +88,27 @@ test('language toggle and collection persist after reload', async ({ page }) => 
   await page.goto('./#/monsters')
   await expect(page.getByText('Shoggoth')).toHaveCount(0)
 })
+
+test('expansion rules follow the collection (including rules shared by several products)', async ({ page }) => {
+  await page.goto('./#/rules')
+  await page.getByRole('searchbox').fill('rift')
+  await expect(page.locator('.rule-title', { hasText: /^(Rift|Brecha Dimensional)/ })).toHaveCount(1)
+
+  // Disable Horrific Journeys: Rift disappears, Moving Tiles stays (also in BtT and SoT)
+  await page.goto('./#/settings')
+  await page.locator('.toggle').filter({ has: page.locator('.exp-hj') }).locator('input').uncheck()
+  await page.goto('./#/rules')
+  await page.getByRole('searchbox').fill('rift')
+  await expect(page.locator('.rule-title', { hasText: /^(Rift|Brecha Dimensional)/ })).toHaveCount(0)
+  await page.getByRole('searchbox').fill('moving tiles')
+  await expect(page.locator('.rule-row')).toHaveCount(1)
+
+  // Disable the other two: Moving Tiles is gone too
+  await page.goto('./#/settings')
+  for (const exp of ['.exp-btt', '.exp-sot']) {
+    await page.locator('.toggle').filter({ has: page.locator(exp) }).locator('input').uncheck()
+  }
+  await page.goto('./#/rules')
+  await page.getByRole('searchbox').fill('moving tiles')
+  await expect(page.locator('.rule-row')).toHaveCount(0)
+})

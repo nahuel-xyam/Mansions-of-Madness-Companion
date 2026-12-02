@@ -37,7 +37,8 @@
     "monsters": "Monsters",
     "damage": "Damage & Horror",
     "cards": "Cards",
-    "board": "Board & features"
+    "board": "Board & features",
+    "faq": "FAQ"
   },
   "monster": {
     "awareness": "Awareness",

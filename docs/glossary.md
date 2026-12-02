@@ -102,7 +102,9 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Insane | Loco | ✅ |
 | Eliminated | Eliminado | ✅ |
 | Elixir | Elixir | ✅ |
-| Scheme card | Carta de Plan | ✅ |
+| Agenda card (Horrific Journeys) | Carta de Plan | ✅ |
+| Hidden Depths (scenario) | Profundidades Ignotas | ✅ |
+| Righteous (Condition) | Virtuoso | ✅ |
 | Light source | Fuente de luz | ✅ |
 | Heavy weapon | Arma pesada | ✅ |
 | Bladed weapon | Arma de filo | ✅ |
@@ -112,7 +114,6 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Restrained | Inmovilizado | ⚠️ |
 | Dazed | Desconcertado | ⚠️ |
 | Focused | Concentrado | ⚠️ |
-| Virtuoso | Virtuoso | ✅ |
 
 ## Board & tokens / Tablero y fichas
 
@@ -131,11 +132,14 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Darkness | Oscuridad | ✅ |
 | Puzzle / puzzle step | Rompecabezas / paso de rompecabezas | ✅ |
 | Slide / Lock / Code puzzle | Rompecabezas de mosaico / de mecanismo / de código | ✅ |
-| Key token | Ficha de Llave | ✅ |
-| Ward token | Ficha de Contención | ✅ |
+| Tower / Line / Ring puzzle | Rompecabezas de torre / de línea / de anillos | ⚠️ |
+| Indoor / Outdoor room | Habitación interior / exterior | ⚠️ |
+| Key token (Beyond the Threshold) | Ficha de Llave | ✅ |
+| Evidence (trait) | Prueba | ✅ |
+| Restraint token (Sanctum of Twilight) | Ficha de Contención | ✅ |
 | Water | Agua | ✅ |
-| Rift | Brecha dimensional | ✅ |
-| Rubble | Escombros | ✅ |
-| Undergrowth | Maleza | ✅ |
+| Rift (Horrific Journeys) | Brecha dimensional | ✅ |
+| Rubble (Path of the Serpent) | Escombros | ✅ |
+| Overgrowth (Path of the Serpent) | Maleza | ✅ |
 | Tile displacement / overlap | Desplazamiento / solapamiento de módulos | ✅ |
 | Cardinal directions | Puntos cardinales | ✅ |

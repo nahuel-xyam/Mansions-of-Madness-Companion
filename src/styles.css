@@ -140,7 +140,8 @@ h3 { font-size: 1.1rem; margin: 1.2rem 0 0.5rem; color: var(--gold); font-varian
   display: flex; flex-direction: column; gap: 2px; padding: 12px 4px;
   border-bottom: 1px solid var(--line); color: var(--text);
 }
-.rule-title { font-family: var(--serif); font-size: 1.08rem; color: var(--gold-2); }
+.rule-title { font-family: var(--serif); font-size: 1.08rem; color: var(--gold-2); display: flex; align-items: center; gap: 8px; }
+.tags { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
 .rule-summary { font-size: 0.88rem; color: var(--muted); }
 .detail-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .detail-head h2 { margin: 0; }

@@ -41,12 +41,14 @@ export interface Investigator {
   esVerified: boolean
 }
 
-export type RuleCategory = 'turn' | 'actions' | 'tests' | 'monsters' | 'damage' | 'cards' | 'board'
+export type RuleCategory = 'turn' | 'actions' | 'tests' | 'monsters' | 'damage' | 'cards' | 'board' | 'faq'
 
 export interface Rule {
   id: string
   category: RuleCategory
   expansion: ExpansionId
+  /** Other products that also use this rule (e.g. moving tiles appear in several expansions). */
+  alsoIn?: ExpansionId[]
   title: Localized
   summary: Localized
   body: LocalizedList

@@ -37,7 +37,8 @@
     "monsters": "Monstruos",
     "damage": "Daño y Horror",
     "cards": "Cartas",
-    "board": "Tablero y elementos"
+    "board": "Tablero y elementos",
+    "faq": "Dudas resueltas"
   },
   "monster": {
     "awareness": "Percepción",

@@ -3,12 +3,12 @@ import { Link, useParams } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { BackButton, Chip, ExpansionTag, SearchBox } from '../components/bits'
 import { useCollection } from '../collection'
-import { ruleById, rules } from '../data'
+import { ruleAvailable, ruleById, rules } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { RuleCategory } from '../types'
 
-const CATEGORIES: RuleCategory[] = ['turn', 'actions', 'tests', 'monsters', 'damage', 'cards', 'board']
+const CATEGORIES: RuleCategory[] = ['turn', 'actions', 'tests', 'monsters', 'damage', 'cards', 'board', 'faq']
 
 export function Rules() {
   const { t } = useTranslation()
@@ -20,7 +20,7 @@ export function Rules() {
   const list = useMemo(() => {
     const other = lang === 'es' ? 'en' : 'es'
     return rules
-      .filter((r) => has(r.expansion))
+      .filter((r) => ruleAvailable(r, has))
       .filter((r) => category === 'all' || r.category === category)
       // Search both languages, so English terms work in Spanish mode and vice versa.
       .filter((r) => matches(query, r.title[lang], r.summary[lang], ...r.body[lang], r.title[other]))
@@ -43,7 +43,10 @@ export function Rules() {
         {list.map((r) => (
           <li key={r.id}>
             <Link to={`/rules/${r.id}`} className="rule-row">
-              <span className="rule-title">{loc(r.title)}</span>
+              <span className="rule-title">
+                {loc(r.title)}
+                {r.expansion !== 'core' && <ExpansionTag id={r.expansion} />}
+              </span>
               <span className="rule-summary">{loc(r.summary)}</span>
             </Link>
           </li>
@@ -57,6 +60,7 @@ export function RuleDetail() {
   const { id = '' } = useParams()
   const { t } = useTranslation()
   const { lang, loc } = useLang()
+  const { has } = useCollection()
   const rule = ruleById[id]
   if (!rule) return <div className="page"><BackButton /><p className="empty">{t('common.noResults')}</p></div>
 
@@ -65,17 +69,19 @@ export function RuleDetail() {
       <BackButton />
       <header className="detail-head">
         <h2>{loc(rule.title)}</h2>
-        <ExpansionTag id={rule.expansion} />
+        <span className="tags">
+          {[rule.expansion, ...(rule.alsoIn ?? [])].map((e) => <ExpansionTag key={e} id={e} />)}
+        </span>
       </header>
       <p className="lead">{loc(rule.summary)}</p>
       <ul className="bullets">
         {rule.body[lang].map((line, i) => <li key={i}>{line}</li>)}
       </ul>
-      {rule.related.length > 0 && (
+      {rule.related.some((r) => ruleById[r] && ruleAvailable(ruleById[r], has)) && (
         <section className="related">
           <h3>{t('common.related')}</h3>
           <div className="chips">
-            {rule.related.filter((r) => ruleById[r]).map((r) => (
+            {rule.related.filter((r) => ruleById[r] && ruleAvailable(ruleById[r], has)).map((r) => (
               <Link key={r} to={`/rules/${r}`} className="chip">{loc(ruleById[r].title)}</Link>
             ))}
           </div>
