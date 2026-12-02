@@ -8,9 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview --host",
-    "icons": "pwa-assets-generator && capacitor-assets generate --android --assetPath resources",
+    "icons": "node scripts/make-icons.mjs && pwa-assets-generator && capacitor-assets generate --android --assetPath resources --iconBackgroundColor \"#000000\" --iconBackgroundColorDark \"#000000\" --splashBackgroundColor \"#000000\" --splashBackgroundColorDark \"#000000\"",
     "android:sync": "pnpm build && cap sync android",
-    "android:apk": "pnpm android:sync && cd android && ./gradlew assembleDebug",
+    "android:apk": "pnpm android:sync && cd android && ./gradlew assembleDebug && cd .. && mkdir -p dist-android && cp android/app/build/outputs/apk/debug/app-debug.apk \"dist-android/Mansions Of Madness Companion.apk\"",
     "test": "playwright test"
   },
   "dependencies": {
@@ -32,6 +32,7 @@
     "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-react": "^6.3.1",
     "oxlint": "^1.96.0",
+    "sharp": "^0.35.6",
     "typescript": "~7.0.2",
     "vite": "^8.4.1",
     "vite-plugin-pwa": "^2.0.0",

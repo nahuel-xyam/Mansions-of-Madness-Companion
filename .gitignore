@@ -8,6 +8,7 @@ node_modules/
 dist/
 dev-dist/
 dist-ssr/
+dist-android/
 *.local
 .idea
 *.sw?
