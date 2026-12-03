@@ -12,7 +12,10 @@
     "investigators": "Investigadores",
     "dice": "Dados",
     "settings": "Ajustes",
-    "scenarios": "Escenarios"
+    "scenarios": "Escenarios",
+    "turn": "Guía de turno",
+    "search": "Buscar",
+    "cards": "Cartas"
   },
   "common": {
     "search": "Buscar…",
@@ -30,7 +33,9 @@
     "investigatorsDesc": "Capacidades y atributos",
     "diceDesc": "Probabilidad de superar una tirada",
     "collection": "Tu colección: {{count}} de {{total}} productos activos",
-    "scenariosDesc": "Dificultad, duración y productos"
+    "scenariosDesc": "Dificultad, duración y productos",
+    "turnDesc": "Fases de la ronda, paso a paso",
+    "cardsDesc": "Objetos, hechizos y estados"
   },
   "categories": {
     "turn": "Ronda y fases",
@@ -136,5 +141,40 @@
     "unplayed": "Sin jugar",
     "markPlayed": "Jugado",
     "playedCount": "{{played}} de {{total}} jugados"
+  },
+  "turn": {
+    "phase": {
+      "investigator": "Fase de los Investigadores",
+      "mythos": "Fase de los Mitos"
+    }
+  },
+  "search": {
+    "hint": "Busca en reglas, monstruos, investigadores, cartas y escenarios, en español o en inglés."
+  },
+  "card": {
+    "kinds": {
+      "common": "Objetos comunes",
+      "unique": "Objetos únicos",
+      "spell": "Hechizos",
+      "condition": "Estados"
+    },
+    "kind": {
+      "common": "Objeto común",
+      "unique": "Objeto único",
+      "spell": "Hechizo",
+      "condition": "Estado"
+    },
+    "traits": {
+      "heavy": "Arma pesada",
+      "bladed": "Arma de filo",
+      "firearm": "Arma de fuego",
+      "attackSpell": "Hechizo de ataque",
+      "light": "Fuente de luz"
+    },
+    "anyTrait": "Cualquier tipo",
+    "note": "Nombres oficiales de la app en español e inglés. Arma pesada, de filo o de fuego es lo que pregunta la app al atacar. El efecto de los objetos y hechizos está impreso en cada carta.",
+    "backMissing": "Carta de dos caras: el reverso no se muestra a propósito. Míralo solo cuando un efecto te lo indique.",
+    "unofficialText": "Texto no oficial, transcrito por fans (lindhardgaming.dk) y sin comprobar con la carta. Traducción propia.",
+    "fromCardText": "Transcrito de una foto de la carta en inglés; traducción propia."
   }
 }

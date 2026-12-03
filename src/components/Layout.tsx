@@ -35,6 +35,7 @@ export function Layout() {
             <span className={lang === 'es' ? 'on' : ''}>ES</span>
             <span className={lang === 'en' ? 'on' : ''}>EN</span>
           </button>
+          <NavLink to="/search" className="icon-btn" aria-label={t('nav.search')}>⌕</NavLink>
           <NavLink to="/settings" className="icon-btn" aria-label={t('nav.settings')}>⚙</NavLink>
         </div>
       </header>

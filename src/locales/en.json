@@ -12,7 +12,10 @@
     "investigators": "Investigators",
     "dice": "Dice",
     "settings": "Settings",
-    "scenarios": "Scenarios"
+    "scenarios": "Scenarios",
+    "turn": "Turn guide",
+    "search": "Search",
+    "cards": "Cards"
   },
   "common": {
     "search": "Search…",
@@ -30,7 +33,9 @@
     "investigatorsDesc": "Abilities and attributes",
     "diceDesc": "Odds of passing a test",
     "collection": "Your collection: {{count}} of {{total}} products enabled",
-    "scenariosDesc": "Difficulty, duration and products"
+    "scenariosDesc": "Difficulty, duration and products",
+    "turnDesc": "Round phases, step by step",
+    "cardsDesc": "Items, spells and conditions"
   },
   "categories": {
     "turn": "Round & phases",
@@ -136,5 +141,40 @@
     "unplayed": "Not played",
     "markPlayed": "Played",
     "playedCount": "{{played}} of {{total}} played"
+  },
+  "turn": {
+    "phase": {
+      "investigator": "Investigator Phase",
+      "mythos": "Mythos Phase"
+    }
+  },
+  "search": {
+    "hint": "Search rules, monsters, investigators, cards and scenarios, in English or Spanish."
+  },
+  "card": {
+    "kinds": {
+      "common": "Common Items",
+      "unique": "Unique Items",
+      "spell": "Spells",
+      "condition": "Conditions"
+    },
+    "kind": {
+      "common": "Common Item",
+      "unique": "Unique Item",
+      "spell": "Spell",
+      "condition": "Condition"
+    },
+    "traits": {
+      "heavy": "Heavy Weapon",
+      "bladed": "Bladed Weapon",
+      "firearm": "Firearm",
+      "attackSpell": "Attack Spell",
+      "light": "Light Source"
+    },
+    "anyTrait": "Any type",
+    "note": "Official names from the app, in English and Spanish. Heavy, Bladed and Firearm are what the app asks for when you attack. The effect of items and spells is printed on each card.",
+    "backMissing": "Double-sided card: its back is not shown on purpose. Look at it only when an effect tells you to.",
+    "unofficialText": "Unofficial text, transcribed by fans (lindhardgaming.dk) and not checked against the card.",
+    "fromCardText": "Transcribed from a photo of the card."
   }
 }

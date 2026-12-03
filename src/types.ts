@@ -71,3 +71,35 @@ export interface Scenario {
   cover: string
   esVerified: boolean
 }
+
+export type TurnPhase = 'investigator' | 'mythos'
+
+/** One step of the turn guide: a reminder of what happens, in the order of the official quick reference. */
+export interface TurnStep {
+  id: string
+  phase: TurnPhase
+  title: Localized
+  text: Localized
+  related: string[]
+}
+
+export type CardKind = 'common' | 'unique' | 'spell' | 'condition'
+/** The attack categories the app asks for when attacking, plus Light Source. */
+export type CardTrait = 'heavy' | 'bladed' | 'firearm' | 'light' | 'attackSpell'
+
+/** A Common Item, Unique Item, Spell or Condition: official names only (the app has no card text). */
+export interface Card {
+  id: string
+  kind: CardKind
+  name: Localized
+  expansion: ExpansionId
+  traits: CardTrait[]
+  /** Texture name in the Steam app the icon came from. */
+  image?: string
+  /** Card text, from src/data/card-texts.json (unofficial transcription, not verified against the cards). */
+  text?: LocalizedList
+  /** Double-sided card: its back is hidden in the game until an effect says otherwise, so the app never shows it. */
+  backMissing?: boolean
+  /** Where the text comes from: a fan transcription (default) or a photo of the card. */
+  source?: 'fan' | 'card'
+}

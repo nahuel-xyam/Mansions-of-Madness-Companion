@@ -67,6 +67,10 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Investigator Phase | Fase de los Investigadores | ✅ |
 | Mythos Phase | Fase de los Mitos | ✅ |
 | Mythos event | Evento de los Mitos | ✅ |
+| Event step | Paso de evento | ⚠️ |
+| Monster step | Paso de monstruos | ⚠️ |
+| Horror step | Paso de horror | ⚠️ |
+| Round | Ronda | ✅ |
 | Move | Movimiento | ✅ |
 | Explore | Exploración | ✅ |
 | Search | Búsqueda | ✅ |
@@ -108,6 +112,10 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Hidden Depths (scenario) | Profundidades Ignotas | ✅ |
 | Righteous (Condition) | Virtuoso | ✅ |
 | Light source | Fuente de luz | ✅ |
+| Heavy Weapon | Arma pesada | ✅ |
+| Bladed Weapon | Arma de filo | ✅ |
+| Firearm | Arma de fuego | ✅ |
+| Attack Spell | Hechizo de ataque | ⚠️ |
 | Heavy weapon | Arma pesada | ✅ |
 | Bladed weapon | Arma de filo | ✅ |
 | Firearm | Arma de fuego | ✅ |
@@ -134,6 +142,8 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Fire | Fuego | ✅ |
 | Darkness | Oscuridad | ✅ |
 | Puzzle / puzzle step | Rompecabezas / paso de rompecabezas | ✅ |
+| Dice pool | Reserva de dados | ⚠️ |
+| Flip (a card) | Girar (una carta) | ⚠️ |
 | Slide / Lock / Code puzzle | Rompecabezas de mosaico / de mecanismo / de código | ✅ |
 | Tower / Line / Ring puzzle | Rompecabezas de torre / de línea / de anillos | ⚠️ |
 | Indoor / Outdoor room | Habitación interior / exterior | ⚠️ |

@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { Chip, ExpansionTag, SearchBox } from '../components/bits'
 import { useCollection } from '../collection'
@@ -18,7 +19,13 @@ export function Monsters() {
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<SortKey>('name')
   const [trait, setTrait] = useState<MonsterTrait | 'all'>('all')
-  const [open, setOpen] = useState<string | null>(null)
+  // ?open=<id> comes from the global search: open that monster and bring it into view.
+  const [params] = useSearchParams()
+  const [open, setOpen] = useState<string | null>(params.get('open'))
+  useEffect(() => {
+    const id = params.get('open')
+    if (id) document.getElementById(`monster-${id}`)?.scrollIntoView({ block: 'center' })
+  }, [params])
 
   const list = useMemo(
     () =>
@@ -67,7 +74,7 @@ function MonsterRow({ m, open, onToggle }: { m: Monster; open: boolean; onToggle
   const art = monsterArt(m.id)
   const other = lang === 'es' ? m.name.en : m.name.es
   return (
-    <li className={`monster${open ? ' open' : ''}`}>
+    <li id={`monster-${m.id}`} className={`monster${open ? ' open' : ''}`}>
       <button className="monster-row" onClick={onToggle} aria-expanded={open}>
         {art ? <span className="thumb"><img src={art} alt="" loading="lazy" /></span> : <span className="thumb placeholder" aria-hidden>☠</span>}
         <span className="monster-name">

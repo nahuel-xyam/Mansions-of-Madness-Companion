@@ -20,7 +20,7 @@ test('home renders in the browser language', async ({ page }, info) => {
   await page.goto('./')
   const es = isEs(info.project.use.locale)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(es ? /Mansiones de la Locura/ : /Mansions of Madness/)
-  await expect(page.locator('.tile')).toHaveCount(5)
+  await expect(page.locator('.tile')).toHaveCount(7)
 })
 
 test('navigates through every section via the bottom nav', async ({ page }, info) => {
@@ -163,4 +163,79 @@ test('expansion rules follow the collection (including rules shared by several p
   await page.goto('./#/rules')
   await page.getByRole('searchbox').fill('moving tiles')
   await expect(page.locator('.rule-row')).toHaveCount(0)
+})
+
+test('turn guide: a toggle switches between the two phases, with links to the rules', async ({ page }) => {
+  await page.goto('./')
+  await page.locator('.tile[href="#/turn"]').click()
+  const tabs = page.getByRole('tab')
+  await expect(tabs).toHaveText([/Investigador|Investigator/, /Mitos|Mythos/])
+  await expect(tabs.nth(0)).toHaveAttribute('aria-selected', 'true')
+  await expect(page.locator('.turn-step')).toHaveCount(5)
+  await expect(page.locator('.turn-step', { hasText: /Paso de horror|Horror step/ })).toHaveCount(0)
+  await tabs.nth(1).click()
+  await expect(page.locator('.turn-step', { hasText: /Paso de horror|Horror step/ })).toHaveCount(1)
+  await tabs.nth(0).click()
+  await page.locator('.turn-step', { hasText: /Evasión|evade check/ }).locator('.chip').first().click()
+  await expect(page).toHaveURL(/#\/rules\/evade-check/)
+})
+
+test('global search finds rules, monsters and investigators and opens them', async ({ page }) => {
+  await page.goto('./')
+  await page.locator('.topbar a[href="#/search"]').click()
+  const box = page.getByRole('searchbox')
+  await expect(box).toBeFocused()
+  await box.fill('horror')
+  await expect(page.locator('.search-group')).not.toHaveCount(0)
+  await expect(page.locator('.search-hit', { hasText: /Tirada de Horror|Horror Check/ })).toHaveCount(1)
+
+  // A monster result opens its row on the monsters page
+  await box.fill('shoggoth')
+  await page.locator('.search-hit').first().click()
+  await expect(page).toHaveURL(/#\/monsters\?open=/)
+  await expect(page.locator('.monster.open .monster-detail')).toBeVisible()
+
+  // Back keeps the query
+  await page.goBack()
+  await expect(page.getByRole('searchbox')).toHaveValue('shoggoth')
+
+  await page.getByRole('searchbox').fill('ashcan')
+  await page.locator('.search-hit').first().click()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText('"Ashcan" Pete')
+})
+
+test('cards: filter by kind and attack type, follow the collection, open from the global search', async ({ page }) => {
+  await page.goto('./#/cards')
+  await expect(page.locator('.card-item')).toHaveCount(165)
+  const kinds = page.locator('.chips').nth(0).locator('.chip')
+  await kinds.nth(4).click() // conditions
+  await expect(page.locator('.card-item')).toHaveCount(12)
+  // A condition opens its text, flags it as unofficial, and links to its own rule
+  await page.locator('.card-row', { hasText: /Loco|Insane/ }).click()
+  await expect(page.locator('.card-detail .bullets li')).toHaveCount(2)
+  await expect(page.locator('.card-detail .note')).toBeVisible()
+  await page.locator('.card-detail .chip').click()
+  await expect(page).toHaveURL(/#\/rules\/insane/)
+  // Mesmerized: text from a photo of the card, back missing
+  await page.goBack()
+  await page.locator('.card-row', { hasText: /Hipnotizado|Mesmerized/ }).click()
+  await expect(page.locator('.card-detail .bullets li')).toHaveCount(1)
+  await expect(page.locator('.card-detail .hint')).toBeVisible()
+
+  await page.goto('./#/cards')
+  await page.locator('.chips').nth(1).locator('.chip').nth(3).click() // firearms
+  await expect(page.locator('.card-item')).toHaveCount(10)
+
+  // Disable Path of the Serpent: its 22 cards (2 of them conditions) disappear
+  await page.goto('./#/settings')
+  await page.locator('.toggle').filter({ has: page.locator('.exp-pots') }).locator('input').uncheck()
+  await page.goto('./#/cards')
+  await expect(page.locator('.card-item')).toHaveCount(143)
+
+  // The English name finds the card in Spanish mode too, and the global search opens it here
+  await page.goto('./#/search')
+  await page.getByRole('searchbox').fill('tommy gun')
+  await page.locator('.search-hit').first().click()
+  await expect(page).toHaveURL(/#\/cards\?q=/)
+  await expect(page.locator('.card-item')).toHaveCount(1)
 })

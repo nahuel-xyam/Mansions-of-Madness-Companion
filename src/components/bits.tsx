@@ -16,7 +16,7 @@ export function ExpansionTag({ id, origin }: { id: ExpansionId; origin?: Origin 
   )
 }
 
-export function SearchBox({ value, onChange }: { value: string; onChange: (v: string) => void }) {
+export function SearchBox({ value, onChange, autoFocus }: { value: string; onChange: (v: string) => void; autoFocus?: boolean }) {
   const { t } = useTranslation()
   return (
     <div className="search">
@@ -28,6 +28,7 @@ export function SearchBox({ value, onChange }: { value: string; onChange: (v: st
         autoCorrect="off"
         autoCapitalize="none"
         spellCheck={false}
+        autoFocus={autoFocus}
       />
     </div>
   )
