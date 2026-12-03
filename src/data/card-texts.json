@@ -1,64 +1,146 @@
 {
   "dazed": {
     "text": {
-      "en": ["You cannot spend Clues to convert dice results or to perform additional puzzle steps.", "At the end of your turn, discard this card."],
-      "es": ["No puedes gastar Pistas para convertir resultados de los dados ni para realizar pasos adicionales de rompecabezas.", "Al final de tu turno, descarta esta carta."]
+      "en": [
+        "You cannot spend Clues to convert dice results or to perform additional puzzle steps.",
+        "At the end of your turn, discard this card."
+      ],
+      "es": [
+        "No puedes gastar Pistas para convertir resultados de los dados ni para realizar pasos adicionales de rompecabezas.",
+        "Al final de tu turno, descarta esta carta."
+      ]
     }
   },
   "focused": {
     "text": {
-      "en": ["You may discard this card to convert all Investigation results to Successes while resolving a test."],
-      "es": ["Puedes descartar esta carta para convertir todos los resultados de Investigación en Éxitos al resolver una tirada."]
+      "en": [
+        "You may discard this card to convert all Investigation results to Successes while resolving a test."
+      ],
+      "es": [
+        "Puedes descartar esta carta para convertir todos los resultados de Investigación en Éxitos al resolver una tirada."
+      ]
     }
   },
   "restrained": {
     "text": {
-      "en": ["You cannot move voluntarily.", "At the end of your turn, discard this card."],
-      "es": ["No puedes moverte voluntariamente.", "Al final de tu turno, descarta esta carta."]
+      "en": [
+        "You cannot move voluntarily.",
+        "At the end of your turn, discard this card."
+      ],
+      "es": [
+        "No puedes moverte voluntariamente.",
+        "Al final de tu turno, descarta esta carta."
+      ]
     }
   },
   "stunned": {
     "text": {
-      "en": ["You cannot perform more than one action during your turn.", "At the end of your turn, discard this card."],
-      "es": ["No puedes realizar más de una acción durante tu turno.", "Al final de tu turno, descarta esta carta."]
+      "en": [
+        "You cannot perform more than one action during your turn.",
+        "At the end of your turn, discard this card."
+      ],
+      "es": [
+        "No puedes realizar más de una acción durante tu turno.",
+        "Al final de tu turno, descarta esta carta."
+      ]
     }
   },
   "wounded": {
     "text": {
-      "en": ["You cannot perform the move action more than once each round.", "When you have suffered Damage equal to your health, you are eliminated."],
-      "es": ["No puedes realizar la acción de Movimiento más de una vez por ronda.", "Cuando hayas sufrido Daño igual a tu Vida, quedas eliminado."]
+      "en": [
+        "You cannot perform the move action more than once each round.",
+        "When you have suffered Damage equal to your health, you are eliminated."
+      ],
+      "es": [
+        "No puedes realizar la acción de Movimiento más de una vez por ronda.",
+        "Cuando hayas sufrido Daño igual a tu Vida, quedas eliminado."
+      ]
     }
   },
   "insane": {
     "text": {
-      "en": ["Look at the back of this card, but do not reveal it to the other investigators.", "When you have suffered Horror equal to your sanity, you are eliminated."],
-      "es": ["Mira el reverso de esta carta, pero no se lo muestres a los demás investigadores.", "Cuando hayas sufrido Horror igual a tu Cordura, quedas eliminado."]
+      "en": [
+        "Look at the back of this card, but do not reveal it to the other investigators.",
+        "When you have suffered Horror equal to your sanity, you are eliminated."
+      ],
+      "es": [
+        "Mira el reverso de esta carta, pero no se lo muestres a los demás investigadores.",
+        "Cuando hayas sufrido Horror igual a tu Cordura, quedas eliminado."
+      ]
     },
     "backMissing": true
   },
   "righteous": {
     "text": {
-      "en": ["Once per round, you may convert 1 Investigation result to a Success.", "When you suffer 1 or more Horror, discard this card."],
-      "es": ["Una vez por ronda, puedes convertir 1 resultado de Investigación en un Éxito.", "Cuando sufras 1 o más de Horror, descarta esta carta."]
+      "en": [
+        "Once per round, you may convert 1 Investigation result to a Success.",
+        "When you suffer 1 or more Horror, discard this card."
+      ],
+      "es": [
+        "Una vez por ronda, puedes convertir 1 resultado de Investigación en un Éxito.",
+        "Cuando sufras 1 o más de Horror, descarta esta carta."
+      ]
     }
   },
   "stressed": {
     "text": {
-      "en": ["After rerolling and converting dice results while resolving a test, you must remove 1 Success from your dice pool.", "At the end of your turn, discard this card."],
-      "es": ["Después de volver a tirar y convertir resultados al resolver una tirada, debes quitar 1 Éxito de tu reserva de dados.", "Al final de tu turno, descarta esta carta."]
+      "en": [
+        "After rerolling and converting dice results while resolving a test, you must remove 1 Success from your dice pool.",
+        "At the end of your turn, discard this card."
+      ],
+      "es": [
+        "Después de volver a tirar y convertir resultados al resolver una tirada, debes quitar 1 Éxito de tu reserva de dados.",
+        "Al final de tu turno, descarta esta carta."
+      ]
     }
   },
   "fearless": {
     "text": {
-      "en": ["Effects cannot cause you to suffer Horror unless you choose to.", "At the end of your turn, discard this card."],
-      "es": ["Los efectos no pueden hacerte sufrir Horror a menos que tú lo elijas.", "Al final de tu turno, descarta esta carta."]
+      "en": [
+        "Effects cannot cause you to suffer Horror unless you choose to.",
+        "At the end of your turn, discard this card."
+      ],
+      "es": [
+        "Los efectos no pueden hacerte sufrir Horror a menos que tú lo elijas.",
+        "Al final de tu turno, descarta esta carta."
+      ]
     }
   },
   "poisoned": {
     "text": {
-      "en": ["At the end of your turn, suffer 1 facedown Damage. Then flip this card."],
-      "es": ["Al final de tu turno, sufre 1 Daño boca abajo. Después, gira esta carta."]
+      "en": [
+        "At the end of your turn, suffer 1 facedown Damage. Then flip this card."
+      ],
+      "es": [
+        "Al final de tu turno, sufre 1 Daño boca abajo. Después, gira esta carta."
+      ]
     },
     "backMissing": true
+  },
+  "mesmerized": {
+    "text": {
+      "en": [
+        "At the end of your turn, an alien will takes control; flip this card."
+      ],
+      "es": [
+        "Al final de tu turno, una voluntad ajena toma el control; gira esta carta."
+      ]
+    },
+    "backMissing": true,
+    "source": "card"
+  },
+  "lost-in-time-and-space": {
+    "text": {
+      "en": [
+        "Remove your figure from the board. You are unaffected by other game effects and cannot perform other actions.",
+        "Action: You attempt to find your way. Flip this card."
+      ],
+      "es": [
+        "Retira tu figura del tablero. No te afectan los demás efectos del juego y no puedes realizar otras acciones.",
+        "Acción: intentas encontrar el camino. Gira esta carta."
+      ]
+    },
+    "backMissing": true,
+    "source": "card"
   }
 }

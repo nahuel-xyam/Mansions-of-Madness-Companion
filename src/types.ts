@@ -100,4 +100,6 @@ export interface Card {
   text?: LocalizedList
   /** Double-sided card whose back we don't have. */
   backMissing?: boolean
+  /** Where the text comes from: a fan transcription (default) or a photo of the card. */
+  source?: 'fan' | 'card'
 }

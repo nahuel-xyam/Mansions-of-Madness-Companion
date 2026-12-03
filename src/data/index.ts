@@ -16,7 +16,7 @@ export const rules = [...rulesJson, ...rulesExpansionsJson] as Rule[]
 export const scenarios = scenariosJson as Scenario[]
 export const turnSteps = turnJson as TurnStep[]
 // cards.json is generated from the Steam app (names only); card-texts.json is written by hand.
-const cardTexts = cardTextsJson as Record<string, Pick<Card, 'text' | 'backMissing'>>
+const cardTexts = cardTextsJson as Record<string, Pick<Card, 'text' | 'backMissing' | 'source'>>
 export const cards = (cardsJson as Card[]).map((c) => ({ ...c, ...cardTexts[c.id] }))
 
 export const expansionById = Object.fromEntries(expansions.map((e) => [e.id, e])) as Record<ExpansionId, Expansion>

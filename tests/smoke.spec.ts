@@ -210,9 +210,11 @@ test('cards: filter by kind and attack type, follow the collection, open from th
   await expect(page.locator('.card-detail .note')).toBeVisible()
   await page.locator('.card-detail .chip').click()
   await expect(page).toHaveURL(/#\/rules\/insane/)
-  // Mesmerized has no reliable text: it does not open
+  // Mesmerized: text from a photo of the card, back missing
   await page.goBack()
-  await expect(page.locator('.card-item', { hasText: /Hipnotizado|Mesmerized/ }).locator('button')).toHaveCount(0)
+  await page.locator('.card-row', { hasText: /Hipnotizado|Mesmerized/ }).click()
+  await expect(page.locator('.card-detail .bullets li')).toHaveCount(1)
+  await expect(page.locator('.card-detail .hint')).toBeVisible()
 
   await page.goto('./#/cards')
   await page.locator('.chips').nth(1).locator('.chip').nth(3).click() // firearms

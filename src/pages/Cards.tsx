@@ -108,7 +108,7 @@ function CardRow({ c, open, onToggle }: { c: Card; open: boolean; onToggle: () =
             </ul>
           )}
           {c.backMissing && <p className="hint">{t('card.backMissing')}</p>}
-          {c.text && <p className="note">⚠ {t('card.unofficialText')}</p>}
+          {c.text && <p className="note">⚠ {t(c.source === 'card' ? 'card.fromCardText' : 'card.unofficialText')}</p>}
           {showRule && (
             <div className="chips">
               <Link to={`/rules/${rule.id}`} className="chip">{loc(rule.title)}</Link>
