@@ -4,6 +4,8 @@ Unofficial companion app for **Mansions of Madness – Second Edition**: quick r
 
 App complementaria no oficial para **Las Mansiones de la Locura – Segunda Edición**: referencia rápida de reglas, monstruos, investigadores y ayudas durante la partida. Disponible en **inglés** y **español**.
 
+**Web:** https://nahuel-xyam.github.io/Mansions-of-Madness-Companion/ (deployed from `master` by `.github/workflows/pages.yml` / publicada desde `master`)
+
 ## Scope / Alcance
 
 - Second edition only, including content ported from the first edition through the official Conversion Kit.
@@ -46,3 +48,9 @@ pnpm android:apk     # → android/app/build/outputs/apk/debug/app-debug.apk
 ---
 
 Mansions of Madness is a trademark of Fantasy Flight Games. This project is not affiliated with or endorsed by Fantasy Flight Games or Asmodee.
+
+## Legal
+
+Unofficial fan-made tool, not affiliated with or endorsed by Fantasy Flight Games or Asmodee. *Mansions of Madness* and all related names, texts and images are © Fantasy Flight Games. The official rulebooks and artwork are not part of this repository; decorative art in `public/art/pd/` is public domain (see its `CREDITS.md`).
+
+Herramienta no oficial hecha por fans, sin relación con Fantasy Flight Games ni Asmodee ni respaldada por ellos. *Las Mansiones de la Locura* y todos los nombres, textos e imágenes relacionados son © Fantasy Flight Games. Los reglamentos y el arte oficiales no forman parte de este repositorio; el arte decorativo de `public/art/pd/` es de dominio público (ver su `CREDITS.md`).
