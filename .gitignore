@@ -1,8 +1,9 @@
 # Source material (copyrighted FFG/Asmodee PDFs, 85 MB) — kept locally only
 files/
 
-# Official FFG art cropped from files/ by scripts/extract_official_art.py — personal use only
-src/assets/official/
+# Raw dump of the Steam app's art (scripts/extract_steam_art.py, ~700 MB). The images the app
+# uses (src/assets/official/{investigators,monsters,scenarios,features,backgrounds}/) ARE committed.
+src/assets/official/steam/
 
 node_modules/
 dist/

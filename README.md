@@ -42,7 +42,8 @@ pnpm android:apk     # → android/app/build/outputs/apk/debug/app-debug.apk
 - `src/data/*.json`: rules, monsters, investigators and expansions, every text in `{ "en", "es" }`.
 - `docs/glossary.md`: canonical EN↔ES terminology.
 - `scripts/extract_investigators.py`: regenerates `investigators.json` from the source PDF in `files/`.
-- `scripts/extract_official_art.py`: crops official art from the Conversion Kit PDFs into `src/assets/official/` (**git-ignored, personal use only**). The app works without it.
+- `scripts/extract_steam_art.py` + `scripts/convert_steam_art.py`: extract the official art from the Steam app and convert it into the webp files in `src/assets/official/` that the app uses (© Fantasy Flight Games). The raw dump in `src/assets/official/steam/` is git-ignored.
+- `scripts/extract_steam_scenarios.py`: regenerates `scenarios.json` from the Steam app's data.
 - `public/art/pd/`: public-domain art, credits in `public/art/pd/CREDITS.md`.
 
 ---
@@ -51,6 +52,6 @@ Mansions of Madness is a trademark of Fantasy Flight Games. This project is not 
 
 ## Legal
 
-Unofficial fan-made tool, not affiliated with or endorsed by Fantasy Flight Games or Asmodee. *Mansions of Madness* and all related names, texts and images are © Fantasy Flight Games. The official rulebooks and artwork are not part of this repository; decorative art in `public/art/pd/` is public domain (see its `CREDITS.md`).
+Unofficial fan-made tool, not affiliated with or endorsed by Fantasy Flight Games or Asmodee. *Mansions of Madness* and all related names, texts and images are © Fantasy Flight Games. The game artwork in `src/assets/official/` is © Fantasy Flight Games and is included only to illustrate the game's content; the official rulebooks are not part of this repository. Decorative art in `public/art/pd/` is public domain (see its `CREDITS.md`).
 
-Herramienta no oficial hecha por fans, sin relación con Fantasy Flight Games ni Asmodee ni respaldada por ellos. *Las Mansiones de la Locura* y todos los nombres, textos e imágenes relacionados son © Fantasy Flight Games. Los reglamentos y el arte oficiales no forman parte de este repositorio; el arte decorativo de `public/art/pd/` es de dominio público (ver su `CREDITS.md`).
+Herramienta no oficial hecha por fans, sin relación con Fantasy Flight Games ni Asmodee ni respaldada por ellos. *Las Mansiones de la Locura* y todos los nombres, textos e imágenes relacionados son © Fantasy Flight Games. Las ilustraciones del juego en `src/assets/official/` son © Fantasy Flight Games y se incluyen solo para ilustrar el contenido del juego; los reglamentos oficiales no forman parte de este repositorio. El arte decorativo de `public/art/pd/` es de dominio público (ver su `CREDITS.md`).

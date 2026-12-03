@@ -1,6 +1,5 @@
 # Builds the web app from master and publishes it to GitHub Pages.
-# Official art (src/assets/official/) is git-ignored, so it is never part of this build:
-# the published site uses the public-domain fallbacks.
+# Includes the official art committed in src/assets/official/ (© Fantasy Flight Games).
 name: GitHub Pages
 
 on:

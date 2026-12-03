@@ -7,7 +7,7 @@ Reads src/assets/official/steam/ (never modified) and writes:
   steam/backgrounds/menu_composite.png   the main-menu mansion scene rebuilt from its layers
   steam/webp/{investigators,monsters,scenarios,features}/   webp versions, named by app id
 and copies the webp files into src/assets/official/{investigators,monsters,scenarios,features,backgrounds}/,
-which is what the app loads. Everything here is git-ignored (personal use only).
+which is what the app loads (committed; © Fantasy Flight Games). steam/ itself is git-ignored.
 
 The game stores oval art squashed into square textures and stretches it back
 when drawing. Matching each Oval_ portrait against its undistorted Circle_
