@@ -16,6 +16,19 @@ function Stepper({ label, value, min, max, onChange }: { label: string; value: n
   )
 }
 
+/**
+ * Percentage to show. A test can always fail (or always succeed by luck), so anything that is
+ * not exactly 0 or 1 never shows as 0 % or 100 %: near the ends it keeps two decimals and is
+ * clamped to 0.01–99.99.
+ */
+function percent(p: number): number {
+  if (p <= 0 || p >= 1) return Math.round(p * 100)
+  const x = p * 100
+  if (x >= 99) return Math.min(99.99, Math.floor(x * 100) / 100)
+  if (x < 1) return Math.max(0.01, Math.ceil(x * 100) / 100)
+  return x < 10 ? Math.round(x * 10) / 10 : Math.round(x)
+}
+
 export function Dice() {
   const { t } = useTranslation()
   const { lang } = useLang()
@@ -24,7 +37,11 @@ export function Dice() {
 
   const dist = useMemo(() => successDistribution(dice, clues), [dice, clues])
   const cumulative = atLeast(dist)
-  const pct = (p: number) => `${(p * 100).toLocaleString(lang, { maximumFractionDigits: p < 0.1 ? 1 : 0 })} %`
+  const pct = (p: number) => {
+    const x = percent(p)
+    const digits = x > 0 && x < 100 && (x < 1 || x >= 99) ? 2 : x < 10 && x > 0 ? 1 : 0
+    return `${x.toLocaleString(lang, { minimumFractionDigits: digits, maximumFractionDigits: digits })} %`
+  }
 
   return (
     <div className="page dice">

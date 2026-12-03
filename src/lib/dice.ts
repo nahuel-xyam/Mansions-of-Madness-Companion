@@ -25,7 +25,13 @@ export function successDistribution(dice: number, clues: number): number[] {
     joint = next
   }
   const dist = Array<number>(n + 1).fill(0)
-  joint.forEach((row, s) => row.forEach((p, m) => (dist[s + Math.min(m, clues)] += p)))
+  // The table is (n+1)×(n+1) but only cells with s + m <= n are possible; skip the empty ones
+  // (adding them would index past the end of `dist` and turn everything into NaN).
+  joint.forEach((row, s) =>
+    row.forEach((p, m) => {
+      if (p) dist[s + Math.min(m, clues)] += p
+    }),
+  )
   return dist
 }
 

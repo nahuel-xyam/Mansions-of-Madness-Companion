@@ -8,7 +8,8 @@ const NAV = [
   { to: '/rules', key: 'rules', icon: '❦' },
   { to: '/monsters', key: 'monsters', icon: '☠' },
   { to: '/investigators', key: 'investigators', icon: '⚲' },
-  { to: '/dice', key: 'dice', icon: '⚄' },
+  // Dice is only on the home screen: five items is what fits on a phone.
+  { to: '/scenarios', key: 'scenarios', icon: '❖' },
 ] as const
 
 export function Layout() {

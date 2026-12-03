@@ -28,8 +28,8 @@ test('navigates through every section via the bottom nav', async ({ page }, info
   await page.goto('./')
   const nav = page.locator('.bottomnav')
   const steps = es
-    ? [['Reglas', 'Reglas'], ['Monstruos', 'Monstruos'], ['Investigadores', 'Investigadores'], ['Dados', 'Probabilidad de tirada'], ['Inicio', null]]
-    : [['Rules', 'Rules'], ['Monsters', 'Monsters'], ['Investigators', 'Investigators'], ['Dice', 'Test odds'], ['Home', null]]
+    ? [['Reglas', 'Reglas'], ['Monstruos', 'Monstruos'], ['Investigadores', 'Investigadores'], ['Escenarios', 'Escenarios'], ['Inicio', null]]
+    : [['Rules', 'Rules'], ['Monsters', 'Monsters'], ['Investigators', 'Investigators'], ['Scenarios', 'Scenarios'], ['Home', null]]
   for (const [link, heading] of steps) {
     await nav.getByRole('link', { name: link! }).click()
     if (heading) await expect(page.getByRole('heading', { level: 2 })).toHaveText(heading)
@@ -115,6 +115,18 @@ test('dice odds react to steppers', async ({ page }) => {
   const before = await first.textContent()
   await page.locator('.stepper').nth(1).getByRole('button', { name: '+' }).click()
   await expect(first).not.toHaveText(before!)
+})
+
+test('dice odds stay valid with many dice and clues, never 100 %', async ({ page }) => {
+  await page.goto('./#/dice')
+  const [dice, clues] = [page.locator('.stepper').nth(0), page.locator('.stepper').nth(1)]
+  for (let i = 0; i < 6; i++) await dice.getByRole('button', { name: '+' }).click() // 10 dice
+  for (let i = 0; i < 4; i++) await clues.getByRole('button', { name: '+' }).click() // 4 clues
+  await expect(page.locator('.odds li')).toHaveCount(10)
+  const texts = await page.locator('.odds-p').allTextContents()
+  expect(texts.join(' ')).not.toContain('NaN')
+  expect(texts[0]).toMatch(/^99[.,]99 %$/)
+  expect(texts.every((t) => !/^100 %$/.test(t) && !/^0 %$/.test(t))).toBe(true)
 })
 
 test('language toggle and collection persist after reload', async ({ page }) => {

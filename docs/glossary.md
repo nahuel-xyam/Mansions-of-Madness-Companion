@@ -6,6 +6,8 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 - ✅ = confirmed in a Spanish source (`files/Resumen_reglas_MOM2.pdf`, Mauch8, based on the official Edge rulebooks; or `files/Mansiones_de_la_Locura_2_ed_-_Resumen_de_Reglas.pdf`)
 - ⚠️ = not found in the Spanish sources yet; best guess, verify against official Spanish cards/rulebooks before relying on it
 
+**App name:** "Companion" is never translated: "Mansions of Madness Companion" / "Las Mansiones de la Locura – Companion" (short: "MoM Companion" / "MdlL Companion").
+
 ## Expansions / Expansiones
 
 | EN | ES | |

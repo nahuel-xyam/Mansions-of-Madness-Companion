@@ -19,7 +19,8 @@ export default defineConfig({
     { name: 'en', use: { locale: 'en-US' } },
   ],
   webServer: {
-    command: `pnpm exec vite --port ${PORT} --strictPort`,
+    // --bypass-lock: run alongside your own `pnpm dev` (different port, separate server)
+    command: `pnpm exec vite --port ${PORT} --strictPort --bypass-lock`,
     url: `http://localhost:${PORT}/`,
     reuseExistingServer: !process.env.CI,
   },
