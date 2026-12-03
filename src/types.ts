@@ -98,7 +98,7 @@ export interface Card {
   image?: string
   /** Card text, from src/data/card-texts.json (unofficial transcription, not verified against the cards). */
   text?: LocalizedList
-  /** Double-sided card whose back we don't have. */
+  /** Double-sided card: its back is hidden in the game until an effect says otherwise, so the app never shows it. */
   backMissing?: boolean
   /** Where the text comes from: a fan transcription (default) or a photo of the card. */
   source?: 'fan' | 'card'

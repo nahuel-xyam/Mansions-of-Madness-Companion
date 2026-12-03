@@ -173,7 +173,7 @@
     },
     "anyTrait": "Cualquier tipo",
     "note": "Nombres oficiales de la app en español e inglés. Arma pesada, de filo o de fuego es lo que pregunta la app al atacar. El efecto de los objetos y hechizos está impreso en cada carta.",
-    "backMissing": "Carta de dos caras: no tenemos el texto del reverso.",
+    "backMissing": "Carta de dos caras: el reverso no se muestra a propósito. Míralo solo cuando un efecto te lo indique.",
     "unofficialText": "Texto no oficial, transcrito por fans (lindhardgaming.dk) y sin comprobar con la carta. Traducción propia.",
     "fromCardText": "Transcrito de una foto de la carta en inglés; traducción propia."
   }
