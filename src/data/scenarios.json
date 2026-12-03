@@ -1,0 +1,539 @@
+[
+  {
+    "id": "cycle-of-eternity",
+    "name": {
+      "en": "Cycle of Eternity",
+      "es": "El ciclo de la eternidad"
+    },
+    "description": {
+      "en": [
+        "After a rash of disappearances, your investigation brings you to the Vanderbilt mansion during a meeting of a particular astronomical society. Can you unravel the mystery before the Cycle of Eternity turns once more?"
+      ],
+      "es": [
+        "Mientras investigáis una oleada de desapariciones, vuestras pesquisas os conducen a la finca Vanderbilt, sede de un club privado de aficionados a la astronomía. ¿Lograréis desentrañar el misterio antes de que el ciclo de la eternidad vuelva a empezar?"
+      ]
+    },
+    "expansion": "core",
+    "difficulty": 2,
+    "minutes": [
+      60,
+      90
+    ],
+    "cover": "Scenario_CoE",
+    "esVerified": true
+  },
+  {
+    "id": "escape-from-innsmouth",
+    "name": {
+      "en": "Escape from Innsmouth",
+      "es": "Huida de Innsmouth"
+    },
+    "description": {
+      "en": [
+        "A shadow lies over Innsmouth. While looking into the mysterious happenings in the coastal town, you have run afoul of a powerful enemy. Can you survive the night, uncover the truth, and most importantly, escape with your lives?"
+      ],
+      "es": [
+        "Una sombra se cierne sobre Innsmouth. Investigando unas misteriosas desapariciones en este pueblo costero, habéis incurrido en la cólera de un poderoso enemigo. ¿Lograréis sobrevivir a la noche, descubrir la verdad y, lo más importante, escapar con vida?"
+      ]
+    },
+    "expansion": "core",
+    "difficulty": 4,
+    "minutes": [
+      90,
+      150
+    ],
+    "cover": "Scenario_EFI",
+    "esVerified": true
+  },
+  {
+    "id": "shattered-bonds",
+    "name": {
+      "en": "Shattered Bonds",
+      "es": "Lazos inquebrantables"
+    },
+    "description": {
+      "en": [
+        "After her return from a family vacation in the southern isles, Grace Bechman, a former associate, has begged for your help. Something terrible stalks the Bechman family. You must repair the shattered bonds that once protected the world and defend the Bechman family from their awful fate."
+      ],
+      "es": [
+        "A su regreso de unas vacaciones con la familia en las islas del sur, Grace Bechman, una antigua compañera vuestra, os ha pedido ayuda. Algo terrible acecha a la familia Bechman. Debéis reparar los lazos rotos que en un tiempo protegieron al mundo y salvar a la familia Bechman de su espantoso destino."
+      ]
+    },
+    "expansion": "core",
+    "difficulty": 5,
+    "minutes": [
+      120,
+      180
+    ],
+    "cover": "Scenario_SB",
+    "esVerified": true
+  },
+  {
+    "id": "rising-tide",
+    "name": {
+      "en": "Rising Tide",
+      "es": "Marea creciente"
+    },
+    "description": {
+      "en": [
+        "A terrible ritual is soon to be performed in Innsmouth. A mysterious letter provides six suspects, but both the true culprits and the nature of the ritual are unknown. The tide is rising in Innsmouth; you must uncover the town's dangerous secrets before it is too late."
+      ],
+      "es": [
+        "Un terrible ritual está a punto de celebrarse en Innsmouth. Una carta misteriosa menciona a seis sospechosos, pero ignoráis la identidad de los culpables y el propósito de la ceremonia. La marea está subiendo en Innsmouth; tenéis que desvelar sus secretos antes de que sea tarde."
+      ]
+    },
+    "expansion": "core",
+    "difficulty": 3,
+    "minutes": [
+      240,
+      360
+    ],
+    "cover": "Scenario_RT",
+    "esVerified": true
+  },
+  {
+    "id": "dearly-departed",
+    "name": {
+      "en": "Dearly Departed",
+      "es": "Toque de difuntos"
+    },
+    "description": {
+      "en": [
+        "Bodies of the recently deceased have been disappearing from morgues and fresh graves all over town. The Hangman's Hill cemetery has seen the worst of the thefts, and you are dead certain that it is no coincidence."
+      ],
+      "es": [
+        "Han desaparecido numerosos cuerpos de depósitos de cadáveres y tumbas abiertas en toda la ciudad. La mayoría de los robos han tenido lugar en el cementerio de la Colina del Ahorcado, y estáis seguros de que no se trata de una coincidencia."
+      ]
+    },
+    "expansion": "rn",
+    "difficulty": 5,
+    "minutes": [
+      120,
+      150
+    ],
+    "cover": "Scenario_DD",
+    "esVerified": true
+  },
+  {
+    "id": "cult-of-sentinel-hill",
+    "name": {
+      "en": "Cult of Sentinel Hill",
+      "es": "La secta de Sentinel Hill"
+    },
+    "description": {
+      "en": [
+        "While investigating the strange disasters plaguing Dunwich, some of the locals turn against you. What the violent cult plans to do up on Sentinel Hill is a mystery to you, but stopping them seems to be the only way to escape."
+      ],
+      "es": [
+        "¡Mientras investigáis los extraños percances que asolan Dunwich, sois atacados por un grupo de lugareños! Los planes de la violenta secta de Sentinel Hill son un misterio para vosotros, pero frustrarlos parece ser el único modo de escapar."
+      ]
+    },
+    "expansion": "sm",
+    "difficulty": 3,
+    "minutes": [
+      120,
+      150
+    ],
+    "cover": "Scenario_CoSH",
+    "esVerified": true
+  },
+  {
+    "id": "what-lies-within",
+    "name": {
+      "en": "What Lies Within",
+      "es": "Lo que acecha en el interior"
+    },
+    "description": {
+      "en": [
+        "A murder has taken place in Southside, but something has scared the police off the scene. A friend of yours on the force, worried that the patrol officers have wasted valuable time, sends you to–unofficially–take a look around."
+      ],
+      "es": [
+        "Se ha cometido un asesinato en el Barrio Sur, pero algo ha espantado a la policía del escenario del crimen. Un amigo que tenéis en el cuerpo, temiendo que los agentes hayan perdido un tiempo precioso, os ha llamado para que investiguéis de manera extraoficial."
+      ]
+    },
+    "expansion": "core",
+    "digital": true,
+    "difficulty": 4,
+    "minutes": [
+      120,
+      150
+    ],
+    "cover": "Scenario_WLW",
+    "esVerified": true
+  },
+  {
+    "id": "gates-of-silverwood-manor",
+    "name": {
+      "en": "Gates of Silverwood Manor",
+      "es": "Las puertas de la mansión Silverwood"
+    },
+    "description": {
+      "en": [
+        "Officer Tetsuo Mori has asked for your help with several missing persons cases. To solve the mystery, you must follow the disappearances to the one mysterious place all of the victims have in common: Silverwood Manor."
+      ],
+      "es": [
+        "El agente Tetsuo Mori os ha pedido ayuda para resolver varios casos de personas desaparecidas. Todas las pistas del misterio conducen al mismo sitio, un lugar que todas las desapariciones tienen en común: la mansión Silverwood."
+      ]
+    },
+    "expansion": "btt",
+    "difficulty": 4,
+    "minutes": [
+      120,
+      180
+    ],
+    "cover": "Scenario_GoSM",
+    "esVerified": true
+  },
+  {
+    "id": "vengeful-impulses",
+    "name": {
+      "en": "Vengeful Impulses",
+      "es": "La venganza está servida"
+    },
+    "description": {
+      "en": [
+        "An acquaintance named Thomas Carvey requests the pleasure of your company at a dinner party. Among his other invitees is the man or woman Carvey believes to be plotting his demise. Using the party as a cover, find out who is planning Carvey's murder and why."
+      ],
+      "es": [
+        "Thomas Carvey, un conocido vuestro, os ha invitado a una cena formal en su mansión. Carvey cree que uno de los asistentes está planeando su asesinato. Infiltraos en la fiesta para averiguar quién pretende matar a Carvey y por qué."
+      ]
+    },
+    "expansion": "btt",
+    "difficulty": 2,
+    "minutes": [
+      90,
+      120
+    ],
+    "cover": "Scenario_VI",
+    "esVerified": true
+  },
+  {
+    "id": "dark-reflections",
+    "name": {
+      "en": "Dark Reflections",
+      "es": "Reflejos oscuros"
+    },
+    "description": {
+      "en": [
+        "Aspiring novelist Ada Miller insisted something was wrong with the country estate she inherited from her great aunt. Her publisher believed it was all Ada's writerly imagination until she missed her deadline–and the train back to Arkham she swore she was taking. Now you must uncover what caused Ada to vanish and what she feared in her isolated country manor."
+      ],
+      "es": [
+        "La aspirante a novelista Ada Miller insistía en que algo no iba bien en la casa de campo que había heredado de su tía abuela. Su editor creía que todo era fruto de su imaginación de escritora, hasta que Ada no entregó a tiempo su manuscrito… ni tomó el tren de vuelta a Arkham que juró que tomaría. Ahora debéis descubrir qué hizo desaparecer a Ada y qué temía en su aislada mansión de campo."
+      ]
+    },
+    "expansion": "core",
+    "digital": true,
+    "difficulty": 3,
+    "minutes": [
+      180,
+      240
+    ],
+    "cover": "Scenario_DR",
+    "esVerified": false
+  },
+  {
+    "id": "astral-alchemy",
+    "name": {
+      "en": "Astral Alchemy",
+      "es": "Alquimia astral"
+    },
+    "description": {
+      "en": [
+        "Beasts from beyond the stars have been led to Arkham, and now they are stalking the shadowed halls of Miskatonic University. With your strength and the help of the academic elite, you just might be able to push the astral abominations back from whence they came."
+      ],
+      "es": [
+        "Monstruos venidos de más allá de las estrellas han sido invocados en Arkham y vagan por los oscuros pasillos de la Universidad Miskatonic. Con vuestra pericia y la colaboración de la flor y nata del profesorado, tal vez logréis desterrar a estas abominaciones astrales al lugar del que proceden."
+      ]
+    },
+    "expansion": "soa",
+    "difficulty": 4,
+    "minutes": [
+      90,
+      120
+    ],
+    "cover": "Scenario_AA",
+    "esVerified": true
+  },
+  {
+    "id": "ill-fated-exhibit",
+    "name": {
+      "en": "Ill-Fated Exhibit",
+      "es": "La exposición maldita"
+    },
+    "description": {
+      "en": [
+        "An upcoming exhibition at Miskatonic Museum is marred by the assistant curator's insistence that a new artifact is the cause of a string of strange deaths. Deduce which artifact is killing those who view it before the curse catches up with you.",
+        "Note: This scenario is a mystery. Players may wish to take notes while playing this scenario."
+      ],
+      "es": [
+        "Una exposición en el museo Miskatonic se ve entorpecida por las objeciones de la comisaria adjunta, quien afirma que uno de los artefactos es el causante de una serie de muertes inexplicables. Descubrid cuál de ellos es antes de sucumbir a su maldición.",
+        "Nota: Este escenario plantea un misterio. Se recomienda tomar notas durante la partida."
+      ]
+    },
+    "expansion": "soa",
+    "difficulty": 5,
+    "minutes": [
+      120,
+      180
+    ],
+    "cover": "Scenario_IFE",
+    "esVerified": true
+  },
+  {
+    "id": "gangs-of-arkham",
+    "name": {
+      "en": "Gangs of Arkham",
+      "es": "Guerra de bandas en Arkham"
+    },
+    "description": {
+      "en": [
+        "After a violent murder, tensions are rising between the Sheldon and O'Bannion gangs. The mutilation caused by the murderer is nothing short of unnatural and you are compelled to investigate. Can you discover the facts behind the murder before all-out war is declared between the gangs?"
+      ],
+      "es": [
+        "Un violento crimen ha acentuado la tensión entre las bandas de Sheldon y O'Bannion. La víctima presenta mutilaciones de carácter inusual; el caso suscita demasiado interés para ignorarlo. ¿Lograréis descubrir la verdad tras el asesinato antes de que las bandas declaren una guerra abierta?"
+      ]
+    },
+    "expansion": "soa",
+    "difficulty": 3,
+    "minutes": [
+      180,
+      240
+    ],
+    "cover": "Scenario_GoA",
+    "esVerified": true
+  },
+  {
+    "id": "the-twilight-diadem",
+    "name": {
+      "en": "The Twilight Diadem",
+      "es": "La Diadema del Crepúsculo"
+    },
+    "description": {
+      "en": [
+        "Every year, the streets of Arkham light up with the celebration of the Twilight Fair, hosted and funded by the Silver Twilight Lodge. However, Mary Ann Chase has discovered a chilling secret lurking at the heart of the festivities. Do you have the courage to oppose the wealthy and powerful Silver Twilight Lodge, or will their scheme claim another innocent soul?"
+      ],
+      "es": [
+        "Todos los años, las calles de Arkham se iluminan con la celebración de la Feria del Crepúsculo, organizada y financiada por la Logia del Crepúsculo de Plata. No obstante, Mary Ann Chase ha descubierto que los festejos ocultan un secreto de lo más escalofriante. ¿Tenéis el valor necesario para enfrentaros a la acaudalada e influyente Logia del Crepúsculo de Plata y evitar que sus pérfidos planes acaben con otra vida inocente?"
+      ]
+    },
+    "expansion": "sot",
+    "difficulty": 4,
+    "minutes": [
+      180,
+      240
+    ],
+    "cover": "Scenario_TD",
+    "esVerified": true
+  },
+  {
+    "id": "behind-closed-doors",
+    "name": {
+      "en": "Behind Closed Doors",
+      "es": "A puerta cerrada"
+    },
+    "description": {
+      "en": [
+        "You awaken in a cold cell with nothing but your clothes on your back and the trinkets in your pockets. Through the walls you hear other desperate strangers that share your plight. You must band together to escape, or else risk succumbing to whatever dreadful fate your captors have prepared."
+      ],
+      "es": [
+        "Despertáis en una fría celda; os lo han quitado todo, salvo la ropa y lo que llevabais en los bolsillos. Al otro lado de las paredes oís las voces de otros prisioneros desesperados que comparten vuestro infortunio. Debéis trabajar en equipo para escapar si no queréis sucumbir al terrible destino que os aguarda en manos de vuestros captores."
+      ]
+    },
+    "expansion": "sot",
+    "difficulty": 3,
+    "minutes": [
+      120,
+      150
+    ],
+    "cover": "Scenario_BCD",
+    "esVerified": true
+  },
+  {
+    "id": "altered-fates",
+    "name": {
+      "en": "Altered Fates",
+      "es": "Destinos alterados"
+    },
+    "description": {
+      "en": [
+        "Lady Helena, the woman who hired you, is abducted through a polychromatic portal before your eyes! With the portal closing and only moments to act, you must decide who will follow into the unknown. Will you be able to work together even while torn apart?"
+      ],
+      "es": [
+        "¡Lady Helena, la mujer que os contrató, es arrastrada ante vuestros ojos a través de un portal policromático! Con el portal cerrándose y apenas unos instantes para actuar, debéis decidir quién la seguirá hacia lo desconocido. ¿Seréis capaces de colaborar incluso estando separados?"
+      ]
+    },
+    "expansion": "core",
+    "digital": true,
+    "difficulty": 3,
+    "minutes": [
+      90,
+      120
+    ],
+    "cover": "Scenario_AF",
+    "esVerified": false
+  },
+  {
+    "id": "murder-on-the-stargazer-majestic",
+    "name": {
+      "en": "Murder on the Stargazer Majestic",
+      "es": "Asesinato en el Stargazer Majestic"
+    },
+    "description": {
+      "en": [
+        "A brutal murder begins an ancient ritual aboard the Stargazer Majestic. With an unnatural storm brewing around the luxury dirigible, you must discover the murderer before the fabric of reality unravels."
+      ],
+      "es": [
+        "Un brutal asesinato marca el inicio de un ritual antiguo a bordo del [i]Stargazer Majestic[/i]. El lujoso dirigible se halla atrapado en una tormenta misteriosa, y tenéis que descubrir quién es el asesino antes de que el tejido de la realidad se desmorone."
+      ]
+    },
+    "expansion": "hj",
+    "difficulty": 3,
+    "minutes": [
+      90,
+      150
+    ],
+    "cover": "scenario_MotSM",
+    "esVerified": true
+  },
+  {
+    "id": "10-50-to-arkham",
+    "name": {
+      "en": "10:50 to Arkham",
+      "es": "Tren de las 10:50 a Arkham"
+    },
+    "description": {
+      "en": [
+        "A simple train ride to Arkham quickly turns perilous when passengers begin to disappear around you. You must solve the mystery of your fellow passengers’ final fates, before you, too, are lost forever."
+      ],
+      "es": [
+        "Un viaje ordinario en tren a Arkham pronto adquiere un cariz más peligroso cuando los pasajeros comienzan a desaparecer. Debéis resolver el misterio antes de que vosotros también desaparezcáis para siempre."
+      ]
+    },
+    "expansion": "hj",
+    "difficulty": 4,
+    "minutes": [
+      90,
+      120
+    ],
+    "cover": "scenario_1050",
+    "esVerified": true
+  },
+  {
+    "id": "hidden-depths",
+    "name": {
+      "en": "Hidden Depths",
+      "es": "Profundidades ignotas"
+    },
+    "description": {
+      "en": [
+        "The engines of the ocean liner RMS [i]Morgana[/i] have been sabotaged! As the ship sinks, there is little time to evacuate, and even less time to discover the identity of the saboteur. Your oldest alliances come into question as you struggle to reach safety."
+      ],
+      "es": [
+        "¡Alguien ha saboteado los motores del transatlántico [i]RMS Morgana[/i]! El buque se está hundiendo; apenas hay tiempo para evacuar a los pasajeros, y mucho menos para descubrir la identidad del saboteador. Vuestra lealtad quedará en tela de juicio en esta desesperada carrera por la supervivencia."
+      ]
+    },
+    "expansion": "hj",
+    "difficulty": 5,
+    "minutes": [
+      120,
+      180
+    ],
+    "cover": "scenario_HD",
+    "esVerified": true
+  },
+  {
+    "id": "the-jungle-awakens",
+    "name": {
+      "en": "The Jungle Awakens",
+      "es": "La selva ha despertado"
+    },
+    "description": {
+      "en": [
+        "A garden party in Arkham shows off the host's recent acquisitions from his South American expedition. However, when the manicured lawn and trimmed hedge are mysteriously overtaken by vines, ferns, and towering jungle trees, the guests find that taking relics out of the jungle can have ruinous consequences..."
+      ],
+      "es": [
+        "Durante una fiesta al aire libre en Arkham, el anfitrión exhibe los hallazgos realizados en su reciente expedición a Sudamérica. Pero cuando el recortado césped y los setos decorativos quedan misteriosamente sustituidos por enredaderas, helechos e imponentes árboles tropicales, los invitados descubren que sacar reliquias de la selva puede tener consecuencias desastrosas..."
+      ]
+    },
+    "expansion": "pots",
+    "difficulty": 3,
+    "minutes": [
+      90,
+      120
+    ],
+    "cover": "scenario_TJA",
+    "esVerified": true
+  },
+  {
+    "id": "into-the-dark",
+    "name": {
+      "en": "Into the Dark",
+      "es": "Expedición a las tinieblas"
+    },
+    "description": {
+      "en": [
+        "A South American expedition requests your assistance with their work, but they have one curious rule: while in the jungle, you must avoid the darkness at all cost. With the sun setting and the expedition team awaiting your arrival at their camp, you cannot help but wonder what lies behind the harmless superstition."
+      ],
+      "es": [
+        "Una expedición a Sudamérica ha solicitado vuestros servicios, pero tienen una regla muy peculiar: cuando estéis en la selva, debéis evitar la oscuridad a toda costa. En plena puesta de sol, mientras la expedición aguarda vuestra llegada al campamento base, no podéis evitar preguntaros qué se esconde tras esta inofensiva superstición."
+      ]
+    },
+    "expansion": "pots",
+    "difficulty": 4,
+    "minutes": [
+      150,
+      180
+    ],
+    "cover": "scenario_ItD",
+    "esVerified": true
+  },
+  {
+    "id": "lost-temple-of-yig",
+    "name": {
+      "en": "Lost Temple of Yig",
+      "es": "El templo perdido de Yig"
+    },
+    "description": {
+      "en": [
+        "In ancient halls of stone, serpent priests attempt to reforge their broken bonds with their god, Yig. Their success could herald the end of humanity, unless you can pass the mysterious trials of the temple and put a stop to their nefarious plot first!"
+      ],
+      "es": [
+        "En antiquísimas estancias de piedra, unos sacerdotes de los hombres serpiente tratan de restablecer el vínculo roto con su deidad, Yig. ¡Su éxito podría augurar el fin de la humanidad, a menos que logréis superar las misteriosas pruebas del templo y poner fin a sus malignos planes!"
+      ]
+    },
+    "expansion": "pots",
+    "difficulty": 5,
+    "minutes": [
+      90,
+      120
+    ],
+    "cover": "scenario_LotST",
+    "esVerified": true
+  },
+  {
+    "id": "turn-of-a-page",
+    "name": {
+      "en": "Turn of a Page",
+      "es": "Una vuelta de hoja"
+    },
+    "description": {
+      "en": [
+        "A local esoterica shop has recently come into possession of a shipment of artifacts recovered from under the sea. The shop itself has a reputation for strange occurrences, but if you are bold, you could secure one or more of these powerful items...for a doom is rising in Arkham.",
+        "An Arkham Horror: The Card Game Narrative Tie-In"
+      ],
+      "es": [
+        "Recientemente, una tienda local de artículos esotéricos ha recibido un lote de artefactos recuperados del fondo del mar. La tienda es célebre por su relación con diversos sucesos inexplicables, pero ciertos individuos audaces intentarán hacerse con algunas de sus poderosas reliquias... porque una catástrofe inminente se cierne sobre Arkham.",
+        "Un escenario narrativo que enlaza con la nueva campaña de [i]Arkham Horror: El juego de cartas[/i]"
+      ]
+    },
+    "expansion": "core",
+    "digital": true,
+    "difficulty": 5,
+    "minutes": [
+      120,
+      180
+    ],
+    "cover": "Scenario_ToaP",
+    "esVerified": true
+  }
+]

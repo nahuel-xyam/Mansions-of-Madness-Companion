@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { useCollection } from '../collection'
-import { expansions } from '../data'
+import { expansions, homeArt } from '../data'
 
 // Public-domain art, see public/art/pd/CREDITS.md
 const art = (file: string) => `url(${import.meta.env.BASE_URL}art/pd/${file}.webp)`
@@ -11,6 +11,7 @@ const SECTIONS = [
   { to: '/monsters', key: 'monsters', icon: '☠', art: 'montfort-colossal-octopus-kraken' },
   { to: '/investigators', key: 'investigators', icon: '⚲', art: 'flammarion-woodcut-edge-of-cosmos' },
   { to: '/dice', key: 'dice', icon: '⚄', art: 'haeckel-actiniae-sea-anemones' },
+  { to: '/scenarios', key: 'scenarios', icon: '❖', art: 'weird-tales-1923-10-cover' },
 ] as const
 
 export function Home() {
@@ -18,7 +19,9 @@ export function Home() {
   const { owned } = useCollection()
   return (
     <div className="home">
-      <section className="hero has-art" style={{ backgroundImage: `linear-gradient(to bottom, rgba(20,17,15,0.35), rgba(20,17,15,0.92)), ${art('clarke-fall-of-the-house-of-usher')}` }}>
+      <section className="hero has-art" style={{ backgroundImage: homeArt
+        ? `linear-gradient(to bottom, rgba(20,17,15,0.05) 30%, rgba(20,17,15,0.85)), url(${homeArt})`
+        : `linear-gradient(to bottom, rgba(20,17,15,0.35), rgba(20,17,15,0.92)), ${art('clarke-fall-of-the-house-of-usher')}` }}>
         <h1>{t('app.name')}</h1>
         <p>{t('app.tagline')}</p>
       </section>

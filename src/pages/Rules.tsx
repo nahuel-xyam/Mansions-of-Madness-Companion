@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { BackButton, Chip, ExpansionTag, SearchBox } from '../components/bits'
 import { useCollection } from '../collection'
-import { ruleAvailable, ruleById, rules } from '../data'
+import { ruleArt, ruleAvailable, ruleById, rules } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { RuleCategory } from '../types'
@@ -63,6 +63,7 @@ export function RuleDetail() {
   const { has } = useCollection()
   const rule = ruleById[id]
   if (!rule) return <div className="page"><BackButton /><p className="empty">{t('common.noResults')}</p></div>
+  const art = ruleArt(rule.id)
 
   return (
     <article className="page rule-detail">
@@ -74,6 +75,16 @@ export function RuleDetail() {
         </span>
       </header>
       <p className="lead">{loc(rule.summary)}</p>
+      {art.length > 0 && (
+        <div className="rule-art">
+          {art.map((a) => (
+            <figure key={a.src}>
+              <img src={a.src} alt={a.variant ? `${loc(rule.title)} (${t(`rule.art.${a.variant}`)})` : loc(rule.title)} />
+              {a.variant && <figcaption>{t(`rule.art.${a.variant}`)}</figcaption>}
+            </figure>
+          ))}
+        </div>
+      )}
       <ul className="bullets">
         {rule.body[lang].map((line, i) => <li key={i}>{line}</li>)}
       </ul>

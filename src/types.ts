@@ -54,3 +54,20 @@ export interface Rule {
   body: LocalizedList
   related: string[]
 }
+
+export interface Scenario {
+  id: string
+  name: Localized
+  /** Paragraphs; may contain [i]…[/i] italics, as in the app's own text. */
+  description: LocalizedList
+  expansion: ExpansionId
+  /** Sold in the app as a paid digital scenario; plays with the base game's components. */
+  digital?: boolean
+  /** 1–5, as rated in the app. */
+  difficulty: number
+  /** Expected play time in minutes: [min, max]. */
+  minutes: [number, number]
+  /** Texture name in the Steam app the cover came from. */
+  cover: string
+  esVerified: boolean
+}

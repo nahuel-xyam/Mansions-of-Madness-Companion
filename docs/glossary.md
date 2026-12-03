@@ -143,3 +143,33 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Overgrowth (Path of the Serpent) | Maleza | ✅ |
 | Tile displacement / overlap | Desplazamiento / solapamiento de módulos | ✅ |
 | Cardinal directions | Puntos cardinales | ✅ |
+
+## Scenarios / Escenarios
+
+Titles as the official app shows them in Spanish (sentence case). ⚠️ = digital scenario the app never translated; Spanish title is ours.
+
+| EN | ES | Product | |
+|---|---|---|---|
+| Cycle of Eternity | El ciclo de la eternidad | Core | ✅ |
+| Escape from Innsmouth | Huida de Innsmouth | Core | ✅ |
+| Shattered Bonds | Lazos inquebrantables | Core | ✅ |
+| Rising Tide | Marea creciente | Core | ✅ |
+| Dearly Departed | Toque de difuntos | RN | ✅ |
+| Cult of Sentinel Hill | La secta de Sentinel Hill | SM | ✅ |
+| What Lies Within | Lo que acecha en el interior | Core (digital) | ✅ |
+| Gates of Silverwood Manor | Las puertas de la mansión Silverwood | BtT | ✅ |
+| Vengeful Impulses | La venganza está servida | BtT | ✅ |
+| Dark Reflections | Reflejos oscuros | Core (digital) | ⚠️ |
+| Astral Alchemy | Alquimia astral | SoA | ✅ |
+| Ill-Fated Exhibit | La exposición maldita | SoA | ✅ |
+| Gangs of Arkham | Guerra de bandas en Arkham | SoA | ✅ |
+| The Twilight Diadem | La Diadema del Crepúsculo | SoT | ✅ |
+| Behind Closed Doors | A puerta cerrada | SoT | ✅ |
+| Altered Fates | Destinos alterados | Core (digital) | ⚠️ |
+| Murder on the Stargazer Majestic | Asesinato en el Stargazer Majestic | HJ | ✅ |
+| 10:50 to Arkham | Tren de las 10:50 a Arkham | HJ | ✅ |
+| Hidden Depths | Profundidades ignotas | HJ | ✅ |
+| The Jungle Awakens | La selva ha despertado | PotS | ✅ |
+| Into the Dark | Expedición a las tinieblas | PotS | ✅ |
+| Lost Temple of Yig | El templo perdido de Yig | PotS | ✅ |
+| Turn of a Page | Una vuelta de hoja | Core (digital) | ✅ |

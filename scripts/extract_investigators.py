@@ -37,6 +37,9 @@ EN_FIX = {
     "cannot become Stunned or Restrained": "cannot become Stunned or Restrained.",
 }
 
+# Typos in the source list -> official name
+NAME_FIX = {"Jim Culvert": "Jim Culver"}
+
 # name -> (title_es, ability_es)
 ES = {
     '"Ashcan" Pete': ("El Vagabundo", "Empiezas la partida con el Objeto único Duke."),
@@ -57,7 +60,7 @@ ES = {
     "Gloria Goldberg": ("La Escritora", "Al comienzo de tu turno, si no tienes Pistas, gana 1 Pista."),
     "Harvey Walters": ("El Profesor", "Acción: Otro investigador dentro de tu alcance gana 1 Pista. Activa esta capacidad solo una vez por ronda."),
     "Jenny Barnes": ("La Diletante", "Acción: Si no tienes Pistas, gana 2 Pistas y descarta 1 carta de Horror."),
-    "Jim Culvert": ("El Músico", "Empiezas la partida con el Objeto único Trompeta Dorada."),
+    "Jim Culver": ("El Músico", "Empiezas la partida con el Objeto único Trompeta Dorada."),
     "Joe Diamond": ("El Detective Privado", "Si gastas una Pista para convertir una Investigación en un Éxito, puedes convertir hasta dos Investigaciones en Éxitos."),
     "Kate Winthrop": ("La Científica", "Empiezas la partida con el Objeto único Estabilizador de Flujo."),
     "Leo Anderson": ("El Jefe de Expedición", "Una vez por ronda, cuando realices una acción de movimiento, otro investigador puede moverse 1 espacio."),
@@ -114,6 +117,7 @@ def main() -> None:
         if not m:
             continue
         name = m["name"].strip()
+        name = NAME_FIX.get(name, name)
         ability = m["ability"].strip()
         for bad, good in EN_FIX.items():
             ability = ability.replace(bad, good)

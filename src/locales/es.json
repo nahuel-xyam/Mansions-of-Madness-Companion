@@ -11,7 +11,8 @@
     "monsters": "Monstruos",
     "investigators": "Investigadores",
     "dice": "Dados",
-    "settings": "Ajustes"
+    "settings": "Ajustes",
+    "scenarios": "Escenarios"
   },
   "common": {
     "search": "Buscar…",
@@ -28,7 +29,8 @@
     "monstersDesc": "Percepción, Horror y Agresividad",
     "investigatorsDesc": "Capacidades y atributos",
     "diceDesc": "Probabilidad de superar una tirada",
-    "collection": "Tu colección: {{count}} de {{total}} productos activos"
+    "collection": "Tu colección: {{count}} de {{total}} productos activos",
+    "scenariosDesc": "Dificultad, duración y productos"
   },
   "categories": {
     "turn": "Ronda y fases",
@@ -109,5 +111,28 @@
     "conversion": "Kit de conversión",
     "about": "Acerca de",
     "version": "Versión {{version}}"
+  },
+  "rule": {
+    "art": {
+      "indoor": "Interior",
+      "outdoor": "Exterior"
+    }
+  },
+  "scenario": {
+    "difficulty": "Dificultad",
+    "duration": "Duración",
+    "minutes": "{{min}}–{{max}} min",
+    "digital": "Digital",
+    "digitalHint": "Escenario de pago dentro de la app; se juega con los componentes del juego básico.",
+    "sort": {
+      "order": "Publicación",
+      "name": "Nombre",
+      "difficulty": "Dificultad",
+      "duration": "Duración"
+    },
+    "played": "Jugados",
+    "unplayed": "Sin jugar",
+    "markPlayed": "Jugado",
+    "playedCount": "{{played}} de {{total}} jugados"
   }
 }

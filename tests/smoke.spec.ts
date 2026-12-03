@@ -20,7 +20,7 @@ test('home renders in the browser language', async ({ page }, info) => {
   await page.goto('./')
   const es = isEs(info.project.use.locale)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(es ? /Mansiones de la Locura/ : /Mansions of Madness/)
-  await expect(page.locator('.tile')).toHaveCount(4)
+  await expect(page.locator('.tile')).toHaveCount(5)
 })
 
 test('navigates through every section via the bottom nav', async ({ page }, info) => {
@@ -67,6 +67,46 @@ test('investigator detail shows stats and ability', async ({ page }) => {
   await page.locator('.inv-row', { hasText: 'Ashcan' }).click()
   await expect(page.getByRole('heading', { level: 2 })).toHaveText('"Ashcan" Pete')
   await expect(page.locator('.skills > div')).toHaveCount(6)
+})
+
+test('scenarios list follows the collection and opens a detail page', async ({ page }) => {
+  await page.goto('./#/scenarios')
+  await expect(page.locator('.scen-row')).toHaveCount(23)
+  await page.getByRole('searchbox').fill('10:50')
+  const row = page.locator('.scen-row')
+  await expect(row).toHaveCount(1)
+  await row.click()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText(/10:50/)
+  await expect(page.locator('.scen-blurb p').first()).not.toBeEmpty()
+
+  // Disable Horrific Journeys: its three scenarios disappear
+  await page.goto('./#/settings')
+  await page.locator('.toggle').filter({ has: page.locator('.exp-hj') }).locator('input').uncheck()
+  await page.goto('./#/scenarios')
+  await expect(page.locator('.scen-row')).toHaveCount(20)
+})
+
+test('scenarios can be marked as played and filtered, and it persists', async ({ page }) => {
+  await page.goto('./#/scenarios')
+  const items = page.locator('.scen-item')
+  await expect(items).toHaveCount(23)
+  await items.nth(0).locator('.played-toggle').click()
+  await items.nth(1).locator('.played-toggle').click()
+  await expect(page.locator('.scen-item.is-played')).toHaveCount(2)
+
+  const filters = page.locator('.chips').nth(1).locator('.chip')
+  await filters.nth(1).click() // not played
+  await expect(items).toHaveCount(21)
+  await filters.nth(2).click() // played
+  await expect(items).toHaveCount(2)
+
+  await page.reload()
+  await expect(page.locator('.scen-item.is-played')).toHaveCount(2)
+  // Unmark from the detail page
+  await page.locator('.scen-item.is-played .scen-row').first().click()
+  await page.locator('.played-check input').uncheck()
+  await page.goto('./#/scenarios')
+  await expect(page.locator('.scen-item.is-played')).toHaveCount(1)
 })
 
 test('dice odds react to steppers', async ({ page }) => {

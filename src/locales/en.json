@@ -11,7 +11,8 @@
     "monsters": "Monsters",
     "investigators": "Investigators",
     "dice": "Dice",
-    "settings": "Settings"
+    "settings": "Settings",
+    "scenarios": "Scenarios"
   },
   "common": {
     "search": "Search…",
@@ -28,7 +29,8 @@
     "monstersDesc": "Awareness, horror and brawn",
     "investigatorsDesc": "Abilities and attributes",
     "diceDesc": "Odds of passing a test",
-    "collection": "Your collection: {{count}} of {{total}} products enabled"
+    "collection": "Your collection: {{count}} of {{total}} products enabled",
+    "scenariosDesc": "Difficulty, duration and products"
   },
   "categories": {
     "turn": "Round & phases",
@@ -109,5 +111,28 @@
     "conversion": "Conversion Kit",
     "about": "About",
     "version": "Version {{version}}"
+  },
+  "rule": {
+    "art": {
+      "indoor": "Indoor",
+      "outdoor": "Outdoor"
+    }
+  },
+  "scenario": {
+    "difficulty": "Difficulty",
+    "duration": "Duration",
+    "minutes": "{{min}}–{{max}} min",
+    "digital": "Digital",
+    "digitalHint": "Paid in-app scenario; plays with the base game's components.",
+    "sort": {
+      "order": "Release",
+      "name": "Name",
+      "difficulty": "Difficulty",
+      "duration": "Duration"
+    },
+    "played": "Played",
+    "unplayed": "Not played",
+    "markPlayed": "Played",
+    "playedCount": "{{played}} of {{total}} played"
   }
 }
