@@ -39,11 +39,12 @@ pnpm android:apk     # → android/app/build/outputs/apk/debug/app-debug.apk
 
 ### Data / Datos
 
-- `src/data/*.json`: rules, monsters, investigators and expansions, every text in `{ "en", "es" }`.
+- `src/data/*.json`: rules, monsters, investigators, scenarios, cards, turn guide and expansions, every text in `{ "en", "es" }`.
 - `docs/glossary.md`: canonical EN↔ES terminology.
 - `scripts/extract_investigators.py`: regenerates `investigators.json` from the source PDF in `files/`.
 - `scripts/extract_steam_art.py` + `scripts/convert_steam_art.py`: extract the official art from the Steam app and convert it into the webp files in `src/assets/official/` that the app uses (© Fantasy Flight Games). The raw dump in `src/assets/official/steam/` is git-ignored.
 - `scripts/extract_steam_scenarios.py`: regenerates `scenarios.json` from the Steam app's data.
+- `scripts/extract_steam_cards.py`: regenerates `cards.json` (official names, product and attack type of items, spells and conditions) from the Steam app's data. Card texts are not in the app; the condition texts in `card-texts.json` are written by hand (unofficial transcription), and the backs of double-sided cards are deliberately left out.
 - `public/art/pd/`: public-domain art, credits in `public/art/pd/CREDITS.md`.
 
 ---
