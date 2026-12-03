@@ -14,7 +14,8 @@
     "settings": "Settings",
     "scenarios": "Scenarios",
     "turn": "Turn guide",
-    "search": "Search"
+    "search": "Search",
+    "cards": "Cards"
   },
   "common": {
     "search": "Search…",
@@ -33,7 +34,8 @@
     "diceDesc": "Odds of passing a test",
     "collection": "Your collection: {{count}} of {{total}} products enabled",
     "scenariosDesc": "Difficulty, duration and products",
-    "turnDesc": "Round phases, step by step"
+    "turnDesc": "Round phases, step by step",
+    "cardsDesc": "Items, spells and conditions"
   },
   "categories": {
     "turn": "Round & phases",
@@ -147,6 +149,29 @@
     }
   },
   "search": {
-    "hint": "Search rules, monsters, investigators and scenarios, in English or Spanish."
+    "hint": "Search rules, monsters, investigators, cards and scenarios, in English or Spanish."
+  },
+  "card": {
+    "kinds": {
+      "common": "Common Items",
+      "unique": "Unique Items",
+      "spell": "Spells",
+      "condition": "Conditions"
+    },
+    "kind": {
+      "common": "Common Item",
+      "unique": "Unique Item",
+      "spell": "Spell",
+      "condition": "Condition"
+    },
+    "traits": {
+      "heavy": "Heavy Weapon",
+      "bladed": "Bladed Weapon",
+      "firearm": "Firearm",
+      "attackSpell": "Attack Spell",
+      "light": "Light Source"
+    },
+    "anyTrait": "Any type",
+    "note": "Official names from the app, in English and Spanish. Heavy, Bladed and Firearm are what the app asks for when you attack. Each card's effect is printed on the card."
   }
 }

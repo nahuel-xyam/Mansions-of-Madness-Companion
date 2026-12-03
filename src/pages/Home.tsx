@@ -10,6 +10,7 @@ const SECTIONS = [
   { to: '/rules', key: 'rules', icon: '❦', art: 'alchemy-three-tiered-diagram' },
   { to: '/monsters', key: 'monsters', icon: '☠', art: 'montfort-colossal-octopus-kraken' },
   { to: '/investigators', key: 'investigators', icon: '⚲', art: 'flammarion-woodcut-edge-of-cosmos' },
+  { to: '/cards', key: 'cards', icon: '✧', art: 'dore-paradise-lost-satan' },
   { to: '/turn', key: 'turn', icon: '☾', art: 'dore-inferno-charon' },
   { to: '/dice', key: 'dice', icon: '⚄', art: 'haeckel-actiniae-sea-anemones' },
   { to: '/scenarios', key: 'scenarios', icon: '❖', art: 'weird-tales-1923-10-cover' },

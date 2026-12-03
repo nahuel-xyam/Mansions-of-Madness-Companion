@@ -1,4 +1,5 @@
-import type { Expansion, ExpansionId, Investigator, Monster, Rule, Scenario, TurnStep } from '../types'
+import type { Card, Expansion, ExpansionId, Investigator, Monster, Rule, Scenario, TurnStep } from '../types'
+import cardsJson from './cards.json'
 import expansionsJson from './expansions.json'
 import investigatorsJson from './investigators.json'
 import monstersJson from './monsters.json'
@@ -13,6 +14,7 @@ export const investigators = investigatorsJson as Investigator[]
 export const rules = [...rulesJson, ...rulesExpansionsJson] as Rule[]
 export const scenarios = scenariosJson as Scenario[]
 export const turnSteps = turnJson as TurnStep[]
+export const cards = cardsJson as Card[]
 
 export const expansionById = Object.fromEntries(expansions.map((e) => [e.id, e])) as Record<ExpansionId, Expansion>
 /** A rule is shown if the user owns its expansion or any other product that uses it. */
@@ -30,17 +32,19 @@ const artFiles = import.meta.glob<string>(
     '../assets/official/scenarios/*.webp',
     '../assets/official/features/*.webp',
     '../assets/official/backgrounds/*.webp',
+    '../assets/official/cards/*.webp',
   ],
   { eager: true, query: '?url', import: 'default' },
 )
 
-function artFor(kind: 'investigators' | 'monsters' | 'scenarios', id: string): string | undefined {
+function artFor(kind: 'investigators' | 'monsters' | 'scenarios' | 'cards', id: string): string | undefined {
   return artFiles[`../assets/official/${kind}/${id}.webp`]
 }
 
 export const investigatorArt = (id: string) => artFor('investigators', id)
 export const monsterArt = (id: string) => artFor('monsters', id)
 export const scenarioArt = (id: string) => artFor('scenarios', id)
+export const cardArt = (id: string) => artFor('cards', id)
 /** The game's main-menu mansion scene, if generated locally. */
 export const homeArt: string | undefined = artFiles['../assets/official/backgrounds/home.webp']
 

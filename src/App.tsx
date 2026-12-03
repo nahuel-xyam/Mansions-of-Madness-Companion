@@ -1,5 +1,6 @@
 import { HashRouter, Route, Routes } from 'react-router'
 import { Layout } from './components/Layout'
+import { Cards } from './pages/Cards'
 import { Dice } from './pages/Dice'
 import { Home } from './pages/Home'
 import { InvestigatorDetail, Investigators } from './pages/Investigators'
@@ -22,6 +23,7 @@ export default function App() {
           <Route path="monsters" element={<Monsters />} />
           <Route path="investigators" element={<Investigators />} />
           <Route path="investigators/:id" element={<InvestigatorDetail />} />
+          <Route path="cards" element={<Cards />} />
           <Route path="scenarios" element={<Scenarios />} />
           <Route path="scenarios/:id" element={<ScenarioDetail />} />
           <Route path="dice" element={<Dice />} />

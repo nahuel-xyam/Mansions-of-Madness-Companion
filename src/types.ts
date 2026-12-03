@@ -82,3 +82,18 @@ export interface TurnStep {
   text: Localized
   related: string[]
 }
+
+export type CardKind = 'common' | 'unique' | 'spell' | 'condition'
+/** The attack categories the app asks for when attacking, plus Light Source. */
+export type CardTrait = 'heavy' | 'bladed' | 'firearm' | 'light' | 'attackSpell'
+
+/** A Common Item, Unique Item, Spell or Condition: official names only (the app has no card text). */
+export interface Card {
+  id: string
+  kind: CardKind
+  name: Localized
+  expansion: ExpansionId
+  traits: CardTrait[]
+  /** Texture name in the Steam app the icon came from. */
+  image?: string
+}

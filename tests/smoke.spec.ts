@@ -20,7 +20,7 @@ test('home renders in the browser language', async ({ page }, info) => {
   await page.goto('./')
   const es = isEs(info.project.use.locale)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(es ? /Mansiones de la Locura/ : /Mansions of Madness/)
-  await expect(page.locator('.tile')).toHaveCount(6)
+  await expect(page.locator('.tile')).toHaveCount(7)
 })
 
 test('navigates through every section via the bottom nav', async ({ page }, info) => {
@@ -196,4 +196,32 @@ test('global search finds rules, monsters and investigators and opens them', asy
   await page.getByRole('searchbox').fill('ashcan')
   await page.locator('.search-hit').first().click()
   await expect(page.getByRole('heading', { level: 2 })).toHaveText('"Ashcan" Pete')
+})
+
+test('cards: filter by kind and attack type, follow the collection, open from the global search', async ({ page }) => {
+  await page.goto('./#/cards')
+  await expect(page.locator('.card-item')).toHaveCount(165)
+  const kinds = page.locator('.chips').nth(0).locator('.chip')
+  await kinds.nth(4).click() // conditions
+  await expect(page.locator('.card-item')).toHaveCount(12)
+  // A condition with a rule of its own links to it
+  await page.locator('.card-row', { hasText: /Loco|Insane/ }).click()
+  await expect(page).toHaveURL(/#\/rules\/insane/)
+
+  await page.goto('./#/cards')
+  await page.locator('.chips').nth(1).locator('.chip').nth(3).click() // firearms
+  await expect(page.locator('.card-item')).toHaveCount(10)
+
+  // Disable Path of the Serpent: its 22 cards (2 of them conditions) disappear
+  await page.goto('./#/settings')
+  await page.locator('.toggle').filter({ has: page.locator('.exp-pots') }).locator('input').uncheck()
+  await page.goto('./#/cards')
+  await expect(page.locator('.card-item')).toHaveCount(143)
+
+  // The English name finds the card in Spanish mode too, and the global search opens it here
+  await page.goto('./#/search')
+  await page.getByRole('searchbox').fill('tommy gun')
+  await page.locator('.search-hit').first().click()
+  await expect(page).toHaveURL(/#\/cards\?q=/)
+  await expect(page.locator('.card-item')).toHaveCount(1)
 })

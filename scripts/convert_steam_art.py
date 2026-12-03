@@ -5,15 +5,16 @@ Reads src/assets/official/steam/ (never modified) and writes:
   steam/scenarios_fixed/            scenario covers restored to 3:4
   steam/features_clean/             map features with the green editor border removed
   steam/backgrounds/menu_composite.png   the main-menu mansion scene rebuilt from its layers
-  steam/webp/{investigators,monsters,scenarios,features}/   webp versions, named by app id
-and copies the webp files into src/assets/official/{investigators,monsters,scenarios,features,backgrounds}/,
+  steam/webp/{investigators,monsters,scenarios,features,cards}/   webp versions, named by app id
+and copies the webp files into src/assets/official/{investigators,monsters,scenarios,features,backgrounds,cards}/,
 which is what the app loads (committed; © Fantasy Flight Games). steam/ itself is git-ignored.
 
 The game stores oval art squashed into square textures and stretches it back
 when drawing. Matching each Oval_ portrait against its undistorted Circle_
 version gives a horizontal squash of 0.745 (±0.003 over all 40), i.e. 3:4.
 Investigators and scenarios use the restored ovals, trimmed to the oval.
-Scenario ids come from src/data/scenarios.json (scripts/extract_steam_scenarios.py).
+Scenario ids come from src/data/scenarios.json (scripts/extract_steam_scenarios.py),
+card ids from src/data/cards.json (scripts/extract_steam_cards.py).
 
 Usage: <venv with Pillow>/bin/python -I scripts/convert_steam_art.py
 """
@@ -148,7 +149,13 @@ def main() -> None:
 
     webp(compose_menu(), WEBP / "backgrounds" / "home.webp")
 
-    for kind in ("investigators", "monsters", "scenarios", "features", "backgrounds"):
+    # Item and Spell icons, found by the texture name the app uses for each card.
+    icons = {p.stem: p for folder in ("items/common", "items/unique", "spells") for p in (STEAM / folder).glob("*.png")}
+    for c in json.loads((ROOT / "src/data/cards.json").read_text()):
+        if c.get("image") in icons:
+            webp(Image.open(icons[c["image"]]).convert("RGBA"), WEBP / "cards" / f"{c['id']}.webp")
+
+    for kind in ("investigators", "monsters", "scenarios", "features", "backgrounds", "cards"):
         print(f"{publish(kind):4}  {kind}")
 
 

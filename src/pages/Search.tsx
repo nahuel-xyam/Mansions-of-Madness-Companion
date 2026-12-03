@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { ExpansionTag, SearchBox } from '../components/bits'
 import { useCollection } from '../collection'
-import { investigators, monsters, ruleAvailable, rules, scenarios } from '../data'
+import { cards, investigators, monsters, ruleAvailable, rules, scenarios } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { ExpansionId } from '../types'
@@ -56,6 +56,19 @@ export function Search() {
           .filter((i) => has(i.expansion))
           .filter((i) => matches(query, i.name, i.title.en, i.title.es, i.ability[lang]))
           .map((i): Hit => ({ key: i.id, to: `/investigators/${i.id}`, title: i.name, sub: loc(i.title), expansion: i.expansion })),
+      },
+      {
+        key: 'cards',
+        hits: cards
+          .filter((c) => has(c.expansion))
+          .filter((c) => matches(query, c.name.en, c.name.es))
+          .map((c): Hit => ({
+            key: c.id,
+            to: `/cards?q=${encodeURIComponent(c.name[lang])}`,
+            title: loc(c.name),
+            sub: [t(`card.kind.${c.kind}`), ...c.traits.map((tr) => t(`card.traits.${tr}`))].join(' · '),
+            expansion: c.expansion,
+          })),
       },
       {
         key: 'scenarios',

@@ -112,6 +112,10 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Hidden Depths (scenario) | Profundidades Ignotas | ✅ |
 | Righteous (Condition) | Virtuoso | ✅ |
 | Light source | Fuente de luz | ✅ |
+| Heavy Weapon | Arma pesada | ✅ |
+| Bladed Weapon | Arma de filo | ✅ |
+| Firearm | Arma de fuego | ✅ |
+| Attack Spell | Hechizo de ataque | ⚠️ |
 | Heavy weapon | Arma pesada | ✅ |
 | Bladed weapon | Arma de filo | ✅ |
 | Firearm | Arma de fuego | ✅ |

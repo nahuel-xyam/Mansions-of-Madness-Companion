@@ -1,0 +1,1898 @@
+[
+  {
+    "id": "18-derringer",
+    "kind": "common",
+    "name": {
+      "en": ".18 Derringer",
+      "es": "Derringer del .18"
+    },
+    "expansion": "core",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_18Derringer"
+  },
+  {
+    "id": "38-revolver",
+    "kind": "common",
+    "name": {
+      "en": ".38 Revolver",
+      "es": "Revólver del .38"
+    },
+    "expansion": "core",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_38Revolver"
+  },
+  {
+    "id": "45-automatic",
+    "kind": "common",
+    "name": {
+      "en": ".45 Automatic",
+      "es": "Automática del .45"
+    },
+    "expansion": "core",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_45Automatics"
+  },
+  {
+    "id": "2x4",
+    "kind": "common",
+    "name": {
+      "en": "2x4",
+      "es": "Tablón de madera"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_2x4"
+  },
+  {
+    "id": "arcane-manuscript",
+    "kind": "common",
+    "name": {
+      "en": "Arcane Manuscript",
+      "es": "Manuscrito arcano"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_ArcaneManuscript"
+  },
+  {
+    "id": "axe",
+    "kind": "common",
+    "name": {
+      "en": "Axe",
+      "es": "Hacha"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_Axe"
+  },
+  {
+    "id": "bandages",
+    "kind": "common",
+    "name": {
+      "en": "Bandages",
+      "es": "Vendas"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_Bandages"
+  },
+  {
+    "id": "brass-knuckles",
+    "kind": "common",
+    "name": {
+      "en": "Brass Knuckles",
+      "es": "Nudilleras"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_BrassKnuckles"
+  },
+  {
+    "id": "candles",
+    "kind": "common",
+    "name": {
+      "en": "Candles",
+      "es": "Velas"
+    },
+    "expansion": "core",
+    "traits": [
+      "light"
+    ],
+    "image": "CommonItem_Candles"
+  },
+  {
+    "id": "carbine-rifle",
+    "kind": "common",
+    "name": {
+      "en": "Carbine Rifle",
+      "es": "Carabina"
+    },
+    "expansion": "core",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_CarbineRifle"
+  },
+  {
+    "id": "crowbar",
+    "kind": "common",
+    "name": {
+      "en": "Crowbar",
+      "es": "Palanca"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_Crowbar"
+  },
+  {
+    "id": "dynamite",
+    "kind": "common",
+    "name": {
+      "en": "Dynamite",
+      "es": "Dinamita"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_Dynamite"
+  },
+  {
+    "id": "elder-sign-pendant",
+    "kind": "common",
+    "name": {
+      "en": "Elder Sign Pendant",
+      "es": "Colgante con símbolo arcano"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_ElderSignPendant"
+  },
+  {
+    "id": "elder-ward",
+    "kind": "common",
+    "name": {
+      "en": "Elder Ward",
+      "es": "Talismán protector"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_ElderWard"
+  },
+  {
+    "id": "fire-extinguisher",
+    "kind": "common",
+    "name": {
+      "en": "Fire Extinguisher",
+      "es": "Extintor"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_FireExtinguisher"
+  },
+  {
+    "id": "flare-gun",
+    "kind": "common",
+    "name": {
+      "en": "Flare Gun",
+      "es": "Pistola de bengalas"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_FlareGun"
+  },
+  {
+    "id": "holy-cross",
+    "kind": "common",
+    "name": {
+      "en": "Holy Cross",
+      "es": "Cruz sagrada"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_Crucifix"
+  },
+  {
+    "id": "holy-water",
+    "kind": "common",
+    "name": {
+      "en": "Holy Water",
+      "es": "Agua bendita"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_HolyWater"
+  },
+  {
+    "id": "kerosene-lantern",
+    "kind": "common",
+    "name": {
+      "en": "Kerosene Lantern",
+      "es": "Lámpara de queroseno"
+    },
+    "expansion": "core",
+    "traits": [
+      "light"
+    ],
+    "image": "CommonItem_KeroseneLantern"
+  },
+  {
+    "id": "king-james-bible",
+    "kind": "common",
+    "name": {
+      "en": "King James Bible",
+      "es": "Biblia del rey Jaime"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_KingJamesBible"
+  },
+  {
+    "id": "knife",
+    "kind": "common",
+    "name": {
+      "en": "Knife",
+      "es": "Cuchillo"
+    },
+    "expansion": "core",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_Knife"
+  },
+  {
+    "id": "lead-pipe",
+    "kind": "common",
+    "name": {
+      "en": "Lead Pipe",
+      "es": "Tubería de plomo"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_LeadPipe"
+  },
+  {
+    "id": "lucky-cigarette-case",
+    "kind": "common",
+    "name": {
+      "en": "Lucky Cigarette Case",
+      "es": "Pitillera de la suerte"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_LuckyCigaretteCase"
+  },
+  {
+    "id": "lucky-rabbit-s-foot",
+    "kind": "common",
+    "name": {
+      "en": "Lucky Rabbit's Foot",
+      "es": "Pata de conejo"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_LuckyRabbitsFoot"
+  },
+  {
+    "id": "machete",
+    "kind": "common",
+    "name": {
+      "en": "Machete",
+      "es": "Machete"
+    },
+    "expansion": "core",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_Machete"
+  },
+  {
+    "id": "magnifying-glass",
+    "kind": "common",
+    "name": {
+      "en": "Magnifying Glass",
+      "es": "Lupa"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_MagnifyingGlass"
+  },
+  {
+    "id": "medical-textbook",
+    "kind": "common",
+    "name": {
+      "en": "Medical Textbook",
+      "es": "Manual de medicina"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_MedicalTextbook"
+  },
+  {
+    "id": "pocket-watch",
+    "kind": "common",
+    "name": {
+      "en": "Pocket Watch",
+      "es": "Reloj de bolsillo"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_PocketWatch"
+  },
+  {
+    "id": "ritual-dagger",
+    "kind": "common",
+    "name": {
+      "en": "Ritual Dagger",
+      "es": "Daga ritual"
+    },
+    "expansion": "core",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_RitualDagger"
+  },
+  {
+    "id": "sedatives",
+    "kind": "common",
+    "name": {
+      "en": "Sedatives",
+      "es": "Sedante"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_Sedative"
+  },
+  {
+    "id": "shotgun",
+    "kind": "common",
+    "name": {
+      "en": "Shotgun",
+      "es": "Escopeta"
+    },
+    "expansion": "core",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_Shotgun"
+  },
+  {
+    "id": "shovel",
+    "kind": "common",
+    "name": {
+      "en": "Shovel",
+      "es": "Pala"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_Shovel"
+  },
+  {
+    "id": "sledgehammer",
+    "kind": "common",
+    "name": {
+      "en": "Sledgehammer",
+      "es": "Almádena"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_Sledgehammer"
+  },
+  {
+    "id": "tommy-gun",
+    "kind": "common",
+    "name": {
+      "en": "Tommy Gun",
+      "es": "Metralleta"
+    },
+    "expansion": "core",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_TommyGun"
+  },
+  {
+    "id": "torch",
+    "kind": "common",
+    "name": {
+      "en": "Torch",
+      "es": "Antorcha"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy",
+      "light"
+    ],
+    "image": "CommonItem_Torch"
+  },
+  {
+    "id": "whiskey",
+    "kind": "common",
+    "name": {
+      "en": "Whiskey",
+      "es": "Whisky"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "CommonItem_Whiskey"
+  },
+  {
+    "id": "wrench",
+    "kind": "common",
+    "name": {
+      "en": "Wrench",
+      "es": "Llave inglesa"
+    },
+    "expansion": "core",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_Wrench"
+  },
+  {
+    "id": "25-automatic",
+    "kind": "common",
+    "name": {
+      "en": ".25 Automatic",
+      "es": "Automática del .25"
+    },
+    "expansion": "btt",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_25_Automatic"
+  },
+  {
+    "id": "blackjack",
+    "kind": "common",
+    "name": {
+      "en": "Blackjack",
+      "es": "Cachiporra"
+    },
+    "expansion": "btt",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_Blackjack"
+  },
+  {
+    "id": "enchanted-blade",
+    "kind": "common",
+    "name": {
+      "en": "Enchanted Blade",
+      "es": "Espada encantada"
+    },
+    "expansion": "btt",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_EnchantedBlade"
+  },
+  {
+    "id": "fine-clothes",
+    "kind": "common",
+    "name": {
+      "en": "Fine Clothes",
+      "es": "Ropa elegante"
+    },
+    "expansion": "btt",
+    "traits": [],
+    "image": "CommonItem_FineClothes"
+  },
+  {
+    "id": "razor",
+    "kind": "common",
+    "name": {
+      "en": "Razor",
+      "es": "Navaja de afeitar"
+    },
+    "expansion": "btt",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_Razor"
+  },
+  {
+    "id": "scribe-s-journal",
+    "kind": "common",
+    "name": {
+      "en": "Scribe's Journal",
+      "es": "Diario de escriba"
+    },
+    "expansion": "btt",
+    "traits": [],
+    "image": "CommonItem_ScribesJournal"
+  },
+  {
+    "id": "tome-of-horrors",
+    "kind": "common",
+    "name": {
+      "en": "Tome of Horrors",
+      "es": "Tomo de los Horrores"
+    },
+    "expansion": "btt",
+    "traits": [],
+    "image": "CommonItem_TomeofHorrors"
+  },
+  {
+    "id": "tome-of-secrets",
+    "kind": "common",
+    "name": {
+      "en": "Tome of Secrets",
+      "es": "Tomo de los Secretos"
+    },
+    "expansion": "btt",
+    "traits": [],
+    "image": "CommonItem_TomeofSecrets"
+  },
+  {
+    "id": "bulletproof-vest",
+    "kind": "common",
+    "name": {
+      "en": "Bulletproof Vest",
+      "es": "Chaleco antibalas"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_BulletproofVest"
+  },
+  {
+    "id": "enhancing-serum",
+    "kind": "common",
+    "name": {
+      "en": "Enhancing Serum",
+      "es": "Suero potenciador"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_EnhancingSerum"
+  },
+  {
+    "id": "flask",
+    "kind": "common",
+    "name": {
+      "en": "Flask",
+      "es": "Petaca"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_Flask"
+  },
+  {
+    "id": "gambler-s-dice",
+    "kind": "common",
+    "name": {
+      "en": "Gambler's Dice",
+      "es": "Dados de tahúr"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_GamblersDice"
+  },
+  {
+    "id": "mental-stimulant",
+    "kind": "common",
+    "name": {
+      "en": "Mental Stimulant",
+      "es": "Estimulante mental"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_MentalStimulant"
+  },
+  {
+    "id": "moon-potion",
+    "kind": "common",
+    "name": {
+      "en": "Moon Potion",
+      "es": "Poción lunar"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_MoonPotion"
+  },
+  {
+    "id": "mutation-juice",
+    "kind": "common",
+    "name": {
+      "en": "Mutation Juice",
+      "es": "Fórmula mutagénica"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_MutationJuice"
+  },
+  {
+    "id": "ocular-extract",
+    "kind": "common",
+    "name": {
+      "en": "Ocular Extract",
+      "es": "Extracto ocular"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_OcularExtract"
+  },
+  {
+    "id": "scalpel",
+    "kind": "common",
+    "name": {
+      "en": "Scalpel",
+      "es": "Bisturí"
+    },
+    "expansion": "soa",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_Scalpel"
+  },
+  {
+    "id": "snubnose-revolver",
+    "kind": "common",
+    "name": {
+      "en": "Snubnose Revolver",
+      "es": "Revólver de cañón corto"
+    },
+    "expansion": "soa",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_SnubnoseRevolver"
+  },
+  {
+    "id": "thermos",
+    "kind": "common",
+    "name": {
+      "en": "Thermos",
+      "es": "Termo"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "CommonItem_Thermos"
+  },
+  {
+    "id": "binding-powder",
+    "kind": "common",
+    "name": {
+      "en": "Binding Powder",
+      "es": "Polvos de atadura"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "CommonItem_BindingPowder"
+  },
+  {
+    "id": "convincing-dummy",
+    "kind": "common",
+    "name": {
+      "en": "Convincing Dummy",
+      "es": "Maniquí convincente"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "CommonItem_ConvincingDummy"
+  },
+  {
+    "id": "lucky-ring",
+    "kind": "common",
+    "name": {
+      "en": "Lucky Ring",
+      "es": "Anillo de la suerte"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "CommonItem_LuckyRing"
+  },
+  {
+    "id": "painkillers",
+    "kind": "common",
+    "name": {
+      "en": "Painkillers",
+      "es": "Analgésicos"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "CommonItem_Aspirin"
+  },
+  {
+    "id": "riot-whistle",
+    "kind": "common",
+    "name": {
+      "en": "Riot Whistle",
+      "es": "Silbato policial"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "CommonItem_RiotWhistle"
+  },
+  {
+    "id": "sensible-shoes",
+    "kind": "common",
+    "name": {
+      "en": "Sensible Shoes",
+      "es": "Calzado práctico"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "CommonItem_SensibleShoes"
+  },
+  {
+    "id": "silver-twilight-dagger",
+    "kind": "common",
+    "name": {
+      "en": "Silver Twilight Dagger",
+      "es": "Daga del Crepúsculo de Plata"
+    },
+    "expansion": "sot",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_SilverTwilightDagger"
+  },
+  {
+    "id": "sword-cane",
+    "kind": "common",
+    "name": {
+      "en": "Sword Cane",
+      "es": "Bastón estoque"
+    },
+    "expansion": "sot",
+    "traits": [
+      "heavy",
+      "bladed"
+    ],
+    "image": "CommonItem_SwordCane"
+  },
+  {
+    "id": "tote-bag",
+    "kind": "common",
+    "name": {
+      "en": "Tote Bag",
+      "es": "Bolso de mano"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "CommonItem_ToteBag"
+  },
+  {
+    "id": "track-shoes",
+    "kind": "common",
+    "name": {
+      "en": "Track Shoes",
+      "es": "Zapatillas de atletismo"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "CommonItem_TrackShoes"
+  },
+  {
+    "id": "41-derringer",
+    "kind": "common",
+    "name": {
+      "en": ".41 Derringer",
+      "es": "Derringer del .41"
+    },
+    "expansion": "hj",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_41Derringer"
+  },
+  {
+    "id": "astronomy-guidebook",
+    "kind": "common",
+    "name": {
+      "en": "Astronomy Guidebook",
+      "es": "Guía de astronomía"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "CommonItem_AstronomyGuideback"
+  },
+  {
+    "id": "captain-s-hat",
+    "kind": "common",
+    "name": {
+      "en": "Captain's Hat",
+      "es": "Gorra de capitán"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "CommonItem_CaptainsHat"
+  },
+  {
+    "id": "coal-shovel",
+    "kind": "common",
+    "name": {
+      "en": "Coal Shovel",
+      "es": "Pala carbonera"
+    },
+    "expansion": "hj",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_CoalShovel"
+  },
+  {
+    "id": "diver-s-helmet",
+    "kind": "common",
+    "name": {
+      "en": "Diver's Helmet",
+      "es": "Escafandra"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "CommonItem_DiversHelm"
+  },
+  {
+    "id": "diver-s-journal",
+    "kind": "common",
+    "name": {
+      "en": "Diver's Journal",
+      "es": "Diario de buzo"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "CommonItem_DiversJournal"
+  },
+  {
+    "id": "gate-box",
+    "kind": "common",
+    "name": {
+      "en": "Gate Box",
+      "es": "Caja portal"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "CommonItem_GateBox"
+  },
+  {
+    "id": "gatling-gun",
+    "kind": "common",
+    "name": {
+      "en": "Gatling Gun",
+      "es": "Ametralladora gatling"
+    },
+    "expansion": "hj",
+    "traits": [
+      "firearm"
+    ],
+    "image": "CommonItem_GatlingGun"
+  },
+  {
+    "id": "harpoon",
+    "kind": "common",
+    "name": {
+      "en": "Harpoon",
+      "es": "Arpón"
+    },
+    "expansion": "hj",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_Harpoon"
+  },
+  {
+    "id": "life-preserver",
+    "kind": "common",
+    "name": {
+      "en": "Life Preserver",
+      "es": "Salvavidas"
+    },
+    "expansion": "hj",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_LifePreserver"
+  },
+  {
+    "id": "map-of-the-ley-lines",
+    "kind": "common",
+    "name": {
+      "en": "Map of the Ley Lines",
+      "es": "Mapa de líneas ley"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "CommonItem_MapoftheLeyLines"
+  },
+  {
+    "id": "mystic-sextant",
+    "kind": "common",
+    "name": {
+      "en": "Mystic Sextant",
+      "es": "Sextante místico"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "CommonItem_MysticSextant"
+  },
+  {
+    "id": "sturdy-luggage",
+    "kind": "common",
+    "name": {
+      "en": "Sturdy Luggage",
+      "es": "Equipaje pesado"
+    },
+    "expansion": "hj",
+    "traits": [
+      "heavy"
+    ],
+    "image": "CommonItem_SturdyLuggage"
+  },
+  {
+    "id": "antivenom",
+    "kind": "common",
+    "name": {
+      "en": "Antivenom",
+      "es": "Antisuero"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_Antivenom"
+  },
+  {
+    "id": "disc-of-itzamna",
+    "kind": "common",
+    "name": {
+      "en": "Disc of Itzamna",
+      "es": "Disco de Itzamna"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_AncientTalisman"
+  },
+  {
+    "id": "expedition-log",
+    "kind": "common",
+    "name": {
+      "en": "Expedition Log",
+      "es": "Diario de expedición"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_ExpeditionLog"
+  },
+  {
+    "id": "hedge-shears",
+    "kind": "common",
+    "name": {
+      "en": "Hedge Shears",
+      "es": "Tijeras de podar"
+    },
+    "expansion": "pots",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_HedgeShears"
+  },
+  {
+    "id": "jeweled-skull",
+    "kind": "common",
+    "name": {
+      "en": "Jeweled Skull",
+      "es": "Calavera enjoyada"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_JeweledSkull"
+  },
+  {
+    "id": "lucky-bandana",
+    "kind": "common",
+    "name": {
+      "en": "Lucky Bandana",
+      "es": "Pañuelo de la suerte"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_LuckyBandana"
+  },
+  {
+    "id": "matches",
+    "kind": "common",
+    "name": {
+      "en": "Matches",
+      "es": "Cerillas"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_Matches"
+  },
+  {
+    "id": "otherworldly-compass",
+    "kind": "common",
+    "name": {
+      "en": "Otherworldly Compass",
+      "es": "Brújula de otro mundo"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_OtherworldlyCompass"
+  },
+  {
+    "id": "pith-helmet",
+    "kind": "common",
+    "name": {
+      "en": "Pith Helmet",
+      "es": "Salacot"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_PithHelmet"
+  },
+  {
+    "id": "serpent-bracelet",
+    "kind": "common",
+    "name": {
+      "en": "Serpent Bracelet",
+      "es": "Brazalete de serpiente"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_SerpentBracelet"
+  },
+  {
+    "id": "survival-knife",
+    "kind": "common",
+    "name": {
+      "en": "Survival Knife",
+      "es": "Cuchillo de supervivencia"
+    },
+    "expansion": "pots",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_SurvivalKnife"
+  },
+  {
+    "id": "survival-pack",
+    "kind": "common",
+    "name": {
+      "en": "Survival Pack",
+      "es": "Mochila de supervivencia"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "CommonItem_SurvivalPack"
+  },
+  {
+    "id": "timeworn-brand",
+    "kind": "common",
+    "name": {
+      "en": "Timeworn Brand",
+      "es": "Hierro desgastado"
+    },
+    "expansion": "pots",
+    "traits": [
+      "bladed"
+    ],
+    "image": "CommonItem_TimeswornBrand"
+  },
+  {
+    "id": "brass-key",
+    "kind": "unique",
+    "name": {
+      "en": "Brass Key",
+      "es": "Llave de latón"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_BrassKey"
+  },
+  {
+    "id": "circumstantial-evidence",
+    "kind": "unique",
+    "name": {
+      "en": "Circumstantial Evidence",
+      "es": "Prueba circunstancial"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_CircumstantialEvidence"
+  },
+  {
+    "id": "conclusive-evidence",
+    "kind": "unique",
+    "name": {
+      "en": "Conclusive Evidence",
+      "es": "Prueba concluyente"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_ConclusiveEvidence"
+  },
+  {
+    "id": "cult-sigil",
+    "kind": "unique",
+    "name": {
+      "en": "Cult Sigil",
+      "es": "Emblema de sectario"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_CultSigil"
+  },
+  {
+    "id": "duke",
+    "kind": "unique",
+    "name": {
+      "en": "Duke",
+      "es": "Duque"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_DukeTheDog"
+  },
+  {
+    "id": "flux-stabilizer",
+    "kind": "unique",
+    "name": {
+      "en": "Flux Stabilizer",
+      "es": "Estabilizador de flujo"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_FluxStabilizer"
+  },
+  {
+    "id": "forensic-evidence",
+    "kind": "unique",
+    "name": {
+      "en": "Forensic Evidence",
+      "es": "Prueba forense"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_ForensicEvidence"
+  },
+  {
+    "id": "gold-key",
+    "kind": "unique",
+    "name": {
+      "en": "Gold Key",
+      "es": "Llave de oro"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_GoldKey"
+  },
+  {
+    "id": "grotesque-stone",
+    "kind": "unique",
+    "name": {
+      "en": "Grotesque Stone",
+      "es": "Escultura grotesca"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_GrotesqueStone"
+  },
+  {
+    "id": "handcuffs",
+    "kind": "unique",
+    "name": {
+      "en": "Handcuffs",
+      "es": "Esposas"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_Handcuffs"
+  },
+  {
+    "id": "incriminating-evidence",
+    "kind": "unique",
+    "name": {
+      "en": "Incriminating Evidence",
+      "es": "Prueba incriminatoria"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_IncriminatingEvidence"
+  },
+  {
+    "id": "missing-link",
+    "kind": "unique",
+    "name": {
+      "en": "Missing Link",
+      "es": "Información reveladora"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_MissingLink"
+  },
+  {
+    "id": "oil-lamp",
+    "kind": "unique",
+    "name": {
+      "en": "Oil Lamp",
+      "es": "Lámpara de aceite"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_OilLamp"
+  },
+  {
+    "id": "old-journal",
+    "kind": "unique",
+    "name": {
+      "en": "Old Journal",
+      "es": "Viejo diario"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_OldJournal"
+  },
+  {
+    "id": "old-keys",
+    "kind": "unique",
+    "name": {
+      "en": "Old Keys",
+      "es": "Llaves antiguas"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_OldKeys"
+  },
+  {
+    "id": "photographic-evidence",
+    "kind": "unique",
+    "name": {
+      "en": "Photographic Evidence",
+      "es": "Prueba fotográfica"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_PhotographicEvidence"
+  },
+  {
+    "id": "puzzle-box",
+    "kind": "unique",
+    "name": {
+      "en": "Puzzle Box",
+      "es": "Caja enigmática"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_PuzzleBox"
+  },
+  {
+    "id": "ritual-components",
+    "kind": "unique",
+    "name": {
+      "en": "Ritual Components",
+      "es": "Componentes de ritual"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_RitualComponents"
+  },
+  {
+    "id": "rope",
+    "kind": "unique",
+    "name": {
+      "en": "Rope",
+      "es": "Soga"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_Rope"
+  },
+  {
+    "id": "silver-key",
+    "kind": "unique",
+    "name": {
+      "en": "Silver Key",
+      "es": "Llave de plata"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "UniqueItem_SilverKey"
+  },
+  {
+    "id": "cultist-s-journal",
+    "kind": "unique",
+    "name": {
+      "en": "Cultist's Journal",
+      "es": "Diario de sectario"
+    },
+    "expansion": "btt",
+    "traits": [],
+    "image": "UniqueItem_CultistsJournal"
+  },
+  {
+    "id": "becky",
+    "kind": "unique",
+    "name": {
+      "en": "Becky",
+      "es": "Becky"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_Becky"
+  },
+  {
+    "id": "bone-pipes",
+    "kind": "unique",
+    "name": {
+      "en": "Bone Pipes",
+      "es": "Flautas de hueso"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_BonePipes"
+  },
+  {
+    "id": "de-vermis-mysteriis",
+    "kind": "unique",
+    "name": {
+      "en": "De Vermis Mysteriis",
+      "es": "De Vermis Mysteriis"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_DeVermisMysteris"
+  },
+  {
+    "id": "elixir",
+    "kind": "unique",
+    "name": {
+      "en": "Elixir",
+      "es": "Elixir"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_Elixir"
+  },
+  {
+    "id": "ledger",
+    "kind": "unique",
+    "name": {
+      "en": "Ledger",
+      "es": "Libro de cuentas"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_Ledger"
+  },
+  {
+    "id": "mysterious-idol",
+    "kind": "unique",
+    "name": {
+      "en": "Mysterious Idol",
+      "es": "Ídolo misterioso"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_MysteriousIdol"
+  },
+  {
+    "id": "old-map",
+    "kind": "unique",
+    "name": {
+      "en": "Old Map",
+      "es": "Mapa antiguo"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_OldMap"
+  },
+  {
+    "id": "star-calendar",
+    "kind": "unique",
+    "name": {
+      "en": "Star Calendar",
+      "es": "Calendario sideral"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_StarCalendar"
+  },
+  {
+    "id": "stone-chest",
+    "kind": "unique",
+    "name": {
+      "en": "Stone Chest",
+      "es": "Cofre de piedra"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_StoneChest"
+  },
+  {
+    "id": "strange-tablet",
+    "kind": "unique",
+    "name": {
+      "en": "Strange Tablet",
+      "es": "Tablilla extraña"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "UniqueItem_StrangeTablet"
+  },
+  {
+    "id": "membership-ring",
+    "kind": "unique",
+    "name": {
+      "en": "Membership Ring",
+      "es": "Anillo de la Logia"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "UniqueItem_MembershipRing"
+  },
+  {
+    "id": "twilight-diadem",
+    "kind": "unique",
+    "name": {
+      "en": "Twilight Diadem",
+      "es": "Diadema del Crepúsculo"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "UniqueItem_TwilightDiadem"
+  },
+  {
+    "id": "fishing-net",
+    "kind": "unique",
+    "name": {
+      "en": "Fishing Net",
+      "es": "Red de pesca"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "UniqueItem_FishingNet"
+  },
+  {
+    "id": "fuel",
+    "kind": "unique",
+    "name": {
+      "en": "Fuel",
+      "es": "Combustible"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "UniqueItem_Fuel"
+  },
+  {
+    "id": "golden-trumpet",
+    "kind": "unique",
+    "name": {
+      "en": "Golden Trumpet",
+      "es": "Trompeta dorada"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "UniqueItem_GoldenTrumpet"
+  },
+  {
+    "id": "satchel-of-the-void",
+    "kind": "unique",
+    "name": {
+      "en": "Satchel of the Void",
+      "es": "Bolsa del vacío"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "UniqueItem_SatcheloftheVoid"
+  },
+  {
+    "id": "ticket",
+    "kind": "unique",
+    "name": {
+      "en": "Ticket",
+      "es": "Billete de viaje"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "UniqueItem_Ticket"
+  },
+  {
+    "id": "citrine-snake",
+    "kind": "unique",
+    "name": {
+      "en": "Citrine Snake",
+      "es": "Serpiente de citrino"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "UniqueItem_CitrineSnake"
+  },
+  {
+    "id": "jade-crocodile",
+    "kind": "unique",
+    "name": {
+      "en": "Jade Crocodile",
+      "es": "Cocodrilo de jade"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "UniqueItem_JadeCrocodile"
+  },
+  {
+    "id": "obsidian-jaguar",
+    "kind": "unique",
+    "name": {
+      "en": "Obsidian Jaguar",
+      "es": "Jaguar de obsidiana"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "UniqueItem_ObsidianJaguar"
+  },
+  {
+    "id": "turquoise-eagle",
+    "kind": "unique",
+    "name": {
+      "en": "Turquoise Eagle",
+      "es": "Águila de turquesa"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "UniqueItem_TurquoiseEagle"
+  },
+  {
+    "id": "feed-the-mind",
+    "kind": "spell",
+    "name": {
+      "en": "Feed the Mind",
+      "es": "Alimentar la mente"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "Spell_FeedTheMind"
+  },
+  {
+    "id": "flesh-ward",
+    "kind": "spell",
+    "name": {
+      "en": "Flesh Ward",
+      "es": "Protección corporal"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "Spell_FleshWard"
+  },
+  {
+    "id": "instill-bravery",
+    "kind": "spell",
+    "name": {
+      "en": "Instill Bravery",
+      "es": "Inspirar valor"
+    },
+    "expansion": "core",
+    "traits": [],
+    "image": "Spell_InstillBravery"
+  },
+  {
+    "id": "shriveling",
+    "kind": "spell",
+    "name": {
+      "en": "Shriveling",
+      "es": "Consunción"
+    },
+    "expansion": "core",
+    "traits": [
+      "attackSpell"
+    ],
+    "image": "Spell_Shriveling"
+  },
+  {
+    "id": "wither",
+    "kind": "spell",
+    "name": {
+      "en": "Wither",
+      "es": "Ajar"
+    },
+    "expansion": "core",
+    "traits": [
+      "attackSpell"
+    ],
+    "image": "Spell_Wither"
+  },
+  {
+    "id": "wrack",
+    "kind": "spell",
+    "name": {
+      "en": "Wrack",
+      "es": "Atormentar"
+    },
+    "expansion": "core",
+    "traits": [
+      "attackSpell"
+    ],
+    "image": "Spell_Wrack"
+  },
+  {
+    "id": "arcane-insight",
+    "kind": "spell",
+    "name": {
+      "en": "Arcane Insight",
+      "es": "Inspiración arcana"
+    },
+    "expansion": "btt",
+    "traits": [],
+    "image": "Spell_ArcaneInsight"
+  },
+  {
+    "id": "poison-mist",
+    "kind": "spell",
+    "name": {
+      "en": "Poison Mist",
+      "es": "Niebla venenosa"
+    },
+    "expansion": "btt",
+    "traits": [
+      "attackSpell"
+    ],
+    "image": "Spell_PoisonMist"
+  },
+  {
+    "id": "azure-flame",
+    "kind": "spell",
+    "name": {
+      "en": "Azure Flame",
+      "es": "Llama azul"
+    },
+    "expansion": "soa",
+    "traits": [
+      "light",
+      "attackSpell"
+    ],
+    "image": "Spell_AzureFlame"
+  },
+  {
+    "id": "forced-learning",
+    "kind": "spell",
+    "name": {
+      "en": "Forced Learning",
+      "es": "Aprendizaje forzoso"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "Spell_ForcedLearning"
+  },
+  {
+    "id": "implant-suggestion",
+    "kind": "spell",
+    "name": {
+      "en": "Implant Suggestion",
+      "es": "Implantar sugestión"
+    },
+    "expansion": "soa",
+    "traits": [],
+    "image": "Spell_ImplantSuggestion"
+  },
+  {
+    "id": "binding",
+    "kind": "spell",
+    "name": {
+      "en": "Binding",
+      "es": "Atadura"
+    },
+    "expansion": "sot",
+    "traits": [],
+    "image": "Spell_Binding"
+  },
+  {
+    "id": "spectral-razor",
+    "kind": "spell",
+    "name": {
+      "en": "Spectral Razor",
+      "es": "Cuchilla espectral"
+    },
+    "expansion": "sot",
+    "traits": [
+      "attackSpell"
+    ],
+    "image": "Spell_SpectralRazor"
+  },
+  {
+    "id": "mists-of-r-lyeh",
+    "kind": "spell",
+    "name": {
+      "en": "Mists of R'lyeh",
+      "es": "Nieblas de R'lyeh"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "Spell_MistsofRlyeh"
+  },
+  {
+    "id": "plumb-the-void",
+    "kind": "spell",
+    "name": {
+      "en": "Plumb the Void",
+      "es": "Surcar el vacío"
+    },
+    "expansion": "hj",
+    "traits": [],
+    "image": "Spell_PlumbingtheVoid"
+  },
+  {
+    "id": "storm-of-spirits",
+    "kind": "spell",
+    "name": {
+      "en": "Storm of Spirits",
+      "es": "Tormenta de espíritus"
+    },
+    "expansion": "hj",
+    "traits": [
+      "attackSpell"
+    ],
+    "image": "Spell_StormofSpirits"
+  },
+  {
+    "id": "banishment",
+    "kind": "spell",
+    "name": {
+      "en": "Banishment",
+      "es": "Destierro"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "Spell_Banishing"
+  },
+  {
+    "id": "call-the-storm",
+    "kind": "spell",
+    "name": {
+      "en": "Call the Storm",
+      "es": "Invocar tormenta"
+    },
+    "expansion": "pots",
+    "traits": [
+      "attackSpell"
+    ],
+    "image": "Spell_CalltheStorm"
+  },
+  {
+    "id": "summoning",
+    "kind": "spell",
+    "name": {
+      "en": "Summoning",
+      "es": "Invocación"
+    },
+    "expansion": "pots",
+    "traits": [],
+    "image": "Spell_Summoning"
+  },
+  {
+    "id": "dazed",
+    "kind": "condition",
+    "name": {
+      "en": "Dazed",
+      "es": "Desconcertado"
+    },
+    "expansion": "core",
+    "traits": []
+  },
+  {
+    "id": "focused",
+    "kind": "condition",
+    "name": {
+      "en": "Focused",
+      "es": "Concentrado"
+    },
+    "expansion": "core",
+    "traits": []
+  },
+  {
+    "id": "insane",
+    "kind": "condition",
+    "name": {
+      "en": "Insane",
+      "es": "Loco"
+    },
+    "expansion": "core",
+    "traits": []
+  },
+  {
+    "id": "restrained",
+    "kind": "condition",
+    "name": {
+      "en": "Restrained",
+      "es": "Retenido"
+    },
+    "expansion": "core",
+    "traits": []
+  },
+  {
+    "id": "stunned",
+    "kind": "condition",
+    "name": {
+      "en": "Stunned",
+      "es": "Aturdido"
+    },
+    "expansion": "core",
+    "traits": []
+  },
+  {
+    "id": "wounded",
+    "kind": "condition",
+    "name": {
+      "en": "Wounded",
+      "es": "Herido"
+    },
+    "expansion": "core",
+    "traits": []
+  },
+  {
+    "id": "mesmerized",
+    "kind": "condition",
+    "name": {
+      "en": "Mesmerized",
+      "es": "Hipnotizado"
+    },
+    "expansion": "btt",
+    "traits": []
+  },
+  {
+    "id": "righteous",
+    "kind": "condition",
+    "name": {
+      "en": "Righteous",
+      "es": "Virtuoso"
+    },
+    "expansion": "soa",
+    "traits": []
+  },
+  {
+    "id": "stressed",
+    "kind": "condition",
+    "name": {
+      "en": "Stressed",
+      "es": "Estresado"
+    },
+    "expansion": "sot",
+    "traits": []
+  },
+  {
+    "id": "lost-in-time-and-space",
+    "kind": "condition",
+    "name": {
+      "en": "Lost in Time and Space",
+      "es": "Perdido en el tiempo y el espacio"
+    },
+    "expansion": "hj",
+    "traits": []
+  },
+  {
+    "id": "fearless",
+    "kind": "condition",
+    "name": {
+      "en": "Fearless",
+      "es": "Intrépido"
+    },
+    "expansion": "pots",
+    "traits": []
+  },
+  {
+    "id": "poisoned",
+    "kind": "condition",
+    "name": {
+      "en": "Poisoned",
+      "es": "Envenenado"
+    },
+    "expansion": "pots",
+    "traits": []
+  }
+]
