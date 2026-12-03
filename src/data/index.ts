@@ -42,12 +42,11 @@ export const scenarioArt = (id: string) => artFor('scenarios', id)
 /** The game's main-menu mansion scene, if generated locally. */
 export const homeArt: string | undefined = artFiles['../assets/official/backgrounds/home.webp']
 
-export type RuleArtVariant = 'indoor' | 'outdoor'
-/** How a rule's map feature looks in the app: one image, or indoor/outdoor versions. */
+const RULE_ART_VARIANTS = ['indoor', 'outdoor', 'trapdoor-indoor', 'trapdoor-outdoor'] as const
+export type RuleArtVariant = (typeof RULE_ART_VARIANTS)[number]
+/** How a rule's map feature looks in the app: one image, or several captioned versions. */
 export function ruleArt(id: string): { src: string; variant?: RuleArtVariant }[] {
   const base = `../assets/official/features/${id}`
   if (artFiles[`${base}.webp`]) return [{ src: artFiles[`${base}.webp`] }]
-  return (['indoor', 'outdoor'] as const)
-    .filter((v) => artFiles[`${base}-${v}.webp`])
-    .map((v) => ({ src: artFiles[`${base}-${v}.webp`], variant: v }))
+  return RULE_ART_VARIANTS.filter((v) => artFiles[`${base}-${v}.webp`]).map((v) => ({ src: artFiles[`${base}-${v}.webp`], variant: v }))
 }

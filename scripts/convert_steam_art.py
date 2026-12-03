@@ -39,7 +39,13 @@ MONSTER_IDS = {"lloiger": "lloigor", "serpentperson": "serpent-person", "temple-
 # rule id -> feature images (suffix becomes part of the file name: <rule>-<suffix>.webp)
 FEATURES = {
     "barricade": [("indoor", "BarricadeInterior"), ("outdoor", "BarricadeExterior")],
-    "secret-passage": [("indoor", "SecretPassageInterior"), ("outdoor", "SecretPassageExterior")],
+    "secret-passage": [
+        ("indoor", "SecretPassageInterior"),
+        ("outdoor", "SecretPassageExterior"),
+        # the app also draws Secret Passages as trapdoors
+        ("trapdoor-indoor", "TrapDoorInterior"),
+        ("trapdoor-outdoor", "TrapDoorExterior"),
+    ],
     "darkness": [("", "Darkness")],
     "fire": [("", "Fire")],
     "rift": [("", "Rift")],

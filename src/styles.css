@@ -150,10 +150,10 @@ h3 { font-size: 1.1rem; margin: 1.2rem 0 0.5rem; color: var(--gold); font-varian
   position: relative; padding: 10px 0 10px 22px; border-bottom: 1px dashed var(--line);
 }
 .bullets li::before { content: '✦'; position: absolute; left: 2px; top: 10px; color: var(--gold); font-size: 0.8rem; }
-.rule-art { display: flex; flex-wrap: wrap; gap: 12px; margin: 4px 0 8px; }
+.rule-art { display: grid; grid-template-columns: repeat(4, minmax(0, 112px)); gap: 10px; margin: 4px 0 8px; }
 .rule-art figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.rule-art img { width: 112px; height: 112px; object-fit: contain; border-radius: 6px; }
-.rule-art figcaption { font-size: 0.75rem; color: var(--muted); }
+.rule-art img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 6px; }
+.rule-art figcaption { font-size: 0.72rem; color: var(--muted); text-align: center; line-height: 1.2; }
 
 /* ---------- monsters ---------- */
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.78rem; margin: 12px 2px 0; }

@@ -115,7 +115,9 @@
   "rule": {
     "art": {
       "indoor": "Indoor",
-      "outdoor": "Outdoor"
+      "outdoor": "Outdoor",
+      "trapdoor-indoor": "Trapdoor, indoor",
+      "trapdoor-outdoor": "Trapdoor, outdoor"
     }
   },
   "scenario": {

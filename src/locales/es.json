@@ -115,7 +115,9 @@
   "rule": {
     "art": {
       "indoor": "Interior",
-      "outdoor": "Exterior"
+      "outdoor": "Exterior",
+      "trapdoor-indoor": "Trampilla, interior",
+      "trapdoor-outdoor": "Trampilla, exterior"
     }
   },
   "scenario": {

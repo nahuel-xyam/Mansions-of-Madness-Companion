@@ -124,6 +124,7 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Wall / Door | Pared / Puerta | ✅ |
 | Impassable border | Borde infranqueable | ✅ |
 | Secret passage | Pasadizo secreto | ✅ |
+| Trapdoor (how the app draws some Secret Passages) | Trampilla | ⚠️ |
 | Explore token | Ficha de Exploración | ✅ |
 | Search token | Ficha de Búsqueda | ✅ |
 | Sight token | Ficha de Vistazo | ✅ |

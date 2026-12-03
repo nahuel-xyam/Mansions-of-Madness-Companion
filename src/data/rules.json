@@ -976,11 +976,13 @@
     "body": {
       "en": [
         "Investigators and monsters can move through unless it is blocked by a Barricade.",
-        "Range cannot be counted through a Secret Passage."
+        "Range cannot be counted through a Secret Passage.",
+        "In the app, a Secret Passage may be drawn as a trapdoor; it works the same."
       ],
       "es": [
         "Investigadores y monstruos pueden atravesarlo salvo que esté obstruido.",
-        "El alcance no se cuenta a través de un Pasadizo secreto."
+        "El alcance no se cuenta a través de un Pasadizo secreto.",
+        "En la app, un Pasadizo secreto puede aparecer como una trampilla; funciona igual."
       ]
     },
     "related": [
