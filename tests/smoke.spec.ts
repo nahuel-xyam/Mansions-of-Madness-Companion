@@ -165,11 +165,17 @@ test('expansion rules follow the collection (including rules shared by several p
   await expect(page.locator('.rule-row')).toHaveCount(0)
 })
 
-test('turn guide lists both phases with links to the rules', async ({ page }) => {
+test('turn guide: a toggle switches between the two phases, with links to the rules', async ({ page }) => {
   await page.goto('./')
   await page.locator('.tile[href="#/turn"]').click()
-  await expect(page.locator('.turn-phase h3')).toHaveText([/Investigador|Investigator/, /Mitos|Mythos/])
-  await expect(page.locator('.turn-step')).toHaveCount(10)
+  const tabs = page.getByRole('tab')
+  await expect(tabs).toHaveText([/Investigador|Investigator/, /Mitos|Mythos/])
+  await expect(tabs.nth(0)).toHaveAttribute('aria-selected', 'true')
+  await expect(page.locator('.turn-step')).toHaveCount(5)
+  await expect(page.locator('.turn-step', { hasText: /Paso de horror|Horror step/ })).toHaveCount(0)
+  await tabs.nth(1).click()
+  await expect(page.locator('.turn-step', { hasText: /Paso de horror|Horror step/ })).toHaveCount(1)
+  await tabs.nth(0).click()
   await page.locator('.turn-step', { hasText: /Evasión|evade check/ }).locator('.chip').first().click()
   await expect(page).toHaveURL(/#\/rules\/evade-check/)
 })

@@ -268,6 +268,12 @@ h3 { font-size: 1.1rem; margin: 1.2rem 0 0.5rem; color: var(--gold); font-varian
 .played-check input { width: 18px; height: 18px; accent-color: var(--gold); }
 
 /* ---------- turn guide ---------- */
+.phase-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin-bottom: 8px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); }
+.phase-toggle button {
+  padding: 12px 6px; border: none; border-radius: 7px; background: none;
+  font-family: var(--serif); font-size: 1rem; color: var(--muted);
+}
+.phase-toggle button.on { background: var(--gold); color: var(--bg); font-weight: 600; }
 .turn-steps { padding-left: 1.6em; margin: 0; }
 .turn-step { padding: 10px 2px; border-bottom: 1px solid var(--line); }
 .turn-step::marker { color: var(--gold); font-family: var(--serif); font-weight: 600; }
