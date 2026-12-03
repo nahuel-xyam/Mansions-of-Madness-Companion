@@ -96,4 +96,8 @@ export interface Card {
   traits: CardTrait[]
   /** Texture name in the Steam app the icon came from. */
   image?: string
+  /** Card text, from src/data/card-texts.json (unofficial transcription, not verified against the cards). */
+  text?: LocalizedList
+  /** Double-sided card whose back we don't have. */
+  backMissing?: boolean
 }

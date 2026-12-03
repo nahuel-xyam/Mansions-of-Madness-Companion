@@ -142,6 +142,8 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Fire | Fuego | ✅ |
 | Darkness | Oscuridad | ✅ |
 | Puzzle / puzzle step | Rompecabezas / paso de rompecabezas | ✅ |
+| Dice pool | Reserva de dados | ⚠️ |
+| Flip (a card) | Girar (una carta) | ⚠️ |
 | Slide / Lock / Code puzzle | Rompecabezas de mosaico / de mecanismo / de código | ✅ |
 | Tower / Line / Ring puzzle | Rompecabezas de torre / de línea / de anillos | ⚠️ |
 | Indoor / Outdoor room | Habitación interior / exterior | ⚠️ |

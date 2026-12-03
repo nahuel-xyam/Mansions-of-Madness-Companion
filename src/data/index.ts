@@ -1,4 +1,5 @@
 import type { Card, Expansion, ExpansionId, Investigator, Monster, Rule, Scenario, TurnStep } from '../types'
+import cardTextsJson from './card-texts.json'
 import cardsJson from './cards.json'
 import expansionsJson from './expansions.json'
 import investigatorsJson from './investigators.json'
@@ -14,7 +15,9 @@ export const investigators = investigatorsJson as Investigator[]
 export const rules = [...rulesJson, ...rulesExpansionsJson] as Rule[]
 export const scenarios = scenariosJson as Scenario[]
 export const turnSteps = turnJson as TurnStep[]
-export const cards = cardsJson as Card[]
+// cards.json is generated from the Steam app (names only); card-texts.json is written by hand.
+const cardTexts = cardTextsJson as Record<string, Pick<Card, 'text' | 'backMissing'>>
+export const cards = (cardsJson as Card[]).map((c) => ({ ...c, ...cardTexts[c.id] }))
 
 export const expansionById = Object.fromEntries(expansions.map((e) => [e.id, e])) as Record<ExpansionId, Expansion>
 /** A rule is shown if the user owns its expansion or any other product that uses it. */

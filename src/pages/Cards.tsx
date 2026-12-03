@@ -27,6 +27,7 @@ export function Cards() {
   const setQuery = (q: string) => setParams(q ? { q } : {}, { replace: true })
   const [kind, setKind] = useState<CardKind | 'all'>('all')
   const [trait, setTrait] = useState<CardTrait | 'all'>('all')
+  const [open, setOpen] = useState<string | null>(null)
 
   const list = useMemo(
     () =>
@@ -65,19 +66,22 @@ export function Cards() {
       <p className="count">{t('common.results', { count: list.length })}</p>
       {list.length === 0 && <p className="empty">{t('common.noResults')}</p>}
       <ul className="card-list">
-        {list.map((c) => <CardRow key={c.id} c={c} />)}
+        {list.map((c) => <CardRow key={c.id} c={c} open={open === c.id} onToggle={() => setOpen(open === c.id ? null : c.id)} />)}
       </ul>
       <p className="note-muted">{t('card.note')}</p>
     </div>
   )
 }
 
-function CardRow({ c }: { c: Card }) {
+function CardRow({ c, open, onToggle }: { c: Card; open: boolean; onToggle: () => void }) {
   const { t } = useTranslation()
   const { lang, loc } = useLang()
+  const { has } = useCollection()
   const art = cardArt(c.id)
   const other = lang === 'es' ? c.name.en : c.name.es
-  const rule = CARD_RULE[c.id]
+  const rule = CARD_RULE[c.id] ? ruleById[CARD_RULE[c.id]] : undefined
+  const showRule = rule && ruleAvailable(rule, has)
+  const expandable = Boolean(c.text || showRule)
   const body = (
     <>
       {art ? <span className="thumb"><img src={art} alt="" loading="lazy" /></span> : <span className="thumb placeholder" aria-hidden>{KIND_ICON[c.kind]}</span>}
@@ -92,9 +96,26 @@ function CardRow({ c }: { c: Card }) {
       <ExpansionTag id={c.expansion} />
     </>
   )
+  if (!expandable) return <li className="card-item"><div className="card-row">{body}</div></li>
   return (
-    <li className="card-item">
-      {rule ? <Link to={`/rules/${rule}`} className="card-row">{body}</Link> : <div className="card-row">{body}</div>}
+    <li className={`card-item${open ? ' open' : ''}`}>
+      <button className="card-row" onClick={onToggle} aria-expanded={open}>{body}</button>
+      {open && (
+        <div className="card-detail">
+          {c.text && (
+            <ul className="bullets">
+              {c.text[lang].map((line, i) => <li key={i}>{line}</li>)}
+            </ul>
+          )}
+          {c.backMissing && <p className="hint">{t('card.backMissing')}</p>}
+          {c.text && <p className="note">⚠ {t('card.unofficialText')}</p>}
+          {showRule && (
+            <div className="chips">
+              <Link to={`/rules/${rule.id}`} className="chip">{loc(rule.title)}</Link>
+            </div>
+          )}
+        </div>
+      )}
     </li>
   )
 }

@@ -204,9 +204,15 @@ test('cards: filter by kind and attack type, follow the collection, open from th
   const kinds = page.locator('.chips').nth(0).locator('.chip')
   await kinds.nth(4).click() // conditions
   await expect(page.locator('.card-item')).toHaveCount(12)
-  // A condition with a rule of its own links to it
+  // A condition opens its text, flags it as unofficial, and links to its own rule
   await page.locator('.card-row', { hasText: /Loco|Insane/ }).click()
+  await expect(page.locator('.card-detail .bullets li')).toHaveCount(2)
+  await expect(page.locator('.card-detail .note')).toBeVisible()
+  await page.locator('.card-detail .chip').click()
   await expect(page).toHaveURL(/#\/rules\/insane/)
+  // Mesmerized has no reliable text: it does not open
+  await page.goBack()
+  await expect(page.locator('.card-item', { hasText: /Hipnotizado|Mesmerized/ }).locator('button')).toHaveCount(0)
 
   await page.goto('./#/cards')
   await page.locator('.chips').nth(1).locator('.chip').nth(3).click() // firearms
