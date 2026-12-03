@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview --host",
-    "icons": "node scripts/make-icons.mjs && pwa-assets-generator && capacitor-assets generate --android --assetPath resources --iconBackgroundColor \"#000000\" --iconBackgroundColorDark \"#000000\" --splashBackgroundColor \"#000000\" --splashBackgroundColorDark \"#000000\"",
+    "icons": "node scripts/make-icons.mjs && pwa-assets-generator && capacitor-assets generate --android --assetPath resources --iconBackgroundColor \"#000000\" --iconBackgroundColorDark \"#000000\" --splashBackgroundColor \"#000000\" --splashBackgroundColorDark \"#000000\" && node scripts/make-icons.mjs --android-xml",
     "android:sync": "pnpm build && cap sync android",
     "android:apk": "pnpm android:sync && cd android && ./gradlew assembleDebug && cd .. && mkdir -p dist-android && cp android/app/build/outputs/apk/debug/app-debug.apk \"dist-android/Mansions Of Madness Companion.apk\"",
     "test": "playwright test"
