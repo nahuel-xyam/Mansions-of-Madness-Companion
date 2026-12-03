@@ -1,0 +1,102 @@
+[
+  {
+    "id": "inv-turns",
+    "phase": "investigator",
+    "title": { "en": "Take turns", "es": "Turnos de los investigadores" },
+    "text": {
+      "en": "Each investigator takes one turn, in any order you choose. On your turn you perform up to two actions, and you finish them before another investigator starts.",
+      "es": "Cada investigador juega un turno, en el orden que elijáis. En tu turno realizas hasta dos acciones y las terminas antes de que empiece otro investigador."
+    },
+    "related": ["investigator-phase", "round"]
+  },
+  {
+    "id": "inv-actions",
+    "phase": "investigator",
+    "title": { "en": "Actions", "es": "Acciones" },
+    "text": {
+      "en": "Move (up to two spaces; you can interrupt it to perform another action), Search, Explore, Interact, Attack and Trade. The same action can be performed more than once.",
+      "es": "Movimiento (hasta dos casillas; puedes interrumpirlo para realizar otra acción), Búsqueda, Exploración, Interacción, Ataque e Intercambio. Puedes realizar la misma acción más de una vez."
+    },
+    "related": ["move-action", "search-action", "explore-action", "interact-action", "attack-action", "trade-action", "component-actions"]
+  },
+  {
+    "id": "inv-evade",
+    "phase": "investigator",
+    "title": { "en": "Leaving a monster's space", "es": "Salir de la casilla de un monstruo" },
+    "text": {
+      "en": "If you move out of a space that contains a monster, resolve an evade check against it first.",
+      "es": "Si sales de una casilla que contiene un monstruo, primero haz una tirada de Evasión contra él."
+    },
+    "related": ["evade-check"]
+  },
+  {
+    "id": "inv-fire",
+    "phase": "investigator",
+    "title": { "en": "Fire", "es": "Fuego" },
+    "text": {
+      "en": "Moving into a space with Fire: suffer one facedown Damage. In a space with Fire, after each action other than move: one facedown Damage.",
+      "es": "Al entrar en una casilla con Fuego recibes 1 Daño boca abajo. En una casilla con Fuego, tras cada acción que no sea de movimiento: 1 Daño boca abajo."
+    },
+    "related": ["fire"]
+  },
+  {
+    "id": "inv-end",
+    "phase": "investigator",
+    "title": { "en": "End the phase", "es": "Fin de la fase" },
+    "text": {
+      "en": "When every investigator has taken a turn, press the end phase button in the bottom-right corner of the app.",
+      "es": "Cuando todos los investigadores hayan jugado su turno, pulsad el botón de fin de la fase, abajo a la derecha en la aplicación."
+    },
+    "related": []
+  },
+  {
+    "id": "myth-fire",
+    "phase": "mythos",
+    "title": { "en": "Fire spreads", "es": "El Fuego se propaga" },
+    "text": {
+      "en": "At the beginning of the phase, before any mythos event, Fire spreads.",
+      "es": "Al principio de la fase, antes de cualquier evento de los Mitos, el Fuego se propaga."
+    },
+    "related": ["fire"]
+  },
+  {
+    "id": "myth-event",
+    "phase": "mythos",
+    "title": { "en": "Event step", "es": "Paso de evento" },
+    "text": {
+      "en": "Resolve the mythos events the app generates. Once they are resolved, the app moves on to the monster step by itself.",
+      "es": "Resolved los eventos de los Mitos que genere la aplicación. Cuando terminéis, la aplicación pasa sola al paso de monstruos."
+    },
+    "related": ["mythos-phase"]
+  },
+  {
+    "id": "myth-monsters",
+    "phase": "mythos",
+    "title": { "en": "Monster step", "es": "Paso de monstruos" },
+    "text": {
+      "en": "The app activates each monster: move it and resolve its attack as instructed. A monster that starts its activation in Fire, or moves into it, suffers one damage.",
+      "es": "La aplicación activa cada monstruo: movedlo y resolved su ataque según indique. Un monstruo que empieza su activación en una casilla con Fuego, o entra en ella, sufre 1 daño."
+    },
+    "related": ["monster", "monster-traits", "fire"]
+  },
+  {
+    "id": "myth-horror",
+    "phase": "mythos",
+    "title": { "en": "Horror step", "es": "Paso de horror" },
+    "text": {
+      "en": "Each investigator resolves one horror check, only against the monster within range with the highest horror (the blue value); on a tie, choose. No monster within range: no check.",
+      "es": "Cada investigador hace una única tirada de Horror, solo contra el monstruo a su alcance con mayor Horror (el valor azul); si hay empate, elige. Sin monstruos a su alcance, no tira."
+    },
+    "related": ["horror-check", "range"]
+  },
+  {
+    "id": "myth-end",
+    "phase": "mythos",
+    "title": { "en": "New round", "es": "Nueva ronda" },
+    "text": {
+      "en": "Press the end phase button: a new round begins with the investigator phase.",
+      "es": "Pulsad el botón de fin de la fase: empieza una nueva ronda con la fase de los Investigadores."
+    },
+    "related": ["winning-losing"]
+  }
+]

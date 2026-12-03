@@ -67,6 +67,10 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Investigator Phase | Fase de los Investigadores | ✅ |
 | Mythos Phase | Fase de los Mitos | ✅ |
 | Mythos event | Evento de los Mitos | ✅ |
+| Event step | Paso de evento | ⚠️ |
+| Monster step | Paso de monstruos | ⚠️ |
+| Horror step | Paso de horror | ⚠️ |
+| Round | Ronda | ✅ |
 | Move | Movimiento | ✅ |
 | Explore | Exploración | ✅ |
 | Search | Búsqueda | ✅ |

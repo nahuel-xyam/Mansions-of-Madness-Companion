@@ -266,3 +266,11 @@ h3 { font-size: 1.1rem; margin: 1.2rem 0 0.5rem; color: var(--gold); font-varian
 .played-toggle.on { background: var(--gold); border-color: var(--gold); }
 .played-check { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.9rem; color: var(--text); }
 .played-check input { width: 18px; height: 18px; accent-color: var(--gold); }
+
+/* ---------- turn guide ---------- */
+.turn-steps { padding-left: 1.6em; margin: 0; }
+.turn-step { padding: 10px 2px; border-bottom: 1px solid var(--line); }
+.turn-step::marker { color: var(--gold); font-family: var(--serif); font-weight: 600; }
+.turn-title { font-family: var(--serif); font-size: 1.08rem; color: var(--gold-2); }
+.turn-step p { margin: 4px 0 0; }
+.search-group h3 { margin-top: 1rem; }

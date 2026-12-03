@@ -6,7 +6,9 @@ import { InvestigatorDetail, Investigators } from './pages/Investigators'
 import { Monsters } from './pages/Monsters'
 import { RuleDetail, Rules } from './pages/Rules'
 import { ScenarioDetail, Scenarios } from './pages/Scenarios'
+import { Search } from './pages/Search'
 import { Settings } from './pages/Settings'
+import { Turn } from './pages/Turn'
 
 // HashRouter: works the same on static hosting, as an installed PWA and inside the Android WebView.
 export default function App() {
@@ -23,6 +25,8 @@ export default function App() {
           <Route path="scenarios" element={<Scenarios />} />
           <Route path="scenarios/:id" element={<ScenarioDetail />} />
           <Route path="dice" element={<Dice />} />
+          <Route path="turn" element={<Turn />} />
+          <Route path="search" element={<Search />} />
           <Route path="settings" element={<Settings />} />
           <Route path="*" element={<Home />} />
         </Route>

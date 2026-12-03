@@ -71,3 +71,14 @@ export interface Scenario {
   cover: string
   esVerified: boolean
 }
+
+export type TurnPhase = 'investigator' | 'mythos'
+
+/** One step of the turn guide: a reminder of what happens, in the order of the official quick reference. */
+export interface TurnStep {
+  id: string
+  phase: TurnPhase
+  title: Localized
+  text: Localized
+  related: string[]
+}

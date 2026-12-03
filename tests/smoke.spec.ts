@@ -20,7 +20,7 @@ test('home renders in the browser language', async ({ page }, info) => {
   await page.goto('./')
   const es = isEs(info.project.use.locale)
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(es ? /Mansiones de la Locura/ : /Mansions of Madness/)
-  await expect(page.locator('.tile')).toHaveCount(5)
+  await expect(page.locator('.tile')).toHaveCount(6)
 })
 
 test('navigates through every section via the bottom nav', async ({ page }, info) => {
@@ -163,4 +163,37 @@ test('expansion rules follow the collection (including rules shared by several p
   await page.goto('./#/rules')
   await page.getByRole('searchbox').fill('moving tiles')
   await expect(page.locator('.rule-row')).toHaveCount(0)
+})
+
+test('turn guide lists both phases with links to the rules', async ({ page }) => {
+  await page.goto('./')
+  await page.locator('.tile[href="#/turn"]').click()
+  await expect(page.locator('.turn-phase h3')).toHaveText([/Investigador|Investigator/, /Mitos|Mythos/])
+  await expect(page.locator('.turn-step')).toHaveCount(10)
+  await page.locator('.turn-step', { hasText: /Evasión|evade check/ }).locator('.chip').first().click()
+  await expect(page).toHaveURL(/#\/rules\/evade-check/)
+})
+
+test('global search finds rules, monsters and investigators and opens them', async ({ page }) => {
+  await page.goto('./')
+  await page.locator('.topbar a[href="#/search"]').click()
+  const box = page.getByRole('searchbox')
+  await expect(box).toBeFocused()
+  await box.fill('horror')
+  await expect(page.locator('.search-group')).not.toHaveCount(0)
+  await expect(page.locator('.search-hit', { hasText: /Tirada de Horror|Horror Check/ })).toHaveCount(1)
+
+  // A monster result opens its row on the monsters page
+  await box.fill('shoggoth')
+  await page.locator('.search-hit').first().click()
+  await expect(page).toHaveURL(/#\/monsters\?open=/)
+  await expect(page.locator('.monster.open .monster-detail')).toBeVisible()
+
+  // Back keeps the query
+  await page.goBack()
+  await expect(page.getByRole('searchbox')).toHaveValue('shoggoth')
+
+  await page.getByRole('searchbox').fill('ashcan')
+  await page.locator('.search-hit').first().click()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText('"Ashcan" Pete')
 })

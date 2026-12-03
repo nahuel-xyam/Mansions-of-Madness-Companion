@@ -1,16 +1,18 @@
-import type { Expansion, ExpansionId, Investigator, Monster, Rule, Scenario } from '../types'
+import type { Expansion, ExpansionId, Investigator, Monster, Rule, Scenario, TurnStep } from '../types'
 import expansionsJson from './expansions.json'
 import investigatorsJson from './investigators.json'
 import monstersJson from './monsters.json'
 import rulesExpansionsJson from './rules-expansions.json'
 import rulesJson from './rules.json'
 import scenariosJson from './scenarios.json'
+import turnJson from './turn.json'
 
 export const expansions = expansionsJson as Expansion[]
 export const monsters = monstersJson as Monster[]
 export const investigators = investigatorsJson as Investigator[]
 export const rules = [...rulesJson, ...rulesExpansionsJson] as Rule[]
 export const scenarios = scenariosJson as Scenario[]
+export const turnSteps = turnJson as TurnStep[]
 
 export const expansionById = Object.fromEntries(expansions.map((e) => [e.id, e])) as Record<ExpansionId, Expansion>
 /** A rule is shown if the user owns its expansion or any other product that uses it. */

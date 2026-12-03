@@ -12,7 +12,9 @@
     "investigators": "Investigadores",
     "dice": "Dados",
     "settings": "Ajustes",
-    "scenarios": "Escenarios"
+    "scenarios": "Escenarios",
+    "turn": "Guía de turno",
+    "search": "Buscar"
   },
   "common": {
     "search": "Buscar…",
@@ -30,7 +32,8 @@
     "investigatorsDesc": "Capacidades y atributos",
     "diceDesc": "Probabilidad de superar una tirada",
     "collection": "Tu colección: {{count}} de {{total}} productos activos",
-    "scenariosDesc": "Dificultad, duración y productos"
+    "scenariosDesc": "Dificultad, duración y productos",
+    "turnDesc": "Fases de la ronda, paso a paso"
   },
   "categories": {
     "turn": "Ronda y fases",
@@ -136,5 +139,14 @@
     "unplayed": "Sin jugar",
     "markPlayed": "Jugado",
     "playedCount": "{{played}} de {{total}} jugados"
+  },
+  "turn": {
+    "phase": {
+      "investigator": "Fase de los Investigadores",
+      "mythos": "Fase de los Mitos"
+    }
+  },
+  "search": {
+    "hint": "Busca en reglas, monstruos, investigadores y escenarios, en español o en inglés."
   }
 }

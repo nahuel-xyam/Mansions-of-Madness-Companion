@@ -12,7 +12,9 @@
     "investigators": "Investigators",
     "dice": "Dice",
     "settings": "Settings",
-    "scenarios": "Scenarios"
+    "scenarios": "Scenarios",
+    "turn": "Turn guide",
+    "search": "Search"
   },
   "common": {
     "search": "Search…",
@@ -30,7 +32,8 @@
     "investigatorsDesc": "Abilities and attributes",
     "diceDesc": "Odds of passing a test",
     "collection": "Your collection: {{count}} of {{total}} products enabled",
-    "scenariosDesc": "Difficulty, duration and products"
+    "scenariosDesc": "Difficulty, duration and products",
+    "turnDesc": "Round phases, step by step"
   },
   "categories": {
     "turn": "Round & phases",
@@ -136,5 +139,14 @@
     "unplayed": "Not played",
     "markPlayed": "Played",
     "playedCount": "{{played}} of {{total}} played"
+  },
+  "turn": {
+    "phase": {
+      "investigator": "Investigator Phase",
+      "mythos": "Mythos Phase"
+    }
+  },
+  "search": {
+    "hint": "Search rules, monsters, investigators and scenarios, in English or Spanish."
   }
 }
