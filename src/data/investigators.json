@@ -163,8 +163,8 @@
       "will": 5
     },
     "ability": {
-      "en": "Action: You or another Investigator within range flip 1 Horror facedown or discard 1 facedown Horror.",
-      "es": "Acción: Tú u otro investigador dentro de tu alcance pone boca abajo 1 carta de Horror o descarta 1 carta de Horror boca abajo."
+      "en": "{action} Action: You or another Investigator within range flip 1 Horror facedown or discard 1 facedown Horror.",
+      "es": "{action} Acción: Tú u otro investigador dentro de tu alcance pone boca abajo 1 carta de Horror o descarta 1 carta de Horror boca abajo."
     },
     "expansion": "sm",
     "esVerified": false,
@@ -188,8 +188,8 @@
       "will": 3
     },
     "ability": {
-      "en": "Action: Another Investigator within range may perform 1 action. Activate this ability only once per round.",
-      "es": "Acción: Otro investigador dentro de tu alcance puede realizar 1 acción. Activa esta capacidad solo una vez por ronda."
+      "en": "{action} Action: Another Investigator within range may perform 1 action. Activate this ability only once per round.",
+      "es": "{action} Acción: Otro investigador dentro de tu alcance puede realizar 1 acción. Activa esta capacidad solo una vez por ronda."
     },
     "expansion": "core",
     "esVerified": false
@@ -212,8 +212,8 @@
       "will": 4
     },
     "ability": {
-      "en": "While within range of a Person, you may convert a Magnifying Glass to an Elder Sign. Activate this ability only once per test.",
-      "es": "Mientras estés al alcance de un Personaje, puedes convertir una Investigación en un Éxito. Activa esta capacidad solo una vez por tirada."
+      "en": "While within range of a Person, you may convert an Investigation {investigation} into a Success {success}. Activate this ability only once per test.",
+      "es": "Mientras estés al alcance de un Personaje, puedes convertir una Investigación {investigation} en un Éxito {success}. Activa esta capacidad solo una vez por tirada."
     },
     "expansion": "sot",
     "esVerified": false
@@ -334,8 +334,8 @@
       "will": 5
     },
     "ability": {
-      "en": "Action: Another Investigator within range becomes Focused. Activate this ability only once per round.",
-      "es": "Acción: Otro investigador dentro de tu alcance adquiere el estado Concentrado. Activa esta capacidad solo una vez por ronda."
+      "en": "{action} Action: Another Investigator within range becomes Focused. Activate this ability only once per round.",
+      "es": "{action} Acción: Otro investigador dentro de tu alcance adquiere el estado Concentrado. Activa esta capacidad solo una vez por ronda."
     },
     "expansion": "core",
     "esVerified": false
@@ -406,8 +406,8 @@
       "will": 4
     },
     "ability": {
-      "en": "Action: Another Investigator within range gains 1 Clue. Activate this ability only once per round.",
-      "es": "Acción: Otro investigador dentro de tu alcance gana 1 Pista. Activa esta capacidad solo una vez por ronda."
+      "en": "{action} Action: Another Investigator within range gains 1 Clue. Activate this ability only once per round.",
+      "es": "{action} Acción: Otro investigador dentro de tu alcance gana 1 Pista. Activa esta capacidad solo una vez por ronda."
     },
     "expansion": "rn",
     "esVerified": false
@@ -430,8 +430,8 @@
       "will": 3
     },
     "ability": {
-      "en": "Action: If you have no Clues, gain 2 Clues and discard 1 Horror.",
-      "es": "Acción: Si no tienes Pistas, gana 2 Pistas y descarta 1 carta de Horror."
+      "en": "{action} Action: If you have no Clues, gain 2 Clues and discard 1 Horror.",
+      "es": "{action} Acción: Si no tienes Pistas, gana 2 Pistas y descarta 1 carta de Horror."
     },
     "expansion": "rn",
     "esVerified": false
@@ -478,8 +478,8 @@
       "will": 3
     },
     "ability": {
-      "en": "If you spend a Clue to convert a Magnifying Glass to an Elder Sign, you may convert up to two Magnifying Glasses to Elder Signs instead.",
-      "es": "Si gastas una Pista para convertir una Investigación en un Éxito, puedes convertir hasta dos Investigaciones en Éxitos."
+      "en": "If you spend a Clue to convert an Investigation {investigation} into a Success {success}, you may convert up to two Investigations {investigation} into Successes {success} instead.",
+      "es": "Si gastas una Pista para convertir una Investigación {investigation} en un Éxito {success}, puedes convertir hasta dos Investigaciones {investigation} en Éxitos {success}."
     },
     "expansion": "rn",
     "esVerified": false
@@ -696,8 +696,8 @@
       "will": 5
     },
     "ability": {
-      "en": "Action: If you are in an outdoor space, gain 2 Clues or discard 1 Horror. Activate this ability only once per round.",
-      "es": "Acción: Si estás en un espacio exterior, gana 2 Pistas o descarta 1 carta de Horror. Activa esta capacidad solo una vez por ronda."
+      "en": "{action} Action: If you are in an outdoor space, gain 2 Clues or discard 1 Horror. Activate this ability only once per round.",
+      "es": "{action} Acción: Si estás en un espacio exterior, gana 2 Pistas o descarta 1 carta de Horror. Activa esta capacidad solo una vez por ronda."
     },
     "expansion": "pots",
     "esVerified": false
@@ -792,8 +792,8 @@
       "will": 5
     },
     "ability": {
-      "en": "Once per round, another Investigator within range may convert a Magnifying Glass to an Elder Sign while resolving a test.",
-      "es": "Una vez por ronda, otro investigador dentro de tu alcance puede convertir una Investigación en un Éxito al resolver una tirada."
+      "en": "Once per round, another Investigator within range may convert an Investigation {investigation} into a Success {success} while resolving a test.",
+      "es": "Una vez por ronda, otro investigador dentro de tu alcance puede convertir una Investigación {investigation} en un Éxito {success} al resolver una tirada."
     },
     "expansion": "rn",
     "esVerified": false
@@ -840,8 +840,8 @@
       "will": 3
     },
     "ability": {
-      "en": "Once per round, you may convert up to two Magnifying Glasses to Elder Signs while performing a Search action.",
-      "es": "Una vez por ronda, puedes convertir hasta dos Investigaciones en Éxitos al realizar una acción de búsqueda."
+      "en": "Once per round, you may convert up to two Investigations {investigation} into Successes {success} while performing a Search action.",
+      "es": "Una vez por ronda, puedes convertir hasta dos Investigaciones {investigation} en Éxitos {success} al realizar una acción de búsqueda."
     },
     "expansion": "hj",
     "esVerified": false
@@ -888,8 +888,8 @@
       "will": 4
     },
     "ability": {
-      "en": "Action: You or another Investigator within range flip 1 Damage facedown or discard 1 facedown Damage.",
-      "es": "Acción: Tú u otro investigador dentro de tu alcance pone boca abajo 1 carta de Daño o descarta 1 carta de Daño boca abajo."
+      "en": "{action} Action: You or another Investigator within range flip 1 Damage facedown or discard 1 facedown Damage.",
+      "es": "{action} Acción: Tú u otro investigador dentro de tu alcance pone boca abajo 1 carta de Daño o descarta 1 carta de Daño boca abajo."
     },
     "expansion": "sm",
     "esVerified": false,

@@ -7,6 +7,7 @@ import { investigatorArt, investigators } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import { STATS, type Stat } from '../types'
+import { GameIcon, GameText } from '../components/GameText'
 
 type SortKey = 'name' | 'health' | 'sanity' | Stat
 
@@ -35,7 +36,7 @@ export function Investigators() {
       <div className="chips scroll">
         {sorts.map((s) => (
           <Chip key={s} value={s} active={sort === s} onClick={setSort}>
-            {s === 'name' ? t('monster.sort.name') : s === 'health' || s === 'sanity' ? t(`investigator.${s}`) : t(`investigator.stats.${s}`)}
+            {s === 'name' ? t('monster.sort.name') : s === 'health' || s === 'sanity' ? t(`investigator.${s}`) : <><GameIcon name={s} /> {t(`investigator.stats.${s}`)}</>}
           </Chip>
         ))}
       </div>
@@ -55,7 +56,7 @@ export function Investigators() {
                     <span className="hp">♥ {i.health}</span>
                     <span className="san">✦ {i.sanity}</span>
                     {STATS.map((s) => (
-                      <span key={s} className={sort === s ? 'hl' : ''}>{t(`investigator.statsShort.${s}`)} {i.stats[s]}</span>
+                      <span key={s} className={sort === s ? 'hl' : ''} title={t(`investigator.stats.${s}`)}><GameIcon name={s} label={t(`investigator.stats.${s}`)} /> {i.stats[s]}</span>
                     ))}
                   </span>
                 </span>
@@ -93,13 +94,13 @@ export function InvestigatorDetail() {
       </div>
       <section className="ability">
         <h3>{t('investigator.ability')}</h3>
-        <p>{loc(inv.ability)}</p>
+        <p><GameText text={loc(inv.ability)} /></p>
         <UnverifiedNote show={!inv.esVerified} />
       </section>
       <dl className="skills">
         {STATS.map((s) => (
           <div key={s}>
-            <dt>{t(`investigator.stats.${s}`)}</dt>
+            <dt><GameIcon name={s} /> {t(`investigator.stats.${s}`)}</dt>
             <dd>
               <span className="pips" aria-hidden>{'●'.repeat(inv.stats[s])}{'○'.repeat(5 - inv.stats[s])}</span>
               <b>{inv.stats[s]}</b>

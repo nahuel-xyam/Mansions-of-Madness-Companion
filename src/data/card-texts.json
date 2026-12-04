@@ -14,10 +14,10 @@
   "focused": {
     "text": {
       "en": [
-        "You may discard this card to convert all Investigation results to Successes while resolving a test."
+        "You may discard this card to convert all Investigations {investigation} into Successes {success} while resolving a test."
       ],
       "es": [
-        "Puedes descartar esta carta para convertir todos los resultados de Investigación en Éxitos al resolver una tirada."
+        "Puedes descartar esta carta para convertir todas las Investigaciones {investigation} en Éxitos {success} al resolver una tirada."
       ]
     }
   },
@@ -73,11 +73,11 @@
   "righteous": {
     "text": {
       "en": [
-        "Once per round, you may convert 1 Investigation result to a Success.",
+        "Once per round, you may convert 1 Investigation {investigation} into a Success {success}.",
         "When you suffer 1 or more Horror, discard this card."
       ],
       "es": [
-        "Una vez por ronda, puedes convertir 1 resultado de Investigación en un Éxito.",
+        "Una vez por ronda, puedes convertir 1 Investigación {investigation} en un Éxito {success}.",
         "Cuando sufras 1 o más de Horror, descarta esta carta."
       ]
     }
@@ -85,11 +85,11 @@
   "stressed": {
     "text": {
       "en": [
-        "After rerolling and converting dice results while resolving a test, you must remove 1 Success from your dice pool.",
+        "After rerolling and converting dice results while resolving a test, you must remove 1 Success {success} from your dice pool.",
         "At the end of your turn, discard this card."
       ],
       "es": [
-        "Después de volver a tirar y convertir resultados al resolver una tirada, debes quitar 1 Éxito de tu reserva de dados.",
+        "Después de volver a tirar y convertir resultados al resolver una tirada, debes quitar 1 Éxito {success} de tu reserva de dados.",
         "Al final de tu turno, descarta esta carta."
       ]
     }
@@ -133,11 +133,11 @@
     "text": {
       "en": [
         "Remove your figure from the board. You are unaffected by other game effects and cannot perform other actions.",
-        "Action: You attempt to find your way. Flip this card."
+        "{action} Action: You attempt to find your way. Flip this card."
       ],
       "es": [
         "Retira tu figura del tablero. No te afectan los demás efectos del juego y no puedes realizar otras acciones.",
-        "Acción: intentas encontrar el camino. Gira esta carta."
+        "{action} Acción: intentas encontrar el camino. Gira esta carta."
       ]
     },
     "backMissing": true,

@@ -297,3 +297,8 @@ h3 { font-size: 1.1rem; margin: 1.2rem 0 0.5rem; color: var(--gold); font-varian
 button.card-row { width: 100%; background: none; border: none; border-bottom: 1px solid var(--line); text-align: left; }
 .card-item.open button.card-row { border-bottom: none; }
 .card-detail { padding: 4px 2px 12px 64px; border-bottom: 1px solid var(--line); }
+
+/* The game's text icons (Success, Investigation, Action, attributes), inline next to the word */
+.game-icon { display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -0.17em; color: var(--gold-2); }
+.game-icon svg { display: block; width: 100%; height: 100%; }
+.inv-stats .game-icon, .skills dt .game-icon { width: 1.15em; height: 1.15em; }

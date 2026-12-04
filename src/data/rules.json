@@ -276,14 +276,14 @@
     "body": {
       "en": [
         "Choose an adjacent space and a monster or investigator in your space.",
-        "An investigator may move willingly; otherwise they test Strength and the difficulty is their result +1.",
-        "Against a monster, the difficulty is its brawn. Test Strength.",
+        "An investigator may move willingly; otherwise they test Strength {strength} and the difficulty is their result +1.",
+        "Against a monster, the difficulty is its brawn. Test Strength {strength}.",
         "On success, the target moves 1 space toward the chosen space, then you may move 1 space too. On failure, forfeit the action."
       ],
       "es": [
         "Elige un espacio adyacente y un monstruo o investigador de tu espacio.",
-        "Un investigador puede moverse voluntariamente; si se resiste, hace una tirada de Fuerza y la dificultad es su resultado +1.",
-        "Contra un monstruo, la dificultad es su Agresividad. Haz una tirada de Fuerza.",
+        "Un investigador puede moverse voluntariamente; si se resiste, hace una tirada de Fuerza {strength} y la dificultad es su resultado +1.",
+        "Contra un monstruo, la dificultad es su Agresividad. Haz una tirada de Fuerza {strength}.",
         "Si superas la tirada, el objetivo se mueve 1 espacio hacia el destino y luego tú puedes moverte 1 espacio. Si fallas, renuncias a la acción."
       ]
     },
@@ -306,12 +306,12 @@
     },
     "body": {
       "en": [
-        "Choose another investigator in your space and Strength, Agility or Observation; both test it.",
-        "Take 1 possession for each success you rolled above their result. If they tie or beat you, forfeit the action."
+        "Choose another investigator in your space and Strength {strength}, Agility {agility} or Observation {observation}; both test it.",
+        "Take 1 possession for each Success {success} you rolled above their result. If they tie or beat you, forfeit the action."
       ],
       "es": [
-        "Elige a otro investigador de tu espacio y Fuerza, Agilidad u Observación; ambos tiráis ese atributo.",
-        "Coges 1 pertenencia por cada Éxito que saques por encima de su resultado. Si empata o te supera, renuncias a la acción."
+        "Elige a otro investigador de tu espacio y Fuerza {strength}, Agilidad {agility} u Observación {observation}; ambos tiráis ese atributo.",
+        "Coges 1 pertenencia por cada Éxito {success} que saques por encima de su resultado. Si empata o te supera, renuncias a la acción."
       ]
     },
     "related": [
@@ -355,8 +355,8 @@
       "es": "Acciones de Componente"
     },
     "summary": {
-      "en": "Actions granted by cards (\"Action:\" in bold), tokens or possessions in the app.",
-      "es": "Acciones que otorgan cartas (\"Acción:\" en negrita), fichas o pertenencias en la aplicación."
+      "en": "Actions granted by cards (\"{action} Action:\" in bold), tokens or possessions in the app.",
+      "es": "Acciones que otorgan cartas (\"{action} Acción:\" en negrita), fichas o pertenencias en la aplicación."
     },
     "body": {
       "en": [
@@ -405,21 +405,21 @@
       "es": "Tirada de Atributo"
     },
     "summary": {
-      "en": "Roll dice equal to the attribute ± modifiers; each Elder Sign is a success.",
-      "es": "Lanza tantos dados como el atributo ± modificadores; cada Éxito cuenta."
+      "en": "Roll dice equal to the attribute ± modifiers; each Success {success} counts.",
+      "es": "Lanza tantos dados como el atributo ± modificadores; cada Éxito {success} cuenta."
     },
     "body": {
       "en": [
         "Dice pool = printed attribute, plus or minus the test modifier and other effects. Minimum 1 die.",
-        "After rolling, reroll or convert results (e.g., spend Clues to turn Magnifying Glasses into Elder Signs).",
-        "Your result is the number of Elder Signs. A number after a semicolon is the difficulty you need.",
-        "\"Negates\": each Elder Sign prevents 1 Damage or 1 Horror."
+        "After rolling, reroll or convert results (e.g., spend Clues to turn Investigations {investigation} into Successes {success}).",
+        "Your result is the number of Successes {success}. A number after a semicolon is the difficulty you need.",
+        "\"Negates\": each Success {success} prevents 1 Damage or 1 Horror."
       ],
       "es": [
         "Reserva de dados = atributo impreso, más o menos el modificador y otros efectos. Mínimo 1 dado.",
-        "Tras tirar, puedes repetir o convertir resultados (por ejemplo, gastar Pistas para convertir Investigaciones en Éxitos).",
-        "Tu resultado es la cantidad de Éxitos. Un número tras un punto y coma es la dificultad necesaria.",
-        "\"Anula\": cada Éxito evita 1 de Daño o 1 de Horror."
+        "Tras tirar, puedes repetir o convertir resultados (por ejemplo, gastar Pistas para convertir Investigaciones {investigation} en Éxitos {success}).",
+        "Tu resultado es la cantidad de Éxitos {success}. Un número tras un punto y coma es la dificultad necesaria.",
+        "\"Anula\": cada Éxito {success} evita 1 de Daño o 1 de Horror."
       ]
     },
     "related": [
@@ -437,16 +437,16 @@
       "es": "Dados"
     },
     "summary": {
-      "en": "8-sided: 3 Elder Signs, 2 Magnifying Glasses, 3 blanks.",
-      "es": "8 caras: 3 Éxitos, 2 Investigaciones (lupa), 3 en blanco."
+      "en": "8-sided: 3 Successes {success}, 2 Investigations {investigation} (magnifying glass), 3 blanks.",
+      "es": "8 caras: 3 Éxitos {success}, 2 Investigaciones {investigation} (lupa), 3 en blanco."
     },
     "body": {
       "en": [
-        "Success chance per die is 3/8 (37.5%); with Clues converting, up to 5/8 (62.5%).",
+        "Chance of a Success {success} per die is 3/8 (37.5%); converting Investigations {investigation} with Clues, up to 5/8 (62.5%).",
         "If you need more dice than available, roll, note results and roll again."
       ],
       "es": [
-        "Probabilidad de Éxito por dado: 3/8 (37,5 %); convirtiendo con Pistas, hasta 5/8 (62,5 %).",
+        "Probabilidad de Éxito {success} por dado: 3/8 (37,5 %); convirtiendo Investigaciones {investigation} con Pistas, hasta 5/8 (62,5 %).",
         "Si necesitas más dados de los que hay, tira, anota y vuelve a tirar."
       ]
     },
@@ -464,23 +464,32 @@
       "es": "Pistas"
     },
     "summary": {
-      "en": "Spend to convert Magnifying Glasses into Elder Signs or for extra puzzle steps.",
-      "es": "Se gastan para convertir Investigaciones en Éxitos o para pasos extra de rompecabezas."
+      "en": "Spend them to convert Investigations {investigation} into Successes {success} during a test, or for extra puzzle steps.",
+      "es": "Se gastan para convertir Investigaciones {investigation} en Éxitos {success} en una tirada o para hacer pasos extra de rompecabezas."
     },
     "body": {
       "en": [
+        "When you gain a Clue, take the token and place it in your play area.",
         "Clues are not possessions: they cannot be dropped or traded unless an effect allows it.",
+        "While resolving a test, you may discard any number of Clues to convert the same number of Investigations {investigation} into Successes {success}.",
+        "While attempting a puzzle, you may discard any number of Clues to perform the same number of additional puzzle steps.",
+        "Discarded Clues go back to the Clue pool.",
         "You cannot spend Clues while in Darkness (unless the Darkness is ignored)."
       ],
       "es": [
+        "Cuando ganas una Pista, coges la ficha y la colocas en tu zona de juego.",
         "Las Pistas no son pertenencias: no se pueden soltar ni intercambiar salvo que un efecto lo permita.",
+        "Al resolver una tirada, puedes descartar cualquier cantidad de Pistas para convertir la misma cantidad de Investigaciones {investigation} en Éxitos {success}.",
+        "Al intentar un rompecabezas, puedes descartar cualquier cantidad de Pistas para realizar la misma cantidad de pasos adicionales.",
+        "Las Pistas descartadas vuelven a la reserva de Pistas.",
         "No puedes gastar Pistas en un espacio con Oscuridad (salvo que se ignore)."
       ]
     },
     "related": [
       "test",
       "puzzle",
-      "darkness"
+      "darkness",
+      "dice"
     ]
   },
   {
@@ -594,13 +603,13 @@
         "Aquatic: can move through impassable borders that represent water.",
         "Flying: can move through impassable borders.",
         "Phasing: can move through impassable borders and walls.",
-        "Unstoppable: converts all Magnifying Glasses to Elder Signs when trying to destroy a Barricade."
+        "Unstoppable: converts all Investigations {investigation} into Successes {success} when trying to destroy a Barricade."
       ],
       "es": [
         "Acuático: puede atravesar bordes infranqueables que representan agua.",
         "Volador: puede atravesar bordes infranqueables.",
         "Incorpóreo: puede atravesar bordes infranqueables y paredes.",
-        "Imparable: convierte todas las Investigaciones en Éxitos al intentar destruir una Obstrucción."
+        "Imparable: convierte todas las Investigaciones {investigation} en Éxitos {success} al intentar destruir una Obstrucción."
       ]
     },
     "related": [
@@ -886,13 +895,13 @@
     "body": {
       "en": [
         "Nobody can move through a blocked door or Secret Passage.",
-        "From the other side: as an action, test Strength; with 2+ successes, move it away and you may step through.",
-        "A monster trying to pass rolls dice equal to its brawn: with 2+ successes the Barricade is discarded and it moves; otherwise it forfeits its movement."
+        "From the other side: as an action, test Strength {strength}; with 2+ Successes {success}, move it away and you may step through.",
+        "A monster trying to pass rolls dice equal to its brawn: with 2+ Successes {success} the Barricade is discarded and it moves; otherwise it forfeits its movement."
       ],
       "es": [
         "Nadie puede atravesar una puerta o Pasadizo secreto obstruido.",
-        "Desde el otro lado: como acción, haz una tirada de Fuerza; con 2 o más Éxitos la retiras y puedes pasar.",
-        "Un monstruo que intenta pasar tira tantos dados como su Agresividad: con 2 o más Éxitos se descarta la Obstrucción y se mueve; si no, pierde su movimiento."
+        "Desde el otro lado: como acción, haz una tirada de Fuerza {strength}; con 2 o más Éxitos {success} la retiras y puedes pasar.",
+        "Un monstruo que intenta pasar tira tantos dados como su Agresividad: con 2 o más Éxitos {success} se descarta la Obstrucción y se mueve; si no, pierde su movimiento."
       ]
     },
     "related": [
@@ -943,13 +952,13 @@
       "en": [
         "You suffer 1 facedown Damage when you move into Fire, perform a non-move action in it, or forfeit an action in it.",
         "Monsters suffer 1 damage when they start their activation in or move into Fire.",
-        "Extinguish: as an action, test Agility; each success discards 1 Fire in your space or a space you move into this round.",
+        "Extinguish: as an action, test Agility {agility}; each Success {success} discards 1 Fire in your space or a space you move into this round.",
         "Spread: at the start of each mythos phase place 1 Fire adjacent to an existing Fire (just one, regardless of how many fires)."
       ],
       "es": [
         "Sufres 1 Daño boca abajo al entrar en Fuego, al realizar en él una acción que no sea moverte o al renunciar a una acción en él.",
         "Los monstruos sufren 1 de daño si empiezan su activación en Fuego o entran en él.",
-        "Apagar: como acción, haz una tirada de Agilidad; cada Éxito descarta 1 Fuego de tu espacio o de uno al que entres esta ronda.",
+        "Apagar: como acción, haz una tirada de Agilidad {agility}; cada Éxito {success} descarta 1 Fuego de tu espacio o de uno al que entres esta ronda.",
         "Propagación: al principio de cada fase de los Mitos se coloca 1 Fuego adyacente a uno existente (solo uno, haya los focos que haya)."
       ]
     },
@@ -1032,13 +1041,13 @@
       "en": [
         "Slide: swap two adjacent pieces to rebuild the image.",
         "Lock: slide pieces along their orientation until the goal piece exits on the right.",
-        "Code: guess the code; Elder Sign = right piece in the right place, Magnifying Glass = right piece in the wrong place.",
+        "Code: guess the code; Success {success} = right piece in the right place, Investigation {investigation} = right piece in the wrong place.",
         "Progress is saved when you close an unsolved puzzle. Other investigators can give advice."
       ],
       "es": [
         "Mosaico: intercambia dos piezas adyacentes para reconstruir la imagen.",
         "Mecanismo: desliza piezas en su orientación hasta que la pieza objetivo salga por la derecha.",
-        "Código: adivina el código; Éxito = pieza correcta en su sitio, Investigación = pieza correcta en otro sitio.",
+        "Código: adivina el código; Éxito {success} = pieza correcta en su sitio, Investigación {investigation} = pieza correcta en otro sitio.",
         "El progreso se guarda al cerrar un rompecabezas sin resolver. Los demás investigadores pueden aconsejar."
       ]
     },

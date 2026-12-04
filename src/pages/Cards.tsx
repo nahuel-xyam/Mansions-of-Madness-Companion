@@ -7,6 +7,7 @@ import { cardArt, cards, ruleAvailable, ruleById } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { Card, CardKind, CardTrait } from '../types'
+import { GameText } from '../components/GameText'
 
 const KINDS: CardKind[] = ['common', 'unique', 'spell', 'condition']
 const TRAITS: CardTrait[] = ['heavy', 'bladed', 'firearm', 'attackSpell', 'light']
@@ -104,7 +105,7 @@ function CardRow({ c, open, onToggle }: { c: Card; open: boolean; onToggle: () =
         <div className="card-detail">
           {c.text && (
             <ul className="bullets">
-              {c.text[lang].map((line, i) => <li key={i}>{line}</li>)}
+              {c.text[lang].map((line, i) => <li key={i}><GameText text={line} /></li>)}
             </ul>
           )}
           {c.backMissing && <p className="hint">{t('card.backMissing')}</p>}

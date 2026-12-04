@@ -69,6 +69,18 @@ test('investigator detail shows stats and ability', async ({ page }) => {
   await expect(page.locator('.skills > div')).toHaveCount(6)
 })
 
+test('game icons replace the text markers', async ({ page }, info) => {
+  await page.goto('./#/investigators')
+  await expect(page.locator('.inv-row').first().locator('.inv-stats .game-icon')).toHaveCount(6)
+  await page.goto('./#/rules/dice')
+  await expect(page.locator('.game-icon.gi-success').first()).toBeVisible()
+  await expect(page.locator('.game-icon.gi-investigation').first()).toBeVisible()
+  await expect(page.locator('main, body').first()).not.toContainText('{')
+  // Searching still finds the words next to an icon
+  await page.goto(isEs(info.project.use.locale) ? './#/search?q=convertir%20investigaciones%20exitos' : './#/search?q=convert%20investigations%20successes')
+  await expect(page.locator('.search-hit').first()).toBeVisible()
+})
+
 test('scenarios list follows the collection and opens a detail page', async ({ page }) => {
   await page.goto('./#/scenarios')
   await expect(page.locator('.scen-row')).toHaveCount(23)
@@ -218,6 +230,8 @@ test('cards: filter by kind and attack type, follow the collection, open from th
   await expect(page).toHaveURL(/#\/rules\/insane/)
   // Mesmerized: text from a photo of the card, back missing
   await page.goBack()
+  await expect(page).toHaveURL(/#\/cards/)
+  await expect(page.locator('.card-item')).toHaveCount(165)
   await page.locator('.card-row', { hasText: /Hipnotizado|Mesmerized/ }).click()
   await expect(page.locator('.card-detail .bullets li')).toHaveCount(1)
   await expect(page.locator('.card-detail .hint')).toBeVisible()

@@ -7,6 +7,7 @@ import { monsterArt, monsters } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { Monster, MonsterTrait } from '../types'
+import { GameText } from '../components/GameText'
 
 type SortKey = 'name' | 'awareness' | 'horror' | 'brawn'
 const SORTS: SortKey[] = ['name', 'awareness', 'horror', 'brawn']
@@ -96,7 +97,7 @@ function MonsterRow({ m, open, onToggle }: { m: Monster; open: boolean; onToggle
             <div><dt className="stat-brawn">{t('monster.brawn')}</dt><dd>{m.brawn}</dd><small>{t('monster.brawnHint')}</small></div>
           </dl>
           {m.traits.map((tr) => (
-            <p key={tr} className="trait"><b>{t(`monster.traits.${tr}`)}</b> — {t(`monster.traitDesc.${tr}`)}</p>
+            <p key={tr} className="trait"><b>{t(`monster.traits.${tr}`)}</b> — <GameText text={t(`monster.traitDesc.${tr}`)} /></p>
           ))}
           <ExpansionTag id={m.expansion} origin={m.origin} />
         </div>

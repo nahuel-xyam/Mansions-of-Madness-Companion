@@ -64,7 +64,7 @@
       "aquatic": "Moves through impassable borders that represent water.",
       "flying": "Moves through impassable borders.",
       "phasing": "Moves through impassable borders and walls.",
-      "unstoppable": "Converts all Magnifying Glasses to Elder Signs when destroying a Barricade."
+      "unstoppable": "Converts all Investigations {investigation} into Successes {success} when destroying a Barricade."
     },
     "sort": {
       "name": "Name",
@@ -85,14 +85,6 @@
       "influence": "Influence",
       "will": "Will"
     },
-    "statsShort": {
-      "strength": "STR",
-      "agility": "AGL",
-      "observation": "OBS",
-      "lore": "LOR",
-      "influence": "INF",
-      "will": "WIL"
-    },
     "sortBy": "Sort by",
     "origin": {
       "fa": "Forbidden Alchemy figures",
@@ -101,13 +93,13 @@
   },
   "dice": {
     "title": "Test odds",
-    "intro": "Each die: 3 Elder Signs, 2 Magnifying Glasses, 3 blanks. Clues turn Magnifying Glasses into Elder Signs.",
+    "intro": "Each die: 3 Successes {success}, 2 Investigations {investigation} (magnifying glass) and 3 blanks. Clues convert Investigations {investigation} into Successes {success}.",
     "dicePool": "Dice",
     "clues": "Clues to spend",
     "chanceAtLeast": "Chance of passing",
-    "expected": "Expected successes: {{value}}",
-    "atLeast_one": "At least {{count}} success",
-    "atLeast_other": "At least {{count}} successes"
+    "expected": "Expected Successes {success}: {{value}}",
+    "atLeast_one": "At least {{count}} Success {success}",
+    "atLeast_other": "At least {{count}} Successes {success}"
   },
   "settings": {
     "language": "Language",

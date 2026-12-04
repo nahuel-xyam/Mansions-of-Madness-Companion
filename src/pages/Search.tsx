@@ -7,12 +7,13 @@ import { cards, investigators, monsters, ruleAvailable, rules, scenarios } from 
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { ExpansionId } from '../types'
+import { GameText } from '../components/GameText'
 
 interface Hit {
   key: string
   to: string
   title: string
-  sub: string
+  sub: React.ReactNode
   expansion: ExpansionId
 }
 
@@ -35,7 +36,7 @@ export function Search() {
         hits: rules
           .filter((r) => ruleAvailable(r, has))
           .filter((r) => matches(query, r.title.en, r.title.es, r.summary[lang], ...r.body[lang]))
-          .map((r): Hit => ({ key: r.id, to: `/rules/${r.id}`, title: loc(r.title), sub: loc(r.summary), expansion: r.expansion })),
+          .map((r): Hit => ({ key: r.id, to: `/rules/${r.id}`, title: loc(r.title), sub: <GameText text={loc(r.summary)} />, expansion: r.expansion })),
       },
       {
         key: 'monsters',

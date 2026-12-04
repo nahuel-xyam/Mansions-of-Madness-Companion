@@ -7,6 +7,7 @@ import { ruleArt, ruleAvailable, ruleById, rules } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { RuleCategory } from '../types'
+import { GameText } from '../components/GameText'
 
 const CATEGORIES: RuleCategory[] = ['turn', 'actions', 'tests', 'monsters', 'damage', 'cards', 'board', 'faq']
 
@@ -47,7 +48,7 @@ export function Rules() {
                 {loc(r.title)}
                 {r.expansion !== 'core' && <ExpansionTag id={r.expansion} />}
               </span>
-              <span className="rule-summary">{loc(r.summary)}</span>
+              <span className="rule-summary"><GameText text={loc(r.summary)} /></span>
             </Link>
           </li>
         ))}
@@ -74,7 +75,7 @@ export function RuleDetail() {
           {[rule.expansion, ...(rule.alsoIn ?? [])].map((e) => <ExpansionTag key={e} id={e} />)}
         </span>
       </header>
-      <p className="lead">{loc(rule.summary)}</p>
+      <p className="lead"><GameText text={loc(rule.summary)} /></p>
       {art.length > 0 && (
         <div className="rule-art">
           {art.map((a) => (
@@ -86,7 +87,7 @@ export function RuleDetail() {
         </div>
       )}
       <ul className="bullets">
-        {rule.body[lang].map((line, i) => <li key={i}>{line}</li>)}
+        {rule.body[lang].map((line, i) => <li key={i}><GameText text={line} /></li>)}
       </ul>
       {rule.related.some((r) => ruleById[r] && ruleAvailable(ruleById[r], has)) && (
         <section className="related">

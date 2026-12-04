@@ -55,8 +55,8 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 
 | EN | ES | |
 |---|---|---|
-| Elder Sign (success) | Éxito | ✅ |
-| Magnifying glass / Investigation | Investigación (lupa) | ✅ |
+| Success (Elder Sign icon) — in EN text always "Success" | Éxito | ✅ |
+| Investigation (magnifying glass icon) — in EN text always "Investigation" | Investigación (lupa) | ✅ |
 | Blank | Fallo / en blanco | ⚠️ |
 | Clue | Pista | ✅ |
 
@@ -143,6 +143,8 @@ Source of truth for Spanish terminology. Every Spanish string in the app (UI and
 | Darkness | Oscuridad | ✅ |
 | Puzzle / puzzle step | Rompecabezas / paso de rompecabezas | ✅ |
 | Dice pool | Reserva de dados | ⚠️ |
+| Play area | Zona de juego | ⚠️ |
+| Clue pool | Reserva de Pistas | ⚠️ |
 | Flip (a card) | Girar (una carta) | ⚠️ |
 | Slide / Lock / Code puzzle | Rompecabezas de mosaico / de mecanismo / de código | ✅ |
 | Tower / Line / Ring puzzle | Rompecabezas de torre / de línea / de anillos | ⚠️ |

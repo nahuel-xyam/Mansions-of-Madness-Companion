@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLang } from '../i18n'
 import { atLeast, expected, successDistribution } from '../lib/dice'
+import { GameText } from '../components/GameText'
 
 function Stepper({ label, value, min, max, onChange }: { label: string; value: number; min: number; max: number; onChange: (v: number) => void }) {
   return (
@@ -46,7 +47,7 @@ export function Dice() {
   return (
     <div className="page dice">
       <h2>{t('dice.title')}</h2>
-      <p className="lead">{t('dice.intro')}</p>
+      <p className="lead"><GameText text={t('dice.intro')} /></p>
       <div className="steppers">
         <Stepper label={t('dice.dicePool')} value={dice} min={1} max={10} onChange={setDice} />
         <Stepper label={t('dice.clues')} value={clues} min={0} max={10} onChange={setClues} />
@@ -55,13 +56,13 @@ export function Dice() {
       <ul className="odds">
         {cumulative.slice(1).map((p, i) => (
           <li key={i}>
-            <span className="odds-k">{t('dice.atLeast', { count: i + 1 })}</span>
+            <span className="odds-k"><GameText text={t('dice.atLeast', { count: i + 1 })} /></span>
             <span className="odds-bar"><span style={{ width: `${p * 100}%` }} /></span>
             <span className="odds-p">{pct(p)}</span>
           </li>
         ))}
       </ul>
-      <p className="count">{t('dice.expected', { value: expected(dist).toLocaleString(lang, { maximumFractionDigits: 2 }) })}</p>
+      <p className="count"><GameText text={t('dice.expected', { value: expected(dist).toLocaleString(lang, { maximumFractionDigits: 2 }) })} /></p>
     </div>
   )
 }

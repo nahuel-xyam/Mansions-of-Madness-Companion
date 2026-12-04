@@ -74,8 +74,8 @@
     "title": { "en": "Rift", "es": "Brecha Dimensional" },
     "summary": { "en": "Acting (except moving) in a Rift's space makes you Lost in Time and Space.", "es": "Actuar (salvo moverte) en el espacio de una Brecha te deja Perdido en el tiempo y el espacio." },
     "body": {
-      "en": ["After you perform any action other than move in a space with a Rift, you become Lost in Time and Space. Same if you forfeit an action there.", "Entering a space with a Rift has no automatic effect.", "Close it: as an action, test Lore; each success discards a Rift in your space or a space you move into this round, without becoming Lost.", "A Rift cannot be placed in a space that already has one."],
-      "es": ["Tras realizar cualquier acción que no sea moverte en un espacio con Brecha, adquieres el estado Perdido en el tiempo y el espacio. Lo mismo si renuncias a una acción allí.", "Entrar en un espacio con Brecha no tiene efecto automático.", "Cerrarla: como acción, haz una tirada de Saber; cada Éxito descarta una Brecha de tu espacio o de uno al que entres esta ronda, sin quedar Perdido.", "No se puede colocar una Brecha en un espacio que ya tenga una."]
+      "en": ["After you perform any action other than move in a space with a Rift, you become Lost in Time and Space. Same if you forfeit an action there.", "Entering a space with a Rift has no automatic effect.", "Close it: as an action, test Lore {lore}; each Success {success} discards a Rift in your space or a space you move into this round, without becoming Lost.", "A Rift cannot be placed in a space that already has one."],
+      "es": ["Tras realizar cualquier acción que no sea moverte en un espacio con Brecha, adquieres el estado Perdido en el tiempo y el espacio. Lo mismo si renuncias a una acción allí.", "Entrar en un espacio con Brecha no tiene efecto automático.", "Cerrarla: como acción, haz una tirada de Saber {lore}; cada Éxito {success} descarta una Brecha de tu espacio o de uno al que entres esta ronda, sin quedar Perdido.", "No se puede colocar una Brecha en un espacio que ya tenga una."]
     },
     "related": ["lost-in-time-space", "test"]
   },
@@ -122,7 +122,7 @@
   {
     "id": "overgrowth", "category": "board", "expansion": "pots",
     "title": { "en": "Overgrowth", "es": "Maleza" },
-    "summary": { "en": "Leaving its space needs an Observation test; fail and you drop a random Item.", "es": "Salir de su espacio requiere una tirada de Observación; si fallas, sueltas un Objeto al azar." },
+    "summary": { "en": "Leaving its space needs an Observation {observation} test; fail and you drop a random Item.", "es": "Salir de su espacio requiere una tirada de Observación {observation}; si fallas, sueltas un Objeto al azar." },
     "body": {
       "en": ["The difficulty equals the number of Overgrowth tokens in your space. Pass or fail, you still move out.", "With a Bladed Weapon: discard 1 Overgrowth when you move into its space, or discard all in your space as an action (no test).", "Fire placed in a space with Overgrowth discards all of it; Overgrowth cannot be placed in a space with Fire."],
       "es": ["La dificultad es igual a la cantidad de fichas de Maleza en tu espacio. Superes o no la tirada, sales igualmente.", "Con un Arma de filo: descarta 1 Maleza al entrar en su espacio, o todas las de tu espacio como acción (sin tirada).", "Colocar Fuego en un espacio con Maleza la descarta toda; no se puede colocar Maleza en un espacio con Fuego."]
@@ -134,8 +134,8 @@
     "title": { "en": "Rubble", "es": "Escombros" },
     "summary": { "en": "No Search, Explore or Interact actions in a space with Rubble.", "es": "No se pueden hacer acciones de Búsqueda, Exploración ni Interacción en un espacio con Escombros." },
     "body": {
-      "en": ["As an action, test Strength: discard 1 Rubble from your space per success.", "With a Heavy Weapon: discard 1 Rubble when you move into its space, or all Rubble in your space with that action regardless of the result."],
-      "es": ["Como acción, haz una tirada de Fuerza: descarta 1 Escombro de tu espacio por cada Éxito.", "Con un Arma pesada: descarta 1 Escombro al entrar en su espacio, o todos los de tu espacio con esa acción sin importar el resultado."]
+      "en": ["As an action, test Strength {strength}: discard 1 Rubble from your space per Success {success}.", "With a Heavy Weapon: discard 1 Rubble when you move into its space, or all Rubble in your space with that action regardless of the result."],
+      "es": ["Como acción, haz una tirada de Fuerza {strength}: descarta 1 Escombro de tu espacio por cada Éxito {success}.", "Con un Arma pesada: descarta 1 Escombro al entrar en su espacio, o todos los de tu espacio con esa acción sin importar el resultado."]
     },
     "related": ["overgrowth", "search-action", "explore-action", "interact-action"]
   },

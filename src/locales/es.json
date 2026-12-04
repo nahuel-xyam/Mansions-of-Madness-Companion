@@ -64,7 +64,7 @@
       "aquatic": "Atraviesa bordes infranqueables que representan agua.",
       "flying": "Atraviesa bordes infranqueables.",
       "phasing": "Atraviesa bordes infranqueables y paredes.",
-      "unstoppable": "Convierte todas las Investigaciones en Éxitos al destruir una Obstrucción."
+      "unstoppable": "Convierte todas las Investigaciones {investigation} en Éxitos {success} al destruir una Obstrucción."
     },
     "sort": {
       "name": "Nombre",
@@ -85,14 +85,6 @@
       "influence": "Influencia",
       "will": "Voluntad"
     },
-    "statsShort": {
-      "strength": "FUE",
-      "agility": "AGI",
-      "observation": "OBS",
-      "lore": "SAB",
-      "influence": "INF",
-      "will": "VOL"
-    },
     "sortBy": "Ordenar por",
     "origin": {
       "fa": "Figuras de Alquimia Prohibida",
@@ -101,13 +93,13 @@
   },
   "dice": {
     "title": "Probabilidad de tirada",
-    "intro": "Cada dado: 3 Éxitos, 2 Investigaciones (lupa) y 3 en blanco. Las Pistas convierten Investigaciones en Éxitos.",
+    "intro": "Cada dado: 3 Éxitos {success}, 2 Investigaciones {investigation} (lupa) y 3 en blanco. Las Pistas convierten Investigaciones {investigation} en Éxitos {success}.",
     "dicePool": "Dados",
     "clues": "Pistas a gastar",
     "chanceAtLeast": "Probabilidad de superarla",
-    "expected": "Éxitos esperados: {{value}}",
-    "atLeast_one": "Al menos {{count}} Éxito",
-    "atLeast_other": "Al menos {{count}} Éxitos"
+    "expected": "Éxitos {success} esperados: {{value}}",
+    "atLeast_one": "Al menos {{count}} Éxito {success}",
+    "atLeast_other": "Al menos {{count}} Éxitos {success}"
   },
   "settings": {
     "language": "Idioma",
