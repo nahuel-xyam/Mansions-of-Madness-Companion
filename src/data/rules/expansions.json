@@ -7,7 +7,20 @@
       "en": ["Effects instruct you to place Key tokens on specific Items; it represents the supernatural nature of a mundane object.", "An Item with a Key token gains the Key and Evidence traits.", "It cannot be discarded. When told to discard a random Item, an Item with a Key token is not a possible outcome.", "It can still be traded or stolen."],
       "es": ["Algunos efectos indican colocar fichas de Llave sobre Objetos concretos; representan la naturaleza sobrenatural de un objeto corriente.", "Un Objeto con una ficha de Llave gana los rasgos Llave y Prueba.", "No se puede descartar. Si debes descartar un Objeto al azar, un Objeto con ficha de Llave no puede ser el elegido.", "Sí se puede intercambiar o robar."]
     },
-    "related": ["possessions", "trade-action", "steal-action"]
+    "detail": {
+      "en": [
+        "Some effects instruct players to place Key tokens on specific Items. A Key token is a new type of component representing the supernatural nature of otherwise mundane objects.",
+        "An Item with a Key token gains the Key and Evidence traits.",
+        "An Item with a Key token cannot be discarded. If an investigator is instructed to discard an Item at random, discarding an Item with a Key token is not one of the possible outcomes."
+      ],
+      "es": [
+        "Algunos efectos de juego requieren que se coloquen fichas de Llave sobre Objetos específicos. Una ficha de Llave es un nuevo tipo de componente que representa la naturaleza sobrenatural de ciertos objetos que, por lo demás, son normales y corrientes.",
+        "Un Objeto que tiene encima una ficha de Llave gana los rasgos Llave y Prueba.",
+        "Un Objeto que tiene encima una ficha de Llave no se puede descartar. Si un investigador debe descartar un Objeto al azar, descartar un Objeto marcado con una ficha de Llave no es uno de los resultados posibles."
+      ]
+    },
+    "sources": [{ "doc": "btt", "page": 2 }],
+    "related": ["possessions", "trade-action", "steal-action", "traits"]
   },
   {
     "id": "moving-tiles", "category": "board", "expansion": "btt", "alsoIn": ["hj", "sot"],
@@ -17,27 +30,90 @@
       "en": ["When a tile is moved, remove it from the board and place it in the central play area as the app indicates.", "All figures, tokens and cards on that tile keep their positions on the tile."],
       "es": ["Cuando se desplaza un módulo, se retira de su posición y se coloca en la zona central de juego según indique la aplicación.", "Todas las miniaturas, fichas y cartas que tenga encima mantienen su posición sobre ese módulo."]
     },
-    "related": ["overlapping-tiles"]
+    "detail": {
+      "en": [
+        "During the game, tiles can move about the board.",
+        { "text": "When a tile is moved, it is removed from its current position on the board and placed in the central play area as indicated by the app.", "items": [
+          "When a tile is moved, all figures, tokens, and cards on that tile maintain their positions on that tile."
+        ] }
+      ],
+      "es": [
+        "Durante la partida puede surgir la necesidad de desplazar módulos a otras partes del tablero.",
+        { "text": "Cuando se desplaza un módulo de tablero, se retira de su posición actual sobre el tablero y se coloca en la zona central de juego siguiendo las instrucciones de la aplicación.", "items": [
+          "Al desplazar un módulo, todas las miniaturas, fichas y cartas que tenga encima permanecen en las mismas posiciones sobre ese módulo."
+        ] }
+      ]
+    },
+    "sources": [{ "doc": "btt", "page": 2 }, { "doc": "sot", "page": 2 }, { "doc": "hj", "page": 3 }],
+    "related": ["overlapping-tiles", "map-tile"]
   },
   {
     "id": "overlapping-tiles", "category": "board", "expansion": "sot",
     "title": { "en": "Overlapping Tiles", "es": "Solapamiento de Módulos" },
     "summary": { "en": "Tiles can be placed partly on top of others; covered parts are no longer part of the board.", "es": "Los módulos pueden colocarse en parte sobre otros; lo que queda tapado deja de formar parte del tablero." },
     "body": {
-      "en": ["Figures, tokens and cards keep their positions unless an effect says otherwise.", "An overlapping tile cannot cover an entire space. If a component is on the part that gets covered, the group moves it elsewhere within that space.", "Movement into and out of spaces on overlapping tiles follows the normal rules."],
-      "es": ["Las miniaturas, fichas y cartas se quedan donde están salvo que un efecto indique lo contrario.", "Un módulo solapado no puede tapar un espacio completo. Si un componente está en la parte que quedará tapada, el grupo lo mueve a otro lugar dentro de ese espacio.", "Para entrar y salir de espacios en módulos solapados se siguen las reglas normales de movimiento."]
+      "en": ["Figures, tokens and cards keep their positions unless an effect says otherwise.", "An overlapping tile cannot cover an entire space. If a figure or card is on the part that gets covered, the investigators as a group move it elsewhere within that space.", "Movement into and out of spaces on overlapping tiles follows the normal rules."],
+      "es": ["Las miniaturas, fichas y cartas se quedan donde están salvo que un efecto indique lo contrario.", "Un módulo solapado no puede tapar un espacio completo. Si una miniatura o carta está en la parte que quedará tapada, los investigadores, en grupo, la mueven a otro lugar dentro de ese espacio.", "Para entrar y salir de espacios en módulos solapados se siguen las reglas normales de movimiento."]
     },
-    "related": ["moving-tiles", "movement"]
+    "detail": {
+      "en": [
+        "During the game, tiles can be placed in such a way that they overlap other tiles.",
+        { "text": "When an overlapping tile is placed, all figures, tokens, and cards maintain their positions on the board unless an effect specifically instructs otherwise.", "items": [
+          "In this expansion, overlapping tiles cannot cover an entire space on the board. If a figure or card is on the part of a space that would be covered by another tile, investigators choose as a group where to move those components within that space so they are not covered by the overlapping tile."
+        ] },
+        "Any part of a tile underneath another tile is no longer part of the board.",
+        "Investigators follow the normal rules of movement when moving into or out of spaces on overlapping tiles."
+      ],
+      "es": [
+        "Es posible que durante la partida algunos módulos de tablero deban colocarse encima de otros de forma que se solapen entre sí.",
+        { "text": "Cuando se coloca un módulo encima de otro, todas las miniaturas, fichas y cartas que estén sobre el tablero se quedan donde están, a menos que algún efecto de juego especifique lo contrario.", "items": [
+          "En esta expansión, cuando un módulo se solapa con otro, no puede cubrir un espacio completo del tablero. Si una miniatura o carta se encuentra en la parte de un espacio del tablero que va a quedar cubierta por otro módulo, los investigadores deberán ponerse de acuerdo para mover esos componentes dentro de ese espacio de tal modo que no queden cubiertos por el módulo que se ha colocado encima."
+        ] },
+        "Toda parte de un módulo que esté debajo de otro módulo ya no forma parte del tablero.",
+        "Los investigadores siguen las reglas habituales de movimiento para entrar y salir de los espacios pertenecientes a módulos de tablero que se solapen sobre otros."
+      ]
+    },
+    "sources": [{ "doc": "sot", "page": 2 }],
+    "related": ["moving-tiles", "movement", "map-tile"]
   },
   {
     "id": "elixirs", "category": "cards", "expansion": "soa",
     "title": { "en": "Elixirs", "es": "Elixires" },
     "summary": { "en": "Double-sided concoctions: take a random copy faceup and never peek at the back.", "es": "Brebajes de dos caras: coge una copia al azar boca arriba y no mires el reverso." },
     "body": {
-      "en": ["Shuffle the Elixir deck and place it faceup in the play area during setup.", "When flipped, resolve the back immediately; this sometimes discards the card. Discarded Elixirs return to the Elixir deck.", "Faceup Elixirs are possessions (can be dropped, picked up and traded). Facedown Elixirs are not.", "Nobody may look at the backs of cards in the Elixir deck."],
-      "es": ["Durante la preparación, baraja el mazo de Elixires y colócalo boca arriba en la zona de juego.", "Al girarlo, resuelve el reverso de inmediato; a veces implica descartarlo. Los Elixires descartados vuelven a su mazo.", "Los Elixires boca arriba son pertenencias (se pueden soltar, recoger e intercambiar). Los que están boca abajo no.", "Nadie puede mirar el reverso de las cartas del mazo de Elixires."]
+      "en": ["Shuffle the Elixir deck and place it faceup in the play area during setup.", "You can only look at the back when an effect makes you flip it; then resolve the back immediately (sometimes this discards the card). Discarded Elixirs return to the Elixir deck.", "Faceup Elixirs are possessions (can be dropped, picked up and traded). Facedown Elixirs are not.", "Nobody may look at the backs of cards in the Elixir deck."],
+      "es": ["Durante la preparación, baraja el mazo de Elixires y colócalo boca arriba en la zona de juego.", "Solo puedes mirar el reverso cuando un efecto te hace girar la carta; entonces resuelve el reverso de inmediato (a veces implica descartarla). Los Elixires descartados vuelven a su mazo.", "Los Elixires boca arriba son pertenencias (se pueden soltar, recoger e intercambiar). Los que están boca abajo no.", "Nadie puede mirar el reverso de las cartas del mazo de Elixires."]
     },
-    "related": ["possessions", "spells"]
+    "detail": {
+      "en": [
+        "When playing with the Streets of Arkham expansion, shuffle the Elixir deck and place it faceup in the central play area.",
+        "Elixirs represent chemical concoctions the investigators encounter during their investigation. Some effects in this expansion cause investigators to gain Elixirs.",
+        "When an investigator gains an Elixir, he or she claims a random copy of that card faceup (art side up).",
+        { "text": "Elixirs are double-sided. Such cards have information on both the front and the back of the card.", "items": [
+          "An investigator cannot look at the back of an Elixir unless an effect specifically causes him or her to flip that card.",
+          "When an investigator flips an Elixir, he or she immediately resolves the effects on the back of the card. This sometimes includes discarding the card."
+        ] },
+        "When an investigator discards an Elixir, the card is returned to the Elixir deck.",
+        "Investigators cannot look at the back of any card in the Elixir deck.",
+        "Faceup Elixirs are possessions. As such, they can be dropped, picked up, or traded using the trade action.",
+        "Facedown Elixirs are not possessions. As such, they cannot be dropped, picked up, or traded using the trade action."
+      ],
+      "es": [
+        "Al jugar con la expansión Calles de Arkham, baraja el mazo de Elixires y colócalo boca arriba en la zona central de juego.",
+        "Los Elixires representan brebajes químicos que los investigadores encuentran durante su investigación. Algunos efectos de esta expansión hacen que los investigadores obtengan Elixires.",
+        "Cuando un investigador gana un Elixir, debe coger una copia de esa carta al azar y boca arriba, con la ilustración a la vista.",
+        { "text": "Las cartas de Elixir son de doble cara: tienen información tanto en el anverso como en el reverso.", "items": [
+          "Un investigador no puede mirar el reverso de un Elixir a menos que un efecto le haga girar específicamente esa carta.",
+          "Cuando un investigador gira una carta de Elixir, debe resolver inmediatamente los efectos descritos en el reverso de dicha carta. A veces esto incluye descartar la carta."
+        ] },
+        "Cuando un investigador descarta una carta de Elixir, esta se devuelve al mazo de Elixires.",
+        "Los investigadores no pueden mirar el reverso de ninguna carta del mazo de Elixires.",
+        "Los Elixires que están boca arriba son pertenencias, y como tal pueden soltarse, recogerse e intercambiarse mediante la acción de intercambio.",
+        "Los Elixires que están boca abajo no son pertenencias, y por tanto no pueden soltarse, recogerse ni intercambiarse mediante la acción de intercambio."
+      ]
+    },
+    "sources": [{ "doc": "soa", "page": 2 }],
+    "related": ["possessions", "trade-action", "double-sided-cards", "flip"]
   },
   {
     "id": "improvements", "category": "tests", "expansion": "soa",
@@ -47,16 +123,58 @@
       "en": ["If you may improve a skill of your choice, pick which token to claim.", "Each skill can only be improved once.", "Improvements are not possessions and cannot be dropped or traded unless an effect allows it.", "Discarded Improvements return to the Improvement pool."],
       "es": ["Si puedes mejorar el atributo que elijas, decides qué ficha coger.", "Cada atributo solo puede mejorarse una vez.", "Las Mejoras no son pertenencias y no se pueden soltar ni intercambiar salvo que un efecto lo permita.", "Las Mejoras descartadas vuelven a la reserva."]
     },
-    "related": ["test"]
+    "detail": {
+      "en": [
+        "Various game effects cause investigators to gain Improvements. Effects that cause investigators to gain Improvements use the word “improve.”",
+        "When an investigator is instructed to improve a skill, he or she claims the token associated with that skill, placing it in his or her play area. If an investigator is instructed to improve a skill of his or her choice, that investigator chooses which token to claim.",
+        "When an investigator has an Improvement in his or her play area, that investigator increases the printed value of the skill corresponding to the skill on the token by one.",
+        "A skill cannot be improved more than once.",
+        "Improvements are not possessions. Improvements cannot be dropped or traded unless an effect specifically allows it.",
+        "When an investigator discards an Improvement, the token is returned to the Improvement pool."
+      ],
+      "es": [
+        "Diversos efectos de juego hacen que los investigadores obtengan Mejoras. Los efectos que hacen que los investigadores obtengan Mejoras usan la palabra «mejorar».",
+        "Cuando un investigador debe mejorar un atributo, coge la ficha correspondiente a dicho atributo y la coloca en su zona de juego. Si el efecto le permite mejorar un atributo de su elección, ese investigador escoge qué ficha coger.",
+        "Cuando un investigador tiene una ficha de Mejora en su zona de juego, el valor impreso del atributo representado por esa ficha se incrementa en 1.",
+        "Un atributo no puede mejorarse más de una vez.",
+        "Las Mejoras no son pertenencias. No pueden soltarse ni intercambiarse a menos que un efecto lo permita de manera específica.",
+        "Cuando un investigador descarta una ficha de Mejora, esta se devuelve a la reserva de fichas de Mejora."
+      ]
+    },
+    "sources": [{ "doc": "soa", "page": 2 }],
+    "related": ["skills", "test", "possessions"]
   },
   {
     "id": "tower-puzzle", "category": "tests", "expansion": "soa",
     "title": { "en": "Tower Puzzle", "es": "Rompecabezas de Torre" },
-    "summary": { "en": "Move top pieces between three columns until a single tower is properly stacked.", "es": "Mueve las piezas superiores entre tres columnas hasta formar una sola torre bien apilada." },
+    "summary": { "en": "Move top pieces between three columns until a single tower or image is properly assembled.", "es": "Mueve las piezas superiores entre tres columnas hasta formar una sola torre o imagen bien montada." },
     "body": {
-      "en": ["Each puzzle step: drag the top piece of any column onto another column. Pieces always go on top.", "Solved when every piece is in the correct position in one column, largest at the bottom and smallest at the top."],
-      "es": ["Cada paso: arrastra la pieza superior de una columna a otra. Las piezas siempre se colocan arriba.", "Se resuelve cuando todas las piezas están en su sitio en una sola columna, de la más grande abajo a la más pequeña arriba."]
+      "en": ["Each puzzle step: drag the top piece of any column onto another column. Pieces always go on top.", "Solved when every piece is in the correct position in one column; a tower goes largest at the bottom to smallest at the top."],
+      "es": ["Cada paso: arrastra la pieza superior de una columna a otra. Las piezas siempre se colocan arriba.", "Se resuelve cuando todas las piezas están en su sitio en una sola columna; una torre va de la pieza más grande abajo a la más pequeña arriba."]
     },
+    "detail": {
+      "en": [
+        "A tower puzzle is a type of puzzle in which an investigator attempts to assemble a tower or image that has been split across three columns.",
+        "The pieces of a tower puzzle are displayed in three columns and randomized.",
+        { "text": "As a puzzle step, an investigator can move the top piece in any of the three columns by dragging it to another column.", "items": [
+          "Pieces are always added to the topmost spot of a column."
+        ] },
+        { "text": "The puzzle is solved when each piece of the puzzle is in the correct position in a single column and the tower or image is properly displayed.", "items": [
+          "A tower is properly displayed when the pieces are arranged largest at the bottom to smallest at the top."
+        ] }
+      ],
+      "es": [
+        "Un rompecabezas de torre es un tipo de rompecabezas en el que un investigador intenta montar una torre o una imagen que se ha dividido en tres columnas.",
+        "Las piezas de un rompecabezas de torre se muestran en tres columnas y en orden aleatorio.",
+        { "text": "Como paso de rompecabezas, un investigador puede mover la pieza superior de cualquiera de las tres columnas arrastrándola a otra columna.", "items": [
+          "Las piezas siempre se añaden en la posición más alta de una columna."
+        ] },
+        { "text": "El rompecabezas se resuelve cuando todas las piezas están en la posición correcta en una sola columna y la torre o la imagen se muestra correctamente.", "items": [
+          "Una torre se muestra correctamente cuando las piezas están ordenadas de la más grande abajo a la más pequeña arriba."
+        ] }
+      ]
+    },
+    "sources": [{ "doc": "soa", "page": 3 }],
     "related": ["puzzle"]
   },
   {
@@ -64,20 +182,64 @@
     "title": { "en": "Restraint", "es": "Contención" },
     "summary": { "en": "Monsters in a space with a Restraint don't need to be evaded; discard one to stop a monster's movement.", "es": "No hace falta evadir a los monstruos en un espacio con Contención; descarta una para frenar el movimiento de un monstruo." },
     "body": {
-      "en": ["A space can contain several Restraints.", "When a monster activates, the investigators as a group may discard a Restraint from its space; the monster forfeits its movement.", "Discarded Restraints return to the pool. They are not possessions."],
-      "es": ["Un espacio puede tener varias fichas de Contención.", "Cuando un monstruo se activa, los investigadores pueden descartar una ficha de Contención de su espacio; el monstruo pierde su movimiento.", "Las fichas descartadas vuelven a la reserva. No son pertenencias."]
+      "en": ["A space can contain several Restraints.", "When a monster activates, the investigators as a group may discard a Restraint from its space; the monster forfeits its movement.", "Discarded Restraints return to the pool. They are not possessions: they cannot be picked up, dropped or traded."],
+      "es": ["Un espacio puede tener varias fichas de Contención.", "Cuando un monstruo se activa, los investigadores, en grupo, pueden descartar una ficha de Contención de su espacio; el monstruo pierde su movimiento.", "Las fichas descartadas vuelven a la reserva. No son pertenencias: no se pueden recoger, soltar ni intercambiar."]
     },
-    "related": ["evade-check", "monster"]
+    "detail": {
+      "en": [
+        "Various game effects cause investigators to place Restraints.",
+        "A monster in a space that contains a Restraint does not need to be evaded.",
+        "Spaces can contain multiple Restraints.",
+        "When a monster activates, investigators as a group may choose to discard a Restraint from the monster’s space. If they do, the monster forfeits its movement.",
+        "When investigators discard a Restraint, it is returned to the Restraint pool.",
+        "Restraints are not possessions. They cannot be picked up, dropped, or traded."
+      ],
+      "es": [
+        "Diversos efectos de juego permiten a los investigadores colocar fichas de Contención.",
+        "No hace falta evadir a un monstruo situado en un espacio en el que haya una ficha de Contención.",
+        "En un mismo espacio puede haber varias fichas de Contención.",
+        "Cuando se activa un monstruo, los investigadores, en grupo, pueden decidir descartar una ficha de Contención situada en el espacio de ese monstruo. Si lo hacen, el monstruo renuncia a su movimiento.",
+        "Cuando los investigadores descartan una ficha de Contención, esta se devuelve a la reserva de fichas de Contención.",
+        "Las fichas de Contención no son pertenencias. No pueden recogerse, soltarse ni intercambiarse."
+      ]
+    },
+    "sources": [{ "doc": "sot", "page": 2 }],
+    "related": ["evade-check", "monster", "forfeit"]
   },
   {
     "id": "rift", "category": "board", "expansion": "hj",
     "title": { "en": "Rift", "es": "Brecha Dimensional" },
     "summary": { "en": "Acting (except moving) in a Rift's space makes you Lost in Time and Space.", "es": "Actuar (salvo moverte) en el espacio de una Brecha te deja Perdido en el tiempo y el espacio." },
     "body": {
-      "en": ["After you perform any action other than move in a space with a Rift, you become Lost in Time and Space. Same if you forfeit an action there.", "Entering a space with a Rift has no automatic effect.", "Close it: as an action, test Lore {lore}; each Success {success} discards a Rift in your space or a space you move into this round, without becoming Lost.", "A Rift cannot be placed in a space that already has one."],
-      "es": ["Tras realizar cualquier acción que no sea moverte en un espacio con Brecha, adquieres el estado Perdido en el tiempo y el espacio. Lo mismo si renuncias a una acción allí.", "Entrar en un espacio con Brecha no tiene efecto automático.", "Cerrarla: como acción, haz una tirada de Saber {lore}; cada Éxito {success} descarta una Brecha de tu espacio o de uno al que entres esta ronda, sin quedar Perdido.", "No se puede colocar una Brecha en un espacio que ya tenga una."]
+      "en": ["After you perform any action other than move in a space with a Rift, you become Lost in Time and Space. Same if you forfeit an action there.", "Entering a space with a Rift has no automatic effect.", "Close it: as an action, test Lore {lore}; each Success {success} may discard a Rift in your space or a space you move into later this round, without becoming Lost.", "A Rift cannot be placed in a space that already has one."],
+      "es": ["Tras realizar cualquier acción que no sea moverte en un espacio con Brecha, adquieres el estado Perdido en el tiempo y el espacio. Lo mismo si renuncias a una acción allí.", "Entrar en un espacio con Brecha no tiene efecto automático.", "Cerrarla: como acción, haz una tirada de Saber {lore}; cada Éxito {success} puede descartar una Brecha de tu espacio o de uno al que entres más tarde esta ronda, sin quedar Perdido.", "No se puede colocar una Brecha en un espacio que ya tenga una."]
     },
-    "related": ["lost-in-time-space", "test"]
+    "detail": {
+      "en": [
+        "A Rift is a feature that represents a weakness in the barriers of reality.",
+        { "text": "After an investigator in a space containing a Rift performs an action other than the move action, if there is a Rift in their space, they become Lost in Time and Space (a new condition included in this expansion).", "items": [
+          "Whenever an investigator forfeits an action while in a space containing a Rift, they become Lost in Time and Space."
+        ] },
+        { "text": "As an action, an investigator may attempt to close a Rift by testing their lore ({lore}). For each success, they may discard a Rift from their space or a space they move into later during the round.", "items": [
+          "Rifts discarded by this effect do not cause an investigator to become Lost in Time and Space."
+        ] },
+        "A Rift cannot be placed in a space that contains a Rift.",
+        { "text": "Q. Does anything automatically happen when I enter a space containing a Rift?", "items": ["A. No."] }
+      ],
+      "es": [
+        "La Brecha dimensional es un elemento del entorno que representa una debilidad en las barreras de la realidad.",
+        { "text": "Cuando un investigador que está en un espacio con una Brecha dimensional realiza una acción que no sea la acción de movimiento, si hay una Brecha en su espacio, adquiere el estado Perdido en el tiempo y el espacio (un nuevo Estado incluido en esta expansión).", "items": [
+          "Siempre que un investigador renuncie a una acción mientras está en un espacio con una Brecha dimensional, adquiere el estado Perdido en el tiempo y el espacio."
+        ] },
+        { "text": "Como acción, un investigador puede intentar cerrar una Brecha dimensional haciendo una tirada de Saber ({lore}). Por cada Éxito, puede descartar una Brecha dimensional de su espacio o de un espacio al que se mueva más tarde durante esa ronda.", "items": [
+          "Las Brechas descartadas mediante este efecto no hacen que un investigador adquiera el estado Perdido en el tiempo y el espacio."
+        ] },
+        "No puede colocarse una Brecha dimensional en un espacio que ya contenga una.",
+        { "text": "P. ¿Ocurre algo automáticamente cuando entro en un espacio con una Brecha dimensional?", "items": ["R. No."] }
+      ]
+    },
+    "sources": [{ "doc": "hj", "page": 2 }, { "doc": "hj", "page": 3 }],
+    "related": ["lost-in-time-space", "test", "features", "forfeit"]
   },
   {
     "id": "lost-in-time-space", "category": "cards", "expansion": "hj",
@@ -85,19 +247,55 @@
     "summary": { "en": "A Condition: nothing else affects you unless it says so, and you can still win.", "es": "Un Estado: nada más te afecta salvo que lo diga expresamente, y aún puedes ganar." },
     "body": {
       "en": ["Gained mainly from Rifts.", "An investigator Lost in Time and Space is not affected by any other game effect unless that effect specifically allows it.", "They can still win the game."],
-      "es": ["Se adquiere sobre todo por las Brechas dimensionales.", "Un investigador Perdido en el tiempo y el espacio no se ve afectado por ningún otro efecto salvo que lo mencione específicamente.", "Puede ganar la partida igualmente."]
+      "es": ["Se adquiere sobre todo por las Brechas dimensionales.", "Un investigador Perdido en el tiempo y el espacio no se ve afectado por ningún otro efecto salvo que lo permita específicamente.", "Puede ganar la partida igualmente."]
     },
-    "related": ["rift", "conditions"]
+    "detail": {
+      "en": [
+        "After an investigator in a space containing a Rift performs an action other than the move action, if there is a Rift in their space, they become Lost in Time and Space (a new condition included in this expansion).",
+        "Whenever an investigator forfeits an action while in a space containing a Rift, they become Lost in Time and Space.",
+        "Rifts discarded by testing lore ({lore}) to close them do not cause an investigator to become Lost in Time and Space.",
+        { "text": "Q. Can anything affect an investigator while they are Lost in Time and Space?", "items": ["A. An investigator that is Lost in Time and Space is not affected by any other game effects unless that effect specifically allows it."] },
+        { "text": "Q. Can an investigator that is Lost in Time and Space win the game?", "items": ["A. Yes."] }
+      ],
+      "es": [
+        "Cuando un investigador que está en un espacio con una Brecha dimensional realiza una acción que no sea la acción de movimiento, si hay una Brecha en su espacio, adquiere el estado Perdido en el tiempo y el espacio (un nuevo Estado incluido en esta expansión).",
+        "Siempre que un investigador renuncie a una acción mientras está en un espacio con una Brecha dimensional, adquiere el estado Perdido en el tiempo y el espacio.",
+        "Las Brechas descartadas al cerrarlas con una tirada de Saber ({lore}) no hacen que un investigador adquiera el estado Perdido en el tiempo y el espacio.",
+        { "text": "P. ¿Puede algo afectar a un investigador mientras está Perdido en el tiempo y el espacio?", "items": ["R. Un investigador que esté Perdido en el tiempo y el espacio no se ve afectado por ningún otro efecto del juego a menos que ese efecto lo permita específicamente."] },
+        { "text": "P. ¿Puede un investigador que esté Perdido en el tiempo y el espacio ganar la partida?", "items": ["R. Sí."] }
+      ]
+    },
+    "sources": [{ "doc": "hj", "page": 2 }, { "doc": "hj", "page": 3 }],
+    "related": ["rift", "conditions", "winning-losing"]
   },
   {
     "id": "water", "category": "board", "expansion": "hj",
     "title": { "en": "Water", "es": "Agua" },
     "summary": { "en": "Entering Water ends your movement (not for aquatic, flying or phasing monsters).", "es": "Entrar en Agua termina tu movimiento (no a monstruos acuáticos, voladores ni incorpóreos)." },
     "body": {
-      "en": ["An investigator or monster moving into Water forfeits any remaining movement.", "Aquatic, flying and phasing monsters ignore this.", "Water placed in a space with Fire discards the Fire.", "Neither Fire nor Water can be placed in a space that contains Water."],
-      "es": ["Un investigador o monstruo que entra en un espacio con Agua pierde el resto de su movimiento.", "Los monstruos acuáticos, voladores e incorpóreos lo ignoran.", "Colocar Agua en un espacio con Fuego descarta el Fuego.", "No se puede colocar ni Fuego ni Agua en un espacio que ya tenga Agua."]
+      "en": ["An investigator or monster moving into Water immediately forfeits any remaining movement.", "Aquatic, flying and phasing monsters ignore this.", "Water placed in a space with Fire discards the Fire.", "Neither Fire nor Water can be placed in a space that contains Water."],
+      "es": ["Un investigador o monstruo que entra en un espacio con Agua pierde de inmediato el resto de su movimiento.", "Los monstruos acuáticos, voladores e incorpóreos lo ignoran.", "Colocar Agua en un espacio con Fuego descarta el Fuego.", "No se puede colocar ni Fuego ni Agua en un espacio que ya tenga Agua."]
     },
-    "related": ["fire", "monster-traits", "movement"]
+    "detail": {
+      "en": [
+        "Water is a feature that slows down investigators and monsters.",
+        { "text": "Whenever an investigator or monster moves into a space containing Water, that investigator or monster immediately forfeits any remaining movement.", "items": [
+          "Aquatic, flying, and phasing monsters do not forfeit their remaining movement.",
+          "When Water is placed in a space that contains Fire, discard Fire from that space."
+        ] },
+        "Fire and Water cannot be placed in a space that contains Water."
+      ],
+      "es": [
+        "El Agua es un elemento del entorno que ralentiza a investigadores y monstruos.",
+        { "text": "Siempre que un investigador o un monstruo se mueva a un espacio con Agua, ese investigador o monstruo renuncia inmediatamente al resto de su movimiento.", "items": [
+          "Los monstruos acuáticos, voladores e incorpóreos no renuncian al resto de su movimiento.",
+          "Cuando se coloca Agua en un espacio con Fuego, se descarta el Fuego de ese espacio."
+        ] },
+        "No pueden colocarse fichas de Fuego ni de Agua en un espacio que contenga Agua."
+      ]
+    },
+    "sources": [{ "doc": "hj", "page": 2 }],
+    "related": ["fire", "monster-traits", "movement", "features", "forfeit"]
   },
   {
     "id": "agendas", "category": "cards", "expansion": "hj",
@@ -107,7 +305,30 @@
       "en": ["With 2 investigators, do not use Agendas.", "Claim the card faceup; look at its back but don't reveal it.", "Each Agenda needs a minimum number of players (bottom-right of the back). If there are fewer, discard it and gain another.", "Nobody may look at the backs of cards in the Agenda deck unless an effect allows it."],
       "es": ["Con 2 investigadores no se usan.", "Coge la carta boca arriba; puedes mirar el reverso pero no enseñarlo.", "Cada carta de Plan requiere un mínimo de jugadores (abajo a la derecha del reverso). Si hay menos, descártala y coge otra.", "Nadie puede mirar el reverso de las cartas del mazo de Plan salvo que un efecto lo permita."]
     },
-    "related": ["insane"]
+    "detail": {
+      "en": [
+        "If playing the “Hidden Depths” scenario with three or more players, shuffle the Agenda deck and place it faceup in the central play area. Otherwise, return all Agendas to the box.",
+        "Agendas represent the hidden allegiances of players in the “Hidden Depths” scenario. Agendas are only used when playing “Hidden Depths.”",
+        "When playing “Hidden Depths” with two investigators, do not use Agendas.",
+        { "text": "When an investigator gains an Agenda, they claim the card faceup (art side up).", "items": [
+          "Each Agenda has a required number of players, which is indicated on the bottom-right corner on the back of the card. When an investigator gains an Agenda, if the number of players is less than the required number of players, they discard that card and gain a different Agenda."
+        ] },
+        "Investigators cannot look at the back of any card in the Agenda deck unless an effect specifically allows it.",
+        "The face of each Agenda card reads: “Look at the back of this card but do not reveal it to the other investigators.”"
+      ],
+      "es": [
+        "Si se juega el escenario «Profundidades Ignotas» con tres o más jugadores, baraja el mazo de cartas de Plan y colócalo boca arriba en la zona central de juego. En caso contrario, devuelve todas las cartas de Plan a la caja.",
+        "Las cartas de Plan representan las lealtades ocultas de los jugadores en el escenario «Profundidades Ignotas». Las cartas de Plan solo se usan al jugar «Profundidades Ignotas».",
+        "Al jugar «Profundidades Ignotas» con dos investigadores, no se usan las cartas de Plan.",
+        { "text": "Cuando un investigador gana una carta de Plan, debe ponerla boca arriba (con la ilustración a la vista).", "items": [
+          "Cada carta de Plan tiene como requisito una cantidad de jugadores, indicada en la esquina inferior derecha del reverso de la carta. Cuando un investigador gana una carta de Plan, si el número de jugadores es inferior a la cantidad requerida por dicha carta, la descarta y gana otra carta de Plan."
+        ] },
+        "Los investigadores no pueden mirar el reverso de ninguna de las cartas del mazo de cartas de Plan a menos que algún efecto lo permita específicamente.",
+        "El anverso de cada carta de Plan dice: «Mira el reverso de esta carta, pero no lo reveles a los demás investigadores»."
+      ]
+    },
+    "sources": [{ "doc": "hj", "page": 2 }],
+    "related": ["insane", "double-sided-cards", "winning-losing"]
   },
   {
     "id": "line-puzzle", "category": "tests", "expansion": "hj",
@@ -117,6 +338,25 @@
       "en": ["Each puzzle step: swap two adjacent pieces (above, below, left or right) or rotate one piece 90°.", "Solved when a continuous line runs from the left side to the right side."],
       "es": ["Cada paso: intercambia dos piezas adyacentes (arriba, abajo, izquierda o derecha) o gira una pieza 90°.", "Se resuelve cuando una línea continua va del lado izquierdo al derecho."]
     },
+    "detail": {
+      "en": [
+        "A line puzzle is a type of puzzle in which an investigator attempts to connect the left side of the puzzle to the right side of the puzzle.",
+        "The pieces of a line puzzle are displayed in a grid and randomized.",
+        { "text": "As a puzzle step, an investigator can swap any two adjacent pieces by dragging one of them over the other or can rotate any single piece ninety degrees by selecting it, then tapping the arrow in the direction they would like the piece to rotate.", "items": [
+          "A piece is adjacent to another piece if it is directly above, below, to the left, or to the right of that piece."
+        ] },
+        "The puzzle is solved when a continuous line is created from the left side of the puzzle to the right side of the puzzle."
+      ],
+      "es": [
+        "Un rompecabezas de línea es un tipo de rompecabezas en el que un investigador intenta conectar el lado izquierdo del rompecabezas con el lado derecho.",
+        "Las piezas de un rompecabezas de línea se muestran en una cuadrícula y en orden aleatorio.",
+        { "text": "Como paso de rompecabezas, un investigador puede intercambiar dos piezas adyacentes cualesquiera arrastrando una de ellas sobre la otra, o puede girar una sola pieza noventa grados seleccionándola y pulsando después la flecha en la dirección en la que quiera girarla.", "items": [
+          "Una pieza es adyacente a otra si está directamente encima, debajo, a la izquierda o a la derecha de esa pieza."
+        ] },
+        "El rompecabezas se resuelve cuando se forma una línea continua desde el lado izquierdo del rompecabezas hasta el lado derecho."
+      ]
+    },
+    "sources": [{ "doc": "hj", "page": 3 }],
     "related": ["puzzle"]
   },
   {
@@ -127,7 +367,26 @@
       "en": ["The difficulty equals the number of Overgrowth tokens in your space. Pass or fail, you still move out.", "With a Bladed Weapon: discard 1 Overgrowth when you move into its space, or discard all in your space as an action (no test).", "Fire placed in a space with Overgrowth discards all of it; Overgrowth cannot be placed in a space with Fire."],
       "es": ["La dificultad es igual a la cantidad de fichas de Maleza en tu espacio. Superes o no la tirada, sales igualmente.", "Con un Arma de filo: descarta 1 Maleza al entrar en su espacio, o todas las de tu espacio como acción (sin tirada).", "Colocar Fuego en un espacio con Maleza la descarta toda; no se puede colocar Maleza en un espacio con Fuego."]
     },
-    "related": ["fire", "test", "rubble"]
+    "detail": {
+      "en": [
+        "Overgrowth is a feature that represents thick, tangled foliage that works against the investigators.",
+        "When an investigator would move out of a space containing Overgrowth, they must test their observation ({observation}). The difficulty of the test is equal to the number of Overgrowth tokens in the investigator’s space. If they pass, they move out of the space with no additional effect. If they fail, that investigator drops one random Item, then moves out of the space.",
+        "When an investigator with a Bladed Weapon moves into a space containing Overgrowth, they may discard one Overgrowth token from that space.",
+        "As an action, an investigator with a Bladed Weapon may discard all Overgrowth tokens from their space.",
+        "When Fire is placed in a space that contains Overgrowth, discard all Overgrowth tokens from that space.",
+        "Overgrowth cannot be placed in a space containing Fire."
+      ],
+      "es": [
+        "La Maleza es un elemento del entorno que representa un follaje tan tupido y enmarañado que supone un obstáculo para los investigadores.",
+        "Cuando un investigador vaya a salir de un espacio con Maleza, debe hacer una tirada de Observación ({observation}). La dificultad de la tirada es igual a la cantidad de fichas de Maleza que haya en el espacio del investigador. Si supera la tirada, sale de ese espacio sin ningún efecto adicional. Si falla, ese investigador suelta un Objeto al azar y después sale del espacio.",
+        "Cuando un investigador con un Arma de filo se mueve a un espacio con Maleza, puede descartar una ficha de Maleza de ese espacio.",
+        "Como acción, un investigador con un Arma de filo puede descartar todas las fichas de Maleza de su espacio.",
+        "Cuando se coloca Fuego en un espacio con Maleza, se descartan todas las fichas de Maleza de ese espacio.",
+        "No puede colocarse Maleza en un espacio que contenga Fuego."
+      ]
+    },
+    "sources": [{ "doc": "pots", "page": 2 }],
+    "related": ["fire", "test", "rubble", "features", "possessions"]
   },
   {
     "id": "rubble", "category": "board", "expansion": "pots",
@@ -137,7 +396,22 @@
       "en": ["As an action, test Strength {strength}: discard 1 Rubble from your space per Success {success}.", "With a Heavy Weapon: discard 1 Rubble when you move into its space, or all Rubble in your space with that action regardless of the result."],
       "es": ["Como acción, haz una tirada de Fuerza {strength}: descarta 1 Escombro de tu espacio por cada Éxito {success}.", "Con un Arma pesada: descarta 1 Escombro al entrar en su espacio, o todos los de tu espacio con esa acción sin importar el resultado."]
     },
-    "related": ["overgrowth", "search-action", "explore-action", "interact-action"]
+    "detail": {
+      "en": [
+        "Rubble is a feature that represents large amounts of crumbling stone that hinder the investigators.",
+        "An investigator in a space containing Rubble cannot perform the Search, Explore, or Interact actions.",
+        "When an investigator with a Heavy Weapon moves into a space containing Rubble, they may discard one Rubble token from that space.",
+        "As an action, an investigator may attempt to remove Rubble by testing their strength ({strength}). For each success result ({success}) they roll, they may discard one Rubble token from their space. If that investigator has a Heavy Weapon, they may instead discard all Rubble tokens from their space, regardless of their test result."
+      ],
+      "es": [
+        "Los Escombros son un elemento del entorno que representa una gran acumulación de piedras y cascotes que suponen un obstáculo para los investigadores.",
+        "Un investigador que esté en un espacio con Escombros no puede realizar las acciones de Búsqueda, Exploración ni Interacción.",
+        "Cuando un investigador con un Arma pesada se mueve a un espacio con Escombros, puede descartar una ficha de Escombros de ese espacio.",
+        "Como acción, un investigador puede intentar retirar Escombros haciendo una tirada de Fuerza ({strength}). Por cada Éxito ({success}) que obtenga, puede descartar una ficha de Escombros de su espacio. Si ese investigador tiene un Arma pesada, en su lugar puede descartar todas las fichas de Escombros de su espacio, sea cual sea el resultado de la tirada."
+      ]
+    },
+    "sources": [{ "doc": "pots", "page": 2 }],
+    "related": ["overgrowth", "search-action", "explore-action", "interact-action", "features"]
   },
   {
     "id": "ring-puzzle", "category": "tests", "expansion": "pots",
@@ -147,17 +421,65 @@
       "en": ["Each ring has six sections with the same symbols in the same order; some symbols are hidden and must be deduced.", "Each puzzle step: rotate one outer ring by one section. The inner ring never rotates.", "Solved when every outer ring matches the inner ring's position."],
       "es": ["Cada anillo tiene seis secciones con los mismos símbolos en el mismo orden; algunos están ocultos y hay que deducirlos.", "Cada paso: gira un anillo exterior una sección. El anillo interior no gira.", "Se resuelve cuando todos los anillos exteriores coinciden con la posición del interior."]
     },
+    "detail": {
+      "en": [
+        "A ring puzzle is a type of puzzle in which an investigator attempts to align matching symbols across four concentric rings.",
+        { "text": "There are three outer rings and one inner ring. Each ring has six sections that contain one symbol.", "items": [
+          "Each ring contains the same symbols in the same order, but some of the symbols are hidden. The identities of hidden symbols must be deduced by the player.",
+          "Each symbol may be used any number of times."
+        ] },
+        { "text": "As a puzzle step, an investigator can rotate any of the three outer rings by selecting that ring, then tapping the arrow on the right hand of the screen in the direction they would like the piece to rotate.", "items": [
+          "A ring rotates one section at a time.",
+          "The inner ring cannot be rotated."
+        ] },
+        "The puzzle is solved when the outer rings are in the same position as the inner ring, so that each matching symbol, hidden or not, is aligned."
+      ],
+      "es": [
+        "Un rompecabezas de anillos es un tipo de rompecabezas en el que un investigador intenta alinear símbolos coincidentes a lo largo de cuatro anillos concéntricos.",
+        { "text": "Hay tres anillos exteriores y un anillo interior. Cada anillo tiene seis secciones, y cada una contiene un símbolo.", "items": [
+          "Todos los anillos contienen los mismos símbolos en el mismo orden, pero algunos de los símbolos están ocultos. El jugador debe deducir cuáles son los símbolos ocultos.",
+          "Cada símbolo puede usarse cualquier cantidad de veces."
+        ] },
+        { "text": "Como paso de rompecabezas, un investigador puede girar cualquiera de los tres anillos exteriores seleccionando ese anillo y pulsando después la flecha de la parte derecha de la pantalla en la dirección en la que quiera girarlo.", "items": [
+          "Un anillo gira una sección cada vez.",
+          "El anillo interior no se puede girar."
+        ] },
+        "El rompecabezas se resuelve cuando los anillos exteriores están en la misma posición que el anillo interior, de modo que todos los símbolos coincidentes, ocultos o no, quedan alineados."
+      ]
+    },
+    "sources": [{ "doc": "pots", "page": 3 }],
     "related": ["puzzle"]
   },
   {
-    "id": "indoor-outdoor", "category": "board", "expansion": "core", "alsoIn": ["rn", "sm"],
-    "title": { "en": "Indoor & Outdoor Rooms", "es": "Habitaciones Interiores y Exteriores" },
-    "summary": { "en": "Covered roof = indoor (red name tag); open sky = outdoor (blue name tag).", "es": "Con techo = interior (etiqueta roja); al aire libre = exterior (etiqueta azul)." },
+    "id": "conversion-kit", "category": "general", "expansion": "rn", "alsoIn": ["sm"],
+    "title": { "en": "Conversion Kit: First Edition Content", "es": "Kit de conversión: contenido de primera edición" },
+    "summary": { "en": "Investigators, monsters and tiles from first edition products work exactly like second edition ones once enabled in the app.", "es": "Los investigadores, monstruos y módulos de productos de primera edición funcionan igual que los de segunda edición una vez activados en la aplicación." },
     "body": {
-      "en": ["Every space in a room shares its indoor/outdoor quality.", "First edition tiles don't show it. Outdoor rooms on them: Back Path, Backyard, Barnyard, Campsite, Cave Entrance, Dark Path, Forest Edge, Front Path, Front Yard, Garden, Graveyard, Graveyard 2, Hilltop, Marshland, Mill Yard, Old Forest, Old Oak, Old Orchard, Old Well, Patio, Pigpen, Pond, Ritual Site, River Bend 1–2, River Crossing 1–2, River Rapids 1–2, Rotted Path, Scarecrow, Waterwheel.", "All other first edition rooms are indoor."],
-      "es": ["Todos los espacios de una habitación comparten si es interior o exterior.", "Los módulos de primera edición no lo indican. Las habitaciones exteriores en ellos (nombres en inglés del Kit de conversión): Back Path, Backyard, Barnyard, Campsite, Cave Entrance, Dark Path, Forest Edge, Front Path, Front Yard, Garden, Graveyard, Graveyard 2, Hilltop, Marshland, Mill Yard, Old Forest, Old Oak, Old Orchard, Old Well, Patio, Pigpen, Pond, Ritual Site, River Bend 1–2, River Crossing 1–2, River Rapids 1–2, Rotted Path, Scarecrow, Waterwheel.", "El resto de habitaciones de primera edición son interiores."]
+      "en": ["The Conversion Kit's Investigator cards, Monster tokens and Person tokens function identically to second edition components.", "It has no figures: you need the matching first edition products to use them.", "Add the first edition figures and tiles, plus the matching Kit cards and tokens, to your second edition pool (the Person tokens only if you own Call of the Wild).", "Enable the products in the app (More → My Collection) so it can use them for maps and monsters."],
+      "es": ["Las cartas de Investigador, fichas de Monstruo y fichas de Personaje del Kit de conversión funcionan igual que los componentes de segunda edición.", "No incluye miniaturas: necesitas los productos de primera edición correspondientes para usarlas.", "Añade las miniaturas y módulos de primera edición, junto con las cartas y fichas correspondientes del Kit, a tus componentes de segunda edición (las fichas de Personaje solo si tienes La Llamada de lo Salvaje).", "Activa los productos en la aplicación (Más → Mi colección) para que los use al generar mapas y monstruos."]
     },
-    "related": ["movement"]
+    "detail": {
+      "en": [
+        "The contents of this Conversion Kit are designed to integrate the investigator figures, monster figures, and map tiles from first edition products into the second edition of Mansions of Madness.",
+        "If you own any first edition products, players can play the investigators from those products and the monsters and map tiles from those products can be used by the app when generating maps or spawning monsters.",
+        "Before playing your first game, input which products you own in the collection manager in the app. You can access the collection manager from the main menu by selecting “More” and then selecting “My Collection.”",
+        "To enable a product or expansion, select the specific product and press “Disabled.”",
+        "Each of the components of the Conversion Kit (Investigator cards, Monster tokens, and Person tokens) functions identically to the corresponding components in second edition. This Conversion Kit does not include any plastic figures; you will need to own the corresponding first edition products to use these Investigator cards and Monster tokens with the second edition of Mansions of Madness.",
+        "To integrate these components into your second edition game, add all investigator figures, monster figures, and map tiles from your first edition products and the corresponding Investigator cards and Monster tokens from this Conversion Kit to your existing pool of second edition components. If you own the Call of the Wild Expansion, also add the four Person tokens.",
+        "Each of the components in this Conversion Kit is marked with one of three product icons which corresponds to the product in which it originally appeared: Mansions of Madness First Edition, Forbidden Alchemy Expansion, or Call of the Wild Expansion."
+      ],
+      "es": [
+        "El contenido de este Kit de conversión está pensado para integrar las miniaturas de investigadores, las miniaturas de monstruos y los módulos de tablero de los productos de primera edición en la segunda edición de Las Mansiones de la Locura.",
+        "Si tienes algún producto de primera edición, los jugadores pueden jugar con los investigadores de esos productos, y la aplicación puede usar los monstruos y módulos de tablero de esos productos al generar mapas o hacer aparecer monstruos.",
+        "Antes de jugar tu primera partida, indica qué productos tienes en el gestor de colección de la aplicación. Puedes acceder al gestor de colección desde el menú principal seleccionando «Más» y después «Mi colección».",
+        "Para activar un producto o expansión, selecciona ese producto y pulsa «Desactivado».",
+        "Cada uno de los componentes del Kit de conversión (cartas de Investigador, fichas de Monstruo y fichas de Personaje) funciona exactamente igual que los componentes correspondientes de la segunda edición. Este Kit de conversión no incluye miniaturas de plástico; necesitarás tener los productos de primera edición correspondientes para usar estas cartas de Investigador y fichas de Monstruo con la segunda edición de Las Mansiones de la Locura.",
+        "Para integrar estos componentes en tu partida de segunda edición, añade todas las miniaturas de investigadores, miniaturas de monstruos y módulos de tablero de tus productos de primera edición, junto con las cartas de Investigador y fichas de Monstruo correspondientes de este Kit de conversión, a tus componentes de segunda edición. Si tienes la expansión La Llamada de lo Salvaje, añade también las cuatro fichas de Personaje.",
+        "Cada componente de este Kit de conversión lleva uno de tres iconos de producto, que corresponde al producto en el que apareció originalmente: Las Mansiones de la Locura Primera Edición, la expansión Alquimia Prohibida o la expansión La Llamada de lo Salvaje."
+      ]
+    },
+    "sources": [{ "doc": "ck", "page": 1 }],
+    "related": ["collection-manager","investigator", "monster", "map-tile", "person"]
   },
   {
     "id": "faq-soa", "category": "faq", "expansion": "soa",
@@ -167,7 +489,20 @@
       "en": ["Marie Lambeau can use her ability to attack with a Spell at the start of her turn.", "Tommy Muldoon's Becky can be used on any test.", "You must discard Righteous when you suffer Horror, faceup or facedown: effects triggered by suffering Damage or Horror apply either way."],
       "es": ["Marie Lambeau puede usar su capacidad para atacar con un Hechizo al principio de su turno.", "Becky, de Tommy Muldoon, se puede usar en cualquier tirada.", "Debes descartar Virtuoso si sufres Horror, boca arriba o boca abajo: los efectos que se activan al sufrir Daño u Horror ocurren en ambos casos."]
     },
-    "related": ["spells", "damage-horror"]
+    "detail": {
+      "en": [
+        { "text": "Q. Can Marie Lambeau use her investigator ability to attack with a spell at the start of her turn?", "items": ["A. Yes."] },
+        { "text": "Q. Can Tommy use the Becky Unique Item ability on any test?", "items": ["A. Yes."] },
+        { "text": "Q. Do I still need to discard Righteous if I suffer one or more facedown Horror?", "items": ["A. Yes, when an effect is caused by suffering Damage or Horror, it occurs regardless of whether the Damage or Horror suffered is facedown or faceup."] }
+      ],
+      "es": [
+        { "text": "P. ¿Puede Marie Lambeau usar su capacidad de investigador para atacar con un Hechizo al principio de su turno?", "items": ["R. Sí."] },
+        { "text": "P. ¿Puede Tommy usar la capacidad del Objeto único Becky en cualquier tirada?", "items": ["R. Sí."] },
+        { "text": "P. ¿Debo descartar igualmente Virtuoso si sufro una o más cartas de Horror boca abajo?", "items": ["R. Sí: cuando un efecto se produce al sufrir Daño u Horror, ocurre tanto si el Daño o el Horror sufrido está boca abajo como si está boca arriba."] }
+      ]
+    },
+    "sources": [{ "doc": "soa", "page": 3 }],
+    "related": ["spells", "damage-horror", "unique-item", "conditions"]
   },
   {
     "id": "faq-pots", "category": "faq", "expansion": "pots",
@@ -177,7 +512,22 @@
       "en": ["Daniela Reyes's ability works even when another investigator solves the puzzle.", "Leo Anderson's ability lets another investigator move 1 space even if they're not within range.", "The Walls and Doors from this expansion work exactly like the core ones and are interchangeable."],
       "es": ["La capacidad de Daniela Reyes funciona aunque sea otro investigador quien resuelva el rompecabezas.", "La capacidad de Leo Anderson permite a otro investigador moverse 1 espacio aunque no esté a su alcance.", "Las Paredes y Puertas de esta expansión funcionan igual que las de la caja básica y son intercambiables."]
     },
-    "related": ["puzzle", "move-action"]
+    "detail": {
+      "en": [
+        { "text": "Q. Can Daniela use her ability even when another investigator solves a puzzle?", "items": ["A. Yes."] },
+        { "text": "Q. Does Leo's ability allow an investigator to move one space even if they're not within range?", "items": ["A. Yes."] },
+        { "text": "Q. Do the Walls and Doors in this expansion work exactly like the Walls and Doors in the base game?", "items": ["A. Yes."] },
+        { "text": "Q. Can the Walls and Doors in this expansion be used interchangeably with the Walls and Doors in the base game?", "items": ["A. Yes."] }
+      ],
+      "es": [
+        { "text": "P. ¿Puede Daniela usar su capacidad aunque sea otro investigador quien resuelva un rompecabezas?", "items": ["R. Sí."] },
+        { "text": "P. ¿Permite la capacidad de Leo que un investigador se mueva un espacio aunque no esté dentro de su alcance?", "items": ["R. Sí."] },
+        { "text": "P. ¿Funcionan las Paredes y Puertas de esta expansión exactamente igual que las Paredes y Puertas de la caja básica?", "items": ["R. Sí."] },
+        { "text": "P. ¿Pueden usarse indistintamente las Paredes y Puertas de esta expansión y las Paredes y Puertas de la caja básica?", "items": ["R. Sí."] }
+      ]
+    },
+    "sources": [{ "doc": "pots", "page": 3 }],
+    "related": ["puzzle", "move-action", "range", "wall", "door"]
   },
   {
     "id": "faq-hj", "category": "faq", "expansion": "hj",
@@ -187,6 +537,19 @@
       "en": ["Nothing affects an investigator Lost in Time and Space unless the effect specifically allows it.", "An investigator Lost in Time and Space can win the game.", "Entering a space with a Rift does nothing automatically."],
       "es": ["Nada afecta a un investigador Perdido en el tiempo y el espacio salvo que el efecto lo permita expresamente.", "Un investigador Perdido en el tiempo y el espacio puede ganar la partida.", "Entrar en un espacio con una Brecha no tiene efecto automático."]
     },
+    "detail": {
+      "en": [
+        { "text": "Q. Can anything affect an investigator while they are Lost in Time and Space?", "items": ["A. An investigator that is Lost in Time and Space is not affected by any other game effects unless that effect specifically allows it."] },
+        { "text": "Q. Can an investigator that is Lost in Time and Space win the game?", "items": ["A. Yes."] },
+        { "text": "Q. Does anything automatically happen when I enter a space containing a Rift?", "items": ["A. No."] }
+      ],
+      "es": [
+        { "text": "P. ¿Puede algo afectar a un investigador mientras está Perdido en el tiempo y el espacio?", "items": ["R. Un investigador que esté Perdido en el tiempo y el espacio no se ve afectado por ningún otro efecto del juego a menos que ese efecto lo permita específicamente."] },
+        { "text": "P. ¿Puede un investigador que esté Perdido en el tiempo y el espacio ganar la partida?", "items": ["R. Sí."] },
+        { "text": "P. ¿Ocurre algo automáticamente cuando entro en un espacio con una Brecha dimensional?", "items": ["R. No."] }
+      ]
+    },
+    "sources": [{ "doc": "hj", "page": 3 }],
     "related": ["lost-in-time-space", "rift"]
   }
 ]
