@@ -24,7 +24,24 @@
     "related": [
       "investigator-phase",
       "mythos-phase",
-      "winning-losing"
+      "winning-losing",
+      "turn"
+    ],
+    "detail": {
+      "en": [
+        "A game of Mansions of Madness is played over a series of rounds. Each round consists of two phases, the investigator phase and the mythos phase.",
+        "After the mythos phase each round, investigators start a new round beginning with the investigator phase. Players continue resolving rounds until they have won or lost the game."
+      ],
+      "es": [
+        "Una partida de Las Mansiones de la Locura se juega a lo largo de una serie de rondas. Cada ronda consta de dos fases: la fase de los Investigadores y la fase de los Mitos.",
+        "Tras la fase de los Mitos de cada ronda, los investigadores empiezan una nueva ronda comenzando por la fase de los Investigadores. Los jugadores siguen resolviendo rondas hasta que ganan o pierden la partida."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 15
+      }
     ]
   },
   {
@@ -48,13 +65,80 @@
       "es": [
         "Los investigadores eligen libremente el orden; uno debe terminar sus dos acciones antes de que empiece otro.",
         "Se puede realizar la misma acción más de una vez por ronda.",
-        "Cuando todos terminaron, pulsad el botón de fin de la fase (abajo a la derecha en la aplicación)."
+        "Cuando todos hayan terminado, pulsad el botón de fin de la fase (abajo a la derecha en la aplicación)."
       ]
     },
     "related": [
       "round",
+      "turn",
+      "action",
       "move-action",
-      "mythos-phase"
+      "mythos-phase",
+      "app"
+    ],
+    "detail": {
+      "en": [
+        "The investigator phase is the first of two phases that are resolved each round.",
+        "During the investigator phase, the investigators each take one turn in the order of their choice.",
+        "During an investigator’s turn, that investigator performs up to two actions.",
+        "After all investigators have taken a turn, one of them presses the end phase button in the bottom-right corner of the app to end the investigator phase and proceed to the mythos phase."
+      ],
+      "es": [
+        "La fase de los Investigadores es la primera de las dos fases que se resuelven en cada ronda.",
+        "Durante la fase de los Investigadores, cada investigador juega un turno, en el orden que prefieran.",
+        "Durante el turno de un investigador, este realiza hasta dos acciones.",
+        "Cuando todos los investigadores han jugado su turno, uno de ellos pulsa el botón de fin de la fase, en la esquina inferior derecha de la aplicación, para terminar la fase de los Investigadores y pasar a la fase de los Mitos."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "turn",
+    "category": "turn",
+    "expansion": "core",
+    "title": {
+      "en": "Turn",
+      "es": "Turno"
+    },
+    "summary": {
+      "en": "On his turn, an investigator performs up to two actions of his choice.",
+      "es": "En su turno, un investigador realiza hasta dos acciones a su elección."
+    },
+    "body": {
+      "en": [
+        "Investigators take their turns during the investigator phase, in the order they choose.",
+        "Each turn: up to two actions; the same action can be repeated."
+      ],
+      "es": [
+        "Los investigadores juegan sus turnos durante la fase de los Investigadores, en el orden que elijan.",
+        "En cada turno: hasta dos acciones; se puede repetir la misma acción."
+      ]
+    },
+    "related": [
+      "action",
+      "investigator-phase",
+      "round"
+    ],
+    "detail": {
+      "en": [
+        "During the investigator phase, investigators take turns in the order of their choice.",
+        "During an investigator’s turn, he may perform up to two actions of his choice."
+      ],
+      "es": [
+        "Durante la fase de los Investigadores, los investigadores juegan sus turnos en el orden que prefieran.",
+        "Durante el turno de un investigador, este puede realizar hasta dos acciones a su elección."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 18
+      }
     ]
   },
   {
@@ -67,7 +151,7 @@
     },
     "summary": {
       "en": "Three steps: event step, monster step, horror step.",
-      "es": "Tres pasos: evento de los Mitos, activación de monstruos y tiradas de Horror."
+      "es": "Tres pasos: paso de evento, paso de monstruos y paso de horror."
     },
     "body": {
       "en": [
@@ -78,18 +162,191 @@
         "Press the end phase button to start the next round."
       ],
       "es": [
-        "El Fuego se propaga al principio de la fase, antes de cualquier evento.",
-        "Evento de los Mitos: resolved los eventos que genere la aplicación.",
-        "Activación de monstruos: cada monstruo se mueve y ataca según indique la aplicación.",
-        "Tiradas de Horror: cada investigador hace una tirada de Horror contra el monstruo a su alcance con mayor puntuación de Horror.",
+        "El Fuego se propaga al principio de la fase, antes de cualquier evento de los Mitos.",
+        "Paso de evento: resolved los eventos de los Mitos que genere la aplicación.",
+        "Paso de monstruos: activad cada monstruo según indique la aplicación (se mueve y ataca).",
+        "Paso de horror: cada investigador hace una tirada de Horror contra el monstruo a su alcance con mayor puntuación de Horror.",
         "Pulsad el botón de fin de la fase para empezar la siguiente ronda."
       ]
     },
     "related": [
+      "event-step",
+      "monster-step",
+      "horror-step",
       "horror-check",
       "monster",
       "fire",
-      "round"
+      "investigator-phase",
+      "round",
+      "app"
+    ],
+    "detail": {
+      "en": [
+        "The mythos phase is the second of two phases that are resolved each round.",
+        "The mythos phase is broken into three steps—the event step, the monster step, and the horror step.",
+        "During each step of the mythos phase, the app will generate a number of instructions to be performed by the investigators.",
+        "After all effects of the mythos phase have been resolved, an investigator presses the end phase button in the bottom-right corner of the app to end the mythos phase and begin the next round, starting with a new investigator phase."
+      ],
+      "es": [
+        "La fase de los Mitos es la segunda de las dos fases que se resuelven en cada ronda.",
+        "La fase de los Mitos se divide en tres pasos: el paso de evento, el paso de monstruos y el paso de horror.",
+        "Durante cada paso de la fase de los Mitos, la aplicación genera una serie de instrucciones que deben realizar los investigadores.",
+        "Cuando se han resuelto todos los efectos de la fase de los Mitos, un investigador pulsa el botón de fin de la fase, en la esquina inferior derecha de la aplicación, para terminar la fase de los Mitos y empezar la siguiente ronda, comenzando con una nueva fase de los Investigadores."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "event-step",
+    "category": "turn",
+    "expansion": "core",
+    "title": {
+      "en": "Event Step",
+      "es": "Paso de evento"
+    },
+    "summary": {
+      "en": "First step of the mythos phase: resolve the mythos events the app generates.",
+      "es": "Primer paso de la fase de los Mitos: resolver los eventos de los Mitos que genera la aplicación."
+    },
+    "body": {
+      "en": [
+        "The app generates one or more mythos events.",
+        "A mythos event usually makes an investigator resolve a test and suffer Damage or Horror.",
+        "Once all are resolved, the app moves on to the monster step automatically."
+      ],
+      "es": [
+        "La aplicación genera uno o más eventos de los Mitos.",
+        "Un evento de los Mitos suele obligar a un investigador a hacer una tirada y sufrir Daño u Horror.",
+        "Cuando se han resuelto todos, la aplicación pasa automáticamente al paso de monstruos."
+      ]
+    },
+    "related": [
+      "mythos-phase",
+      "monster-step",
+      "horror-step",
+      "test",
+      "damage-horror",
+      "app"
+    ],
+    "detail": {
+      "en": [
+        "The event step is the first of three steps that are resolved during each mythos phase.",
+        "During the event step, the app will generate one or more mythos events to be resolved by the investigators.",
+        "After all mythos events have been resolved, the app will automatically progress to the monster step.",
+        {
+          "text": "Mythos Event: During the event step of the mythos phase, the app will generate one or more mythos events to be resolved by the investigators.",
+          "items": [
+            "Each mythos event clearly states its effects which typically causes an investigator to resolve a test and suffer Damage or Horror."
+          ]
+        }
+      ],
+      "es": [
+        "El paso de evento es el primero de los tres pasos que se resuelven en cada fase de los Mitos.",
+        "Durante el paso de evento, la aplicación genera uno o más eventos de los Mitos que deben resolver los investigadores.",
+        "Cuando se han resuelto todos los eventos de los Mitos, la aplicación pasa automáticamente al paso de monstruos.",
+        {
+          "text": "Evento de los Mitos: Durante el paso de evento de la fase de los Mitos, la aplicación genera uno o más eventos de los Mitos que deben resolver los investigadores.",
+          "items": [
+            "Cada evento de los Mitos indica claramente sus efectos, que normalmente obligan a un investigador a hacer una tirada y sufrir Daño u Horror."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 8
+      },
+      {
+        "doc": "rr",
+        "page": 13
+      }
+    ],
+    "aliases": [
+      {
+        "en": "Mythos Event",
+        "es": "Evento de los Mitos"
+      }
+    ]
+  },
+  {
+    "id": "horror-step",
+    "category": "turn",
+    "expansion": "core",
+    "title": {
+      "en": "Horror Step",
+      "es": "Paso de horror"
+    },
+    "summary": {
+      "en": "Last step of the mythos phase: each investigator resolves a horror check against one monster within range.",
+      "es": "Último paso de la fase de los Mitos: cada investigador hace una tirada de Horror contra un monstruo a su alcance."
+    },
+    "body": {
+      "en": [
+        "Only against the monster within range with the highest horror rating; none within range, no check.",
+        "Investigators checking against the same monster all resolve the same horror check.",
+        "Then press the end phase button to start the next round (automatic if there are no monsters)."
+      ],
+      "es": [
+        "Solo contra el monstruo a su alcance con mayor puntuación de Horror; si no hay ninguno a su alcance, no hay tirada.",
+        "Los investigadores que hagan la tirada contra el mismo monstruo resuelven todos la misma tirada de Horror.",
+        "Después pulsad el botón de fin de la fase para empezar la siguiente ronda (es automático si no hay monstruos)."
+      ]
+    },
+    "related": [
+      "horror-check",
+      "mythos-phase",
+      "event-step",
+      "monster-step",
+      "monster-drawer",
+      "range"
+    ],
+    "detail": {
+      "en": [
+        "The horror step is the third and final step that is resolved during each mythos phase.",
+        {
+          "text": "During the horror step, each investigator resolves a horror check against a monster within range by selecting the monster from the monster drawer and resolving the effect generated by the app.",
+          "items": [
+            "If multiple monsters are within range of an investigator, he resolves a horror check against only the monster with the highest horror rating.",
+            "If no monsters are within range of an investigator, he does not resolve a horror check.",
+            "If multiple investigators would resolve a horror check against the same monster, those investigators all resolve the same horror check."
+          ]
+        },
+        {
+          "text": "After all investigators have finished resolving horror checks, one of them presses the end phase button to end the mythos phase and begin the next round, starting with a new investigator phase.",
+          "items": [
+            "If there are no monsters, the app will automatically end the mythos phase and proceed to the next round."
+          ]
+        }
+      ],
+      "es": [
+        "El paso de horror es el tercero y último de los pasos que se resuelven en cada fase de los Mitos.",
+        {
+          "text": "Durante el paso de horror, cada investigador hace una tirada de Horror contra un monstruo a su alcance: selecciona el monstruo en el cajón de monstruos y resuelve el efecto que genera la aplicación.",
+          "items": [
+            "Si hay varios monstruos al alcance de un investigador, este hace la tirada de Horror solo contra el monstruo con mayor puntuación de Horror.",
+            "Si no hay ningún monstruo al alcance de un investigador, este no hace tirada de Horror.",
+            "Si varios investigadores fueran a hacer una tirada de Horror contra el mismo monstruo, todos ellos resuelven la misma tirada de Horror."
+          ]
+        },
+        {
+          "text": "Cuando todos los investigadores han terminado de resolver sus tiradas de Horror, uno de ellos pulsa el botón de fin de la fase para terminar la fase de los Mitos y empezar la siguiente ronda, comenzando con una nueva fase de los Investigadores.",
+          "items": [
+            "Si no hay monstruos, la aplicación termina automáticamente la fase de los Mitos y pasa a la siguiente ronda."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 10
+      }
     ]
   },
   {
@@ -107,18 +364,65 @@
     "body": {
       "en": [
         "The objective is hidden at first and revealed as the investigation progresses (check it in the in-game menu).",
-        "Taking too long, or an elimination not followed by success, means losing.",
+        "Taking too long to complete the objective means losing: read the epilogue.",
+        "If an investigator is eliminated, the game ends at the end of the next investigator phase; if the investigation is not complete by then, everyone loses.",
         "Insane Conditions can change how a specific investigator wins or loses."
       ],
       "es": [
         "El objetivo está oculto al principio y se revela a medida que avanza la investigación (consúltalo en el menú de juego).",
-        "Tardar demasiado, o una eliminación sin completar la investigación a tiempo, significa perder.",
+        "Tardar demasiado en cumplir el objetivo significa perder: se lee el epílogo.",
+        "Si un investigador es eliminado, la partida termina al final de la siguiente fase de los Investigadores; si para entonces la investigación no está completa, todos pierden.",
         "Los estados Loco pueden cambiar cómo gana o pierde un investigador concreto."
       ]
     },
     "related": [
       "eliminated",
-      "insane"
+      "insane",
+      "objective",
+      "in-game-menu",
+      "app"
+    ],
+    "detail": {
+      "en": [
+        "During setup, players select a scenario that determines what the investigators need to do to win the game. However, this objective is hidden information.",
+        "During the game, the investigators must unravel the mystery and discover their ultimate goal. The investigators can do so by listening carefully to the scenario’s prologue and carefully examining each hint they discover throughout their investigation. After the investigation has progressed enough, the objective will be revealed, giving the investigators one final task to complete the investigation. When the investigation is complete, investigators win the game.",
+        "As the investigators progress through the scenario, the objective might change or become more difficult to accomplish. If the investigators take too long to complete an objective, the game ends without the investigators completing their investigation. One of the investigators reads aloud the scenario’s epilogue. Investigators lose the game.",
+        "When an investigator is eliminated, the game ends at the end of the next investigator phase. At the end of that investigator phase, if the investigation is not complete, one of the investigators selects “Investigator Eliminated” from the in-game menu and reads aloud the scenario’s epilogue. Investigators lose the game.",
+        {
+          "text": "Some game effects—primarily Insane Conditions—can change how an investigator wins or loses the game. Such an effect will clearly state how that investigator wins or loses the game.",
+          "items": [
+            "If the game ends due to a card effect, one of the investigators selects \"End Game\" from the in-game menu."
+          ]
+        }
+      ],
+      "es": [
+        "Durante la preparación, los jugadores eligen un escenario que determina lo que los investigadores deben hacer para ganar la partida. Sin embargo, este objetivo es información oculta.",
+        "Durante la partida, los investigadores deben desentrañar el misterio y descubrir su objetivo final. Pueden hacerlo escuchando con atención el prólogo del escenario y examinando con cuidado cada indicio que descubran a lo largo de su investigación. Cuando la investigación haya avanzado lo suficiente, se revelará el objetivo, que dará a los investigadores una última tarea para completar la investigación. Cuando la investigación se completa, los investigadores ganan la partida.",
+        "A medida que los investigadores avanzan en el escenario, el objetivo puede cambiar o volverse más difícil de cumplir. Si los investigadores tardan demasiado en cumplir un objetivo, la partida termina sin que hayan completado su investigación. Uno de los investigadores lee en voz alta el epílogo del escenario. Los investigadores pierden la partida.",
+        "Cuando un investigador es eliminado, la partida termina al final de la siguiente fase de los Investigadores. Al final de esa fase, si la investigación no está completa, uno de los investigadores selecciona «Investigador eliminado» en el menú de juego y lee en voz alta el epílogo del escenario. Los investigadores pierden la partida.",
+        {
+          "text": "Algunos efectos de juego (principalmente los estados Loco) pueden cambiar cómo gana o pierde la partida un investigador. Ese efecto indicará claramente cómo gana o pierde ese investigador.",
+          "items": [
+            "Si la partida termina por el efecto de una carta, uno de los investigadores selecciona «Fin de la partida» en el menú de juego."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 12
+      },
+      {
+        "doc": "rr",
+        "page": 19
+      }
+    ],
+    "aliases": [
+      {
+        "en": "Lose the Game",
+        "es": "Perder la partida"
+      }
     ]
   }
 ]
