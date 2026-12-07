@@ -1,0 +1,820 @@
+[
+  {
+    "id": "action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Action",
+      "es": "Acción"
+    },
+    "summary": {
+      "en": "On his turn, an investigator performs up to two actions.",
+      "es": "En su turno, un investigador realiza hasta dos acciones."
+    },
+    "body": {
+      "en": [
+        "The same action can be performed more than once per round.",
+        "Component actions are actions that cards or tokens allow investigators to perform."
+      ],
+      "es": [
+        "Se puede realizar la misma acción más de una vez por ronda.",
+        "Las acciones de componente son acciones que las cartas o fichas permiten realizar a los investigadores."
+      ]
+    },
+    "related": [
+      "attack-action",
+      "component-actions",
+      "explore-action",
+      "interact-action",
+      "investigator-phase",
+      "move-action",
+      "push-action",
+      "search-action",
+      "set-fire-action",
+      "steal-action",
+      "trade-action",
+      "turn"
+    ],
+    "detail": {
+      "en": [
+        "During an investigator’s turn, he performs up to two actions.",
+        "An investigator can perform the same action more than once per round.",
+        {
+          "text": "Component actions are actions that cards or tokens allow investigators to perform.",
+          "items": [
+            "Component actions of cards are preceded by the word “Action” in bold. An investigator can perform the component actions of his cards.",
+            "Component actions of tokens are described in the rules for that token."
+          ]
+        }
+      ],
+      "es": [
+        "Durante el turno de un investigador, este realiza hasta dos acciones.",
+        "Un investigador puede realizar la misma acción más de una vez por ronda.",
+        {
+          "text": "Las acciones de componente son acciones que las cartas o fichas permiten realizar a los investigadores.",
+          "items": [
+            "Las acciones de componente de las cartas van precedidas de la palabra “Acción” en negrita. Un investigador puede realizar las acciones de componente de sus cartas.",
+            "Las acciones de componente de las fichas se describen en las reglas de esa ficha."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "move-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Move Action",
+      "es": "Acción de Movimiento"
+    },
+    "summary": {
+      "en": "Move up to two spaces; can be interrupted to perform another action.",
+      "es": "Moverse hasta dos espacios; se puede interrumpir para hacer otra acción."
+    },
+    "body": {
+      "en": [
+        "Move one space at a time into adjacent spaces, not through walls or impassable borders.",
+        "You may interrupt the move to perform another action, then finish moving.",
+        "Leaving a space with a monster requires an evade check first."
+      ],
+      "es": [
+        "Se avanza de a un espacio hacia espacios adyacentes, nunca a través de paredes ni bordes infranqueables.",
+        "Puedes interrumpir el movimiento para realizar otra acción y luego terminarlo.",
+        "Para salir de un espacio con un monstruo primero hay que hacer una tirada de evasión."
+      ]
+    },
+    "related": [
+      "action",
+      "evade-check",
+      "movement"
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the move action to move up to two spaces.",
+        "An investigator may interrupt his move action to perform another action. After he has finished performing that action, he may finish performing his move action.",
+        "If an investigator attempts to move out of a space that contains a monster as part of a move action, he must first resolve an evade check against that monster."
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de movimiento para moverse hasta dos espacios.",
+        "Un investigador puede interrumpir su acción de movimiento para realizar otra acción. Cuando termine de realizar esa acción, puede terminar de realizar su acción de movimiento.",
+        "Si un investigador intenta salir de un espacio que contiene un monstruo como parte de una acción de movimiento, primero debe resolver una tirada de evasión contra ese monstruo."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "explore-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Explore Action",
+      "es": "Acción de Exploración"
+    },
+    "summary": {
+      "en": "Reveal an adjacent room using an Explore token in the app.",
+      "es": "Revelar una habitación adyacente usando una ficha de Exploración en la aplicación."
+    },
+    "body": {
+      "en": [
+        "You must be in the token's space or in a space adjacent to the door it is on.",
+        "Usually places map tiles and tokens; the app may then let you move into the explored area."
+      ],
+      "es": [
+        "Debes estar en el espacio de la ficha o en un espacio adyacente a la puerta donde está.",
+        "Normalmente coloca módulos y fichas; después la aplicación puede permitirte entrar en la zona explorada."
+      ]
+    },
+    "related": [
+      "action",
+      "action-icon",
+      "app",
+      "door",
+      "map-tile",
+      "board",
+      "room",
+      "sight-token"
+    ],
+    "aliases": [
+      {
+        "en": "Explore Token",
+        "es": "Ficha de Exploración"
+      }
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the explore action to reveal an adjacent room. He does so by selecting an option of an Explore token in the app that has an action icon ({action}).",
+        "An investigator can perform an explore action of an Explore token only if he occupies the same space as that token or a space adjacent to the door the Explore token is placed on.",
+        {
+          "text": "An investigator must spend an action to select an option that has an {action}.",
+          "items": [
+            "Any effects generated from this selection are part of the investigator’s explore action."
+          ]
+        },
+        {
+          "text": "Resolving an explore action typically includes placing a map tile and one or more tokens.",
+          "items": [
+            "After all map tiles and tokens have been placed, the app may allow the investigator to move into the explored area by moving through the door he explored."
+          ]
+        },
+        {
+          "text": "Explore Token: Explore tokens on the board correspond to Explore tokens in the app.",
+          "items": [
+            "Each Explore token is typically placed on a door.",
+            "An investigator can perform an explore action of an Explore token only if he occupies the same space as that token or a space adjacent to the door the Explore token is placed on.",
+            "Explore tokens and Sight tokens are two sides of the same token."
+          ]
+        }
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de exploración para revelar una habitación adyacente. Para ello selecciona una opción de una ficha de Exploración de la aplicación que tenga un icono de acción ({action}).",
+        "Un investigador solo puede realizar una acción de exploración de una ficha de Exploración si ocupa el mismo espacio que esa ficha o un espacio adyacente a la puerta sobre la que está colocada la ficha de Exploración.",
+        {
+          "text": "Un investigador debe gastar una acción para seleccionar una opción que tenga un {action}.",
+          "items": [
+            "Todos los efectos generados por esta selección forman parte de la acción de exploración del investigador."
+          ]
+        },
+        {
+          "text": "Resolver una acción de exploración suele implicar colocar un módulo de tablero y una o más fichas.",
+          "items": [
+            "Una vez colocados todos los módulos de tablero y fichas, la aplicación puede permitir al investigador entrar en la zona explorada moviéndose a través de la puerta que ha explorado."
+          ]
+        },
+        {
+          "text": "Ficha de Exploración: Las fichas de Exploración del tablero se corresponden con las fichas de Exploración de la aplicación.",
+          "items": [
+            "Cada ficha de Exploración suele colocarse sobre una puerta.",
+            "Un investigador solo puede realizar una acción de exploración de una ficha de Exploración si ocupa el mismo espacio que esa ficha o un espacio adyacente a la puerta sobre la que está colocada la ficha de Exploración.",
+            "Las fichas de Exploración y las fichas de Vistazo son las dos caras de la misma ficha."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "search-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Search Action",
+      "es": "Acción de Búsqueda"
+    },
+    "summary": {
+      "en": "Search your space using a Search token in the app.",
+      "es": "Buscar en tu espacio usando una ficha de Búsqueda en la aplicación."
+    },
+    "body": {
+      "en": [
+        "You must be in the same space as the Search token.",
+        "Usually involves a test and can grant possessions or Clues.",
+        "Search and Interact tokens are two sides of the same token."
+      ],
+      "es": [
+        "Debes estar en el mismo espacio que la ficha de Búsqueda.",
+        "Suele incluir una tirada y puede darte pertenencias o Pistas.",
+        "Las fichas de Búsqueda e Interacción son las dos caras de la misma ficha."
+      ]
+    },
+    "related": [
+      "action",
+      "action-icon",
+      "app",
+      "test",
+      "interact-action"
+    ],
+    "aliases": [
+      {
+        "en": "Search Token",
+        "es": "Ficha de Búsqueda"
+      }
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the search action to search his space. He does so by selecting an option of a Search token in the app that has an action icon ({action}).",
+        "An investigator can perform a search action of a Search token only if he occupies the same space as that token.",
+        {
+          "text": "An investigator must spend an action to select an option that has an {action}.",
+          "items": [
+            "Any effects generated from this selection are part of the investigator’s search action."
+          ]
+        },
+        "Resolving a search action typically includes resolving a test and gaining possessions or Clues.",
+        {
+          "text": "Search Token: Search tokens on the board correspond to Search tokens in the app.",
+          "items": [
+            "An investigator can perform a search action of a Search token only if he occupies the same space as that token.",
+            "Search tokens and Interact tokens are two sides of the same token."
+          ]
+        }
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de búsqueda para registrar su espacio. Para ello selecciona una opción de una ficha de Búsqueda de la aplicación que tenga un icono de acción ({action}).",
+        "Un investigador solo puede realizar una acción de búsqueda de una ficha de Búsqueda si ocupa el mismo espacio que esa ficha.",
+        {
+          "text": "Un investigador debe gastar una acción para seleccionar una opción que tenga un {action}.",
+          "items": [
+            "Todos los efectos generados por esta selección forman parte de la acción de búsqueda del investigador."
+          ]
+        },
+        "Resolver una acción de búsqueda suele implicar resolver una tirada y obtener pertenencias o Pistas.",
+        {
+          "text": "Ficha de Búsqueda: Las fichas de Búsqueda del tablero se corresponden con las fichas de Búsqueda de la aplicación.",
+          "items": [
+            "Un investigador solo puede realizar una acción de búsqueda de una ficha de Búsqueda si ocupa el mismo espacio que esa ficha.",
+            "Las fichas de Búsqueda y las fichas de Interacción son las dos caras de la misma ficha."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "interact-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Interact Action",
+      "es": "Acción de Interacción"
+    },
+    "summary": {
+      "en": "Interact with a Person or object (Interact token) in your space.",
+      "es": "Interactuar con un Personaje u objeto (ficha de Interacción) en tu espacio."
+    },
+    "body": {
+      "en": [
+        "You must be in the same space as the Person or Interact token.",
+        "Usually involves a test and can grant possessions or Clues."
+      ],
+      "es": [
+        "Debes estar en el mismo espacio que el Personaje o la ficha de Interacción.",
+        "Suele incluir una tirada y puede darte pertenencias o Pistas."
+      ]
+    },
+    "related": [
+      "action",
+      "action-icon",
+      "app",
+      "person",
+      "test",
+      "search-action"
+    ],
+    "aliases": [
+      {
+        "en": "Interact Token",
+        "es": "Ficha de Interacción"
+      }
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the interact action to interact with a person or object. He does so by selecting an option of a Person or Interact token in the app that has an action icon ({action}).",
+        "An investigator can perform an interact action of a Person or Interact token only if he occupies the same space as that token.",
+        {
+          "text": "An investigator must spend an action to select an option that has an {action}.",
+          "items": [
+            "Any effects generated from this selection are part of the investigator’s interact action."
+          ]
+        },
+        "Resolving an interact action typically includes resolving a test and gaining possessions or Clues.",
+        {
+          "text": "Interact Token: Interact tokens on the board correspond to Interact tokens in the app.",
+          "items": [
+            "An investigator can perform an interact action of an Interact token only if he occupies the same space as that token.",
+            "Search tokens and Interact tokens are two sides of the same token."
+          ]
+        }
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de interacción para interactuar con una persona u objeto. Para ello selecciona una opción de una ficha de Personaje o de Interacción de la aplicación que tenga un icono de acción ({action}).",
+        "Un investigador solo puede realizar una acción de interacción de una ficha de Personaje o de Interacción si ocupa el mismo espacio que esa ficha.",
+        {
+          "text": "Un investigador debe gastar una acción para seleccionar una opción que tenga un {action}.",
+          "items": [
+            "Todos los efectos generados por esta selección forman parte de la acción de interacción del investigador."
+          ]
+        },
+        "Resolver una acción de interacción suele implicar resolver una tirada y obtener pertenencias o Pistas.",
+        {
+          "text": "Ficha de Interacción: Las fichas de Interacción del tablero se corresponden con las fichas de Interacción de la aplicación.",
+          "items": [
+            "Un investigador solo puede realizar una acción de interacción de una ficha de Interacción si ocupa el mismo espacio que esa ficha.",
+            "Las fichas de Búsqueda y las fichas de Interacción son las dos caras de la misma ficha."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "trade-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Trade Action",
+      "es": "Acción de Intercambio"
+    },
+    "summary": {
+      "en": "Give, pick up or drop any number of possessions in your space.",
+      "es": "Entregar, recoger o soltar cualquier cantidad de pertenencias en tu espacio."
+    },
+    "body": {
+      "en": [
+        "You and each other investigator in your space may give any number of possessions to another investigator in your space.",
+        "Each of you may also pick up or drop any number of possessions in your space, any number of times and in any order.",
+        "Clues are not possessions and cannot be traded unless an effect allows it."
+      ],
+      "es": [
+        "Tú y cada otro investigador de tu espacio podéis entregar cualquier cantidad de pertenencias a otro investigador de vuestro espacio.",
+        "Cada uno puede además recoger o soltar cualquier cantidad de pertenencias en el espacio, tantas veces como quiera y en cualquier orden.",
+        "Las Pistas no son pertenencias y no se pueden intercambiar salvo que un efecto lo permita."
+      ]
+    },
+    "related": [
+      "action",
+      "possessions",
+      "clues"
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the trade action to allow himself and each other investigator in his space to give any number of his possessions to another investigator in his space, pick up any number of possessions in his space, or drop any number of possessions in his space.",
+        "These effects can be resolved any number of times and in any order."
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de intercambio para que él y cada otro investigador de su espacio puedan entregar cualquier cantidad de sus pertenencias a otro investigador de su espacio, recoger cualquier cantidad de pertenencias de su espacio o soltar cualquier cantidad de pertenencias en su espacio.",
+        "Estos efectos se pueden resolver tantas veces como se quiera y en cualquier orden."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "attack-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Attack Action",
+      "es": "Acción de Ataque"
+    },
+    "summary": {
+      "en": "Attack a monster with a weapon, spell or unarmed through the app.",
+      "es": "Atacar a un monstruo con un arma, un hechizo o desarmado a través de la aplicación."
+    },
+    "body": {
+      "en": [
+        "Choose an Item or Spell with a melee or ranged icon, or attack unarmed.",
+        "Melee or unarmed: the monster must be in your space. Ranged: any monster within range.",
+        "Select the monster in the monster drawer, press \"Attack\" and pick the option for your attack type; that confirmation costs an action.",
+        "Track damage with the + / – buttons; at damage equal to its health the monster is discarded."
+      ],
+      "es": [
+        "Elige un Objeto o Hechizo con icono de cuerpo a cuerpo o a distancia, o ataca desarmado.",
+        "Cuerpo a cuerpo o desarmado: el monstruo debe estar en tu espacio. A distancia: cualquier monstruo a tu alcance.",
+        "Selecciona el monstruo en el Cajón de monstruos, pulsa \"Atacar\" y elige la opción de tu tipo de ataque; esa confirmación cuesta una acción.",
+        "Anota el daño con los botones + / –; cuando el daño iguala su Vida, el monstruo se descarta."
+      ]
+    },
+    "related": [
+      "action",
+      "action-icon",
+      "app",
+      "discard",
+      "monster",
+      "monster-drawer",
+      "range",
+      "test",
+      "traits"
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the attack action to attack a monster in his space or within range. He does so by following these steps:",
+        {
+          "text": "1. Select Attack Type: The investigator selects an Item or Spell he has that has either a melee icon or a ranged icon.",
+          "items": [
+            "The investigator may choose to attack unarmed (without using an Item or Spell)."
+          ]
+        },
+        {
+          "text": "2. Select a Monster: The investigator selects a monster from the monster drawer to attack.",
+          "items": [
+            "If he has selected an Item or Spell with the melee icon or he has chosen to attack unarmed, the monster must be in the investigator’s space.",
+            "If he has selected an Item or Spell with the ranged icon, the monster can be any monster within range."
+          ]
+        },
+        {
+          "text": "3. Confirm & Resolve Attack: The investigator presses the \"Attack\" button. Then he confirms his action by selecting the option that corresponds to his selected attack type.",
+          "items": [
+            "This confirmation has an action icon ({action}). As such, an investigator must spend an action to confirm and resolve an attack.",
+            "Any effects generated from this confirmation are part of the investigator’s attack action. The investigator resolves the attack as instructed by the app."
+          ]
+        },
+        {
+          "text": "Resolving an attack typically includes resolving a test and causing the monster to suffer damage.",
+          "items": [
+            "If the monster suffers damage, the investigator tracks this in the app by using the “+” and “–” buttons.",
+            "If the monster suffers damage equal to its health, the monster is discarded. The monster will be removed from the monster drawer automatically."
+          ]
+        }
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de ataque para atacar a un monstruo que esté en su espacio o dentro de su alcance. Para ello sigue estos pasos:",
+        {
+          "text": "1. Elegir el tipo de ataque: El investigador elige un Objeto o Hechizo que tenga y que muestre un icono de cuerpo a cuerpo o un icono de ataque a distancia.",
+          "items": [
+            "El investigador puede optar por atacar desarmado (sin usar ningún Objeto ni Hechizo)."
+          ]
+        },
+        {
+          "text": "2. Elegir un monstruo: El investigador elige en el Cajón de monstruos el monstruo al que va a atacar.",
+          "items": [
+            "Si ha elegido un Objeto o Hechizo con el icono de cuerpo a cuerpo o ha optado por atacar desarmado, el monstruo debe estar en el espacio del investigador.",
+            "Si ha elegido un Objeto o Hechizo con el icono de ataque a distancia, puede ser cualquier monstruo que esté dentro de su alcance."
+          ]
+        },
+        {
+          "text": "3. Confirmar y resolver el ataque: El investigador pulsa el botón \"Atacar\". Después confirma su acción seleccionando la opción que corresponde al tipo de ataque elegido.",
+          "items": [
+            "Esta confirmación tiene un icono de acción ({action}). Por tanto, el investigador debe gastar una acción para confirmar y resolver un ataque.",
+            "Todos los efectos generados por esta confirmación forman parte de la acción de ataque del investigador. El investigador resuelve el ataque según le indique la aplicación."
+          ]
+        },
+        {
+          "text": "Resolver un ataque suele implicar resolver una tirada y hacer que el monstruo sufra daño.",
+          "items": [
+            "Si el monstruo sufre daño, el investigador lo anota en la aplicación con los botones “+” y “–”.",
+            "Si el monstruo sufre tanto daño como su Vida, el monstruo se descarta. La aplicación lo retira automáticamente del Cajón de monstruos."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "push-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Push Action",
+      "es": "Empujar"
+    },
+    "summary": {
+      "en": "Push a monster or investigator in your space into an adjacent space.",
+      "es": "Empujar a un monstruo o investigador de tu espacio hacia un espacio adyacente."
+    },
+    "body": {
+      "en": [
+        "Choose an adjacent space and a monster or investigator in your space.",
+        "An investigator may move willingly; otherwise they test Strength {strength} and the difficulty is their result +1.",
+        "Against a monster, the difficulty is its brawn. Test Strength {strength}.",
+        "On success, the target moves 1 space toward the chosen space, then you may move 1 space too. On failure, forfeit the action."
+      ],
+      "es": [
+        "Elige un espacio adyacente y un monstruo o investigador de tu espacio.",
+        "Un investigador puede moverse voluntariamente; si se resiste, hace una tirada de Fuerza {strength} y la dificultad es su resultado +1.",
+        "Contra un monstruo, la dificultad es su Agresividad. Haz una tirada de Fuerza {strength}.",
+        "Si superas la tirada, el objetivo se mueve 1 espacio hacia el destino y luego tú puedes moverte 1 espacio. Si fallas, renuncias a la acción."
+      ]
+    },
+    "related": [
+      "action",
+      "movement",
+      "test"
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the push action to push a monster or another investigator. He does so by following these steps:",
+        "1. Choose Target & Destination: The active investigator chooses an adjacent space and either a monster or another investigator in his space.",
+        {
+          "text": "2. Determine Willingness: If pushing another investigator, that investigator chooses to move willingly or to resist the movement.",
+          "items": [
+            "If the chosen investigator chooses to move willingly, proceed to step 5 “Resolve Movement.”"
+          ]
+        },
+        "3. Determine Test Difficulty: If pushing a monster, the test difficulty is equal to the monster's brawn. If pushing another investigator, that investigator tests strength ({strength}); the test difficulty is equal to the test result plus one.",
+        {
+          "text": "4. Resolve Test: The active investigator tests his strength ({strength}).",
+          "items": [
+            "If the test result equals or exceeds the test difficulty, proceed to step 5.",
+            "If test result is less than the test difficulty, the active investigator forfeits this action without finishing its resolution."
+          ]
+        },
+        "5. Resolve Movement: The monster or chosen investigator moves 1 space toward the chosen space. Then the active investigator may move 1 space toward the chosen space.",
+        "An investigator can perform this action only if a monster or another investigator occupies his space."
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de empujar para empujar a un monstruo o a otro investigador. Para ello sigue estos pasos:",
+        "1. Elegir objetivo y destino: El investigador activo elige un espacio adyacente y un monstruo u otro investigador que esté en su espacio.",
+        {
+          "text": "2. Determinar la reacción: Si empuja a otro investigador, ese investigador elige entre moverse voluntariamente o resistirse al movimiento.",
+          "items": [
+            "Si el investigador elegido opta por moverse voluntariamente, se continúa en el paso 5 “Resolver el movimiento”."
+          ]
+        },
+        "3. Determinar la dificultad de la tirada: Si empuja a un monstruo, la dificultad de la tirada es igual a la Agresividad del monstruo. Si empuja a otro investigador, ese investigador hace una tirada de Fuerza ({strength}); la dificultad de la tirada es igual al resultado de esa tirada más uno.",
+        {
+          "text": "4. Resolver la tirada: El investigador activo hace una tirada de Fuerza ({strength}).",
+          "items": [
+            "Si el resultado de la tirada es igual o superior a la dificultad, se continúa en el paso 5.",
+            "Si el resultado de la tirada es inferior a la dificultad, el investigador activo renuncia a esta acción sin terminar de resolverla."
+          ]
+        },
+        "5. Resolver el movimiento: El monstruo o el investigador elegido se mueve 1 espacio hacia el espacio elegido. Después, el investigador activo puede moverse 1 espacio hacia el espacio elegido.",
+        "Un investigador solo puede realizar esta acción si hay un monstruo u otro investigador en su espacio."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "steal-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Steal Action",
+      "es": "Robar"
+    },
+    "summary": {
+      "en": "Take possessions from another investigator with an opposed test.",
+      "es": "Quitar pertenencias a otro investigador con una tirada enfrentada."
+    },
+    "body": {
+      "en": [
+        "Choose another investigator in your space and Strength {strength}, Agility {agility} or Observation {observation}; both test it.",
+        "Take 1 possession for each Success {success} you rolled above their result. If they tie or beat you, forfeit the action."
+      ],
+      "es": [
+        "Elige a otro investigador de tu espacio y Fuerza {strength}, Agilidad {agility} u Observación {observation}; ambos tiráis ese atributo.",
+        "Coges 1 pertenencia por cada Éxito {success} que saques por encima de su resultado. Si empata o te supera, renuncias a la acción."
+      ]
+    },
+    "related": [
+      "action",
+      "investigator",
+      "possessions",
+      "test"
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the steal action to take possessions from another investigator in his space. He does so by following these steps:",
+        "1. Choose Target: The active investigator chooses another investigator in his space.",
+        "2. Opposed Test: The active investigator chooses strength ({strength}), agility ({agility}), or observation ({observation}). Then both investigators test the chosen skill.",
+        {
+          "text": "3. Resolve Theft: The active investigator may take one possession from the chosen investigator for each success result ({success}) he rolled in excess of the chosen investigator’s test result.",
+          "items": [
+            "If the chosen investigator’s test result equals or exceeds the active investigator’s test result, the active investigator forfeits this action without taking any possessions."
+          ]
+        }
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de robar para quitar pertenencias a otro investigador que esté en su espacio. Para ello sigue estos pasos:",
+        "1. Elegir al objetivo: El investigador activo elige a otro investigador que esté en su espacio.",
+        "2. Tirada enfrentada: El investigador activo elige Fuerza ({strength}), Agilidad ({agility}) u Observación ({observation}). Después, ambos investigadores hacen una tirada del atributo elegido.",
+        {
+          "text": "3. Resolver el robo: El investigador activo puede quitar al investigador elegido una pertenencia por cada Éxito ({success}) que haya obtenido por encima del resultado de la tirada del investigador elegido.",
+          "items": [
+            "Si el resultado de la tirada del investigador elegido es igual o superior al del investigador activo, el investigador activo renuncia a esta acción sin tomar ninguna pertenencia."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "set-fire-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Set Fire Action",
+      "es": "Prender Fuego"
+    },
+    "summary": {
+      "en": "Place Fire in your space or an adjacent space; needs a Light Source.",
+      "es": "Colocar Fuego en tu espacio o en uno adyacente; requiere una Fuente de luz."
+    },
+    "body": {
+      "en": [
+        "Fire cannot be placed in a space that already contains Fire.",
+        "If there was no Fire on the board yet, select \"Set Fire\" in the in-game menu."
+      ],
+      "es": [
+        "No se puede colocar Fuego en un espacio que ya tenga Fuego.",
+        "Si no había Fuego en el tablero, selecciona \"Prender fuego\" en el menú de juego."
+      ]
+    },
+    "related": [
+      "action",
+      "fire",
+      "traits",
+      "darkness"
+    ],
+    "detail": {
+      "en": [
+        "An investigator can perform the set fire action to place Fire in his space or an adjacent space.",
+        "An investigator can perform this action only if he has a Light Source.",
+        "Fire cannot be placed in a space that contains Fire.",
+        "When an investigator performs the set fire action, if there is not already Fire on the board, he should select the \"Set Fire\" option from the in-game menu."
+      ],
+      "es": [
+        "Un investigador puede realizar la acción de prender fuego para colocar Fuego en su espacio o en un espacio adyacente.",
+        "Un investigador solo puede realizar esta acción si tiene una Fuente de luz.",
+        "No se puede colocar Fuego en un espacio que ya contenga Fuego.",
+        "Cuando un investigador realiza la acción de prender fuego, si no hay ya Fuego en el tablero, debe seleccionar la opción \"Prender fuego\" en el menú de juego."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "component-actions",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Component Actions",
+      "es": "Acciones de Componente"
+    },
+    "summary": {
+      "en": "Actions granted by cards (\"{action} Action:\" in bold), tokens or possessions in the app.",
+      "es": "Acciones que otorgan cartas (\"{action} Acción:\" en negrita), fichas o pertenencias en la aplicación."
+    },
+    "body": {
+      "en": [
+        "Some possessions are used from the app inventory: select the item and an option with the action icon.",
+        "Options in the app without the action icon do not cost an action."
+      ],
+      "es": [
+        "Algunas pertenencias se usan desde el Inventario de la aplicación: selecciona el objeto y una opción con el icono de acción.",
+        "Las opciones de la aplicación sin icono de acción no cuestan una acción."
+      ]
+    },
+    "related": [
+      "action",
+      "action-icon",
+      "app",
+      "features",
+      "inventory",
+      "possessions"
+    ],
+    "detail": {
+      "en": [
+        "Some components or effects allow investigators to perform component actions. Component actions are described by the component or effect that allows the investigator to perform that action.",
+        "Component actions on cards are preceded by the word “Action” in bold and can be performed by the investigator who has that card.",
+        "Some feature tokens allow investigators to perform specific actions as described in their individual topics.",
+        {
+          "text": "Some possessions allow investigators to perform a component action by using the app.",
+          "items": [
+            "An investigator can perform such an action by selecting the possession in the inventory and selecting an option that has an action icon ({action}).",
+            "An investigator must spend an action to select an option that has an {action}. Any effects generated from this selection are part of that component action."
+          ]
+        }
+      ],
+      "es": [
+        "Algunos componentes o efectos permiten a los investigadores realizar acciones de componente. Las acciones de componente las describe el componente o efecto que permite al investigador realizar esa acción.",
+        "Las acciones de componente de las cartas van precedidas de la palabra “Acción” en negrita y puede realizarlas el investigador que tenga esa carta.",
+        "Algunas fichas de elemento del entorno permiten a los investigadores realizar acciones específicas, tal como se describe en sus apartados respectivos.",
+        {
+          "text": "Algunas pertenencias permiten a los investigadores realizar una acción de componente usando la aplicación.",
+          "items": [
+            "Un investigador puede realizar una acción de este tipo seleccionando la pertenencia en el Inventario y eligiendo una opción que tenga un icono de acción ({action}).",
+            "Un investigador debe gastar una acción para seleccionar una opción que tenga un {action}. Todos los efectos generados por esta selección forman parte de esa acción de componente."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "action-icon",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Action Icon",
+      "es": "Icono de Acción"
+    },
+    "summary": {
+      "en": "App options marked with it cost one of your actions.",
+      "es": "Las opciones de la aplicación marcadas con él cuestan una de tus acciones."
+    },
+    "body": {
+      "en": [
+        "Any option in the app without the action icon can be selected for free."
+      ],
+      "es": [
+        "Cualquier opción de la aplicación sin el icono de acción se puede elegir gratis."
+      ]
+    },
+    "related": [
+      "action",
+      "app",
+      "component-actions"
+    ],
+    "detail": {
+      "en": [
+        "The action icon ({action}) appears on any option in the app that an investigator must spend an action to select.",
+        "An investigator may select any option in the app that does not have an {action} without spending an action."
+      ],
+      "es": [
+        "El icono de acción ({action}) aparece en cualquier opción de la aplicación que un investigador deba gastar una acción para seleccionar.",
+        "Un investigador puede seleccionar cualquier opción de la aplicación que no tenga un {action} sin gastar una acción."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 4
+      }
+    ]
+  }
+]

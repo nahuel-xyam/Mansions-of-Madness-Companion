@@ -1,0 +1,884 @@
+[
+  {
+    "id": "conditions",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Conditions",
+      "es": "Estados"
+    },
+    "summary": {
+      "en": "Effects that say \"become…\" give you a Condition card, faceup.",
+      "es": "Los efectos que dicen \"adquiere el estado…\" te dan una carta de Estado boca arriba."
+    },
+    "body": {
+      "en": [
+        "You cannot have multiple copies of the same Condition.",
+        "Double-sided Conditions: take a random copy and do not look at the back unless an effect allows it.",
+        "Discarded Conditions return to the Condition deck."
+      ],
+      "es": [
+        "No puedes tener varias copias del mismo Estado.",
+        "Estados de dos caras: coge una copia al azar y no mires el reverso salvo que un efecto lo permita.",
+        "Los Estados descartados vuelven al mazo de Estados."
+      ]
+    },
+    "related": [
+      "double-sided-cards",
+      "gain",
+      "wounded",
+      "insane",
+      "lost-in-time-space"
+    ],
+    "detail": {
+      "en": [
+        "Various game effects cause investigators to gain Conditions. Effects that cause investigators to gain Conditions use the word “become.”",
+        {
+          "text": "When an investigator gains a Condition, he claims a copy of that card, placing it faceup (art side up) in his play area.",
+          "items": [
+            "An investigator cannot gain multiple copies of the same Condition.",
+            "If that Condition is double-sided, he claims a random copy of that Condition."
+          ]
+        },
+        {
+          "text": "Some Conditions are double-sided. Such cards have information on both the front and back of the card.",
+          "items": [
+            "An investigator cannot look at the back of a Condition unless an effect allows him to do so.",
+            "The Insane Condition allows an investigator to look at the back of the card, but he cannot reveal the back of the card to the other investigators."
+          ]
+        },
+        "When an investigator discards a Condition, he returns it to the Condition deck.",
+        "Investigators cannot look at the back of any card in the Condition deck."
+      ],
+      "es": [
+        "Diversos efectos de juego hacen que los investigadores ganen Estados. Los efectos que hacen ganar un Estado usan la expresión “adquirir el estado” (en inglés, “become”).",
+        {
+          "text": "Cuando un investigador gana un Estado, coge una copia de esa carta y la coloca boca arriba (con la ilustración a la vista) en su zona de juego.",
+          "items": [
+            "Un investigador no puede adquirir múltiples copias de un mismo Estado.",
+            "Si ese Estado tiene dos caras, coge una copia aleatoria de ese Estado."
+          ]
+        },
+        {
+          "text": "Algunos Estados tienen dos caras. Estas cartas tienen información tanto en el anverso como en el reverso.",
+          "items": [
+            "Un investigador no puede mirar el reverso de un Estado a menos que un efecto se lo permita.",
+            "El estado Loco permite al investigador mirar el reverso de la carta, pero no puede revelarlo a los demás investigadores."
+          ]
+        },
+        "Cuando un investigador descarta un Estado, lo devuelve al mazo de Estados.",
+        "Los investigadores no pueden mirar el reverso de ninguna carta del mazo de Estados."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "possessions",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Possessions",
+      "es": "Pertenencias"
+    },
+    "summary": {
+      "en": "Common Items, Unique Items and Spells are possessions; nothing else is.",
+      "es": "Los Objetos comunes, Objetos únicos y Hechizos son pertenencias; nada más lo es."
+    },
+    "body": {
+      "en": [
+        "Possessions can be dropped, picked up or traded (with the trade action and other effects).",
+        "Drop: place the possession in your space. Pick up: claim it faceup in your play area.",
+        "Clues and Conditions are not possessions."
+      ],
+      "es": [
+        "Las pertenencias se pueden soltar, recoger o intercambiar (con la acción de intercambio y otros efectos).",
+        "Soltar: coloca la pertenencia en tu espacio. Recoger: cógela y ponla boca arriba en tu zona de juego.",
+        "Las Pistas y los Estados no son pertenencias."
+      ]
+    },
+    "related": [
+      "trade-action",
+      "items",
+      "common-item",
+      "unique-item",
+      "spells",
+      "eliminated",
+      "key-token",
+      "elixirs"
+    ],
+    "detail": {
+      "en": [
+        "Possessions are a category of components that can be dropped, picked up, or traded with the trade action and other effects.",
+        "Common Items, Unique Items, and Spells are possessions.",
+        "All other components are not possessions.",
+        {
+          "text": "Drop",
+          "items": [
+            "When an investigator drops a possession, he places that component in his space.",
+            "An investigator can drop any number of his possessions in his space as part of the trade action."
+          ]
+        },
+        {
+          "text": "Pick Up",
+          "items": [
+            "When an investigator picks up a possession, he claims that component, placing it faceup in his play area.",
+            "An investigator can pick up possessions in his space as part of the trade action."
+          ]
+        }
+      ],
+      "es": [
+        "Las pertenencias son una categoría de componentes que pueden soltarse, recogerse o intercambiarse mediante la acción de intercambio y otros efectos.",
+        "Los Objetos comunes, los Objetos únicos y los Hechizos son pertenencias.",
+        "Ningún otro componente es una pertenencia.",
+        {
+          "text": "Soltar",
+          "items": [
+            "Cuando un investigador suelta una pertenencia, coloca ese componente en su espacio.",
+            "Un investigador puede soltar en su espacio cualquier cantidad de sus pertenencias como parte de la acción de intercambio."
+          ]
+        },
+        {
+          "text": "Recoger",
+          "items": [
+            "Cuando un investigador recoge una pertenencia, coge ese componente y lo coloca boca arriba en su zona de juego.",
+            "Un investigador puede recoger las pertenencias de su espacio como parte de la acción de intercambio."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 14
+      },
+      {
+        "doc": "rr",
+        "page": 8
+      }
+    ],
+    "aliases": [
+      {
+        "en": "Drop",
+        "es": "Soltar"
+      },
+      {
+        "en": "Pick Up",
+        "es": "Recoger"
+      }
+    ]
+  },
+  {
+    "id": "spells",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Spells",
+      "es": "Hechizos"
+    },
+    "summary": {
+      "en": "Take a random copy faceup; never look at the back until an effect flips it.",
+      "es": "Coge una copia al azar boca arriba; no mires el reverso hasta que un efecto lo gire."
+    },
+    "body": {
+      "en": [
+        "When flipped, resolve the back immediately; usually you then discard it and gain another copy of that Spell.",
+        "Attack spells have an attack icon and a damage value."
+      ],
+      "es": [
+        "Al girarlo, resuelve el reverso de inmediato; normalmente lo descartas y ganas otra copia de ese Hechizo.",
+        "Los hechizos de ataque tienen icono de ataque y valor de daño."
+      ]
+    },
+    "related": [
+      "possessions",
+      "attack-action",
+      "double-sided-cards",
+      "flip",
+      "trade-action"
+    ],
+    "detail": {
+      "en": [
+        "Spells represent the tomes or scrolls containing the knowledge required to harness eldritch powers.",
+        "When an investigator gains a Spell, he claims a random copy of that card faceup (art side up).",
+        "Spells are possessions. As such, they can be dropped, picked up, or traded using the trade action.",
+        {
+          "text": "Spells are double-sided. Such cards have information on both the front and back of the card.",
+          "items": [
+            "An investigator cannot look at the back of a Spell unless an effect causes him to flip that card.",
+            "When an investigator flips a Spell, he immediately resolves the effects on the back of that card. This usually includes discarding the card and gaining another copy of that Spell."
+          ]
+        },
+        "Some Spells, called attack spells, have an attack icon and a damage value. Such Spells can be used to attack monsters.",
+        "When an investigator discards a Spell, he returns it to the Spell deck.",
+        "Investigators cannot look at the back of any card in the Spell deck."
+      ],
+      "es": [
+        "Los Hechizos representan los tomos o pergaminos que contienen el conocimiento necesario para dominar poderes arcanos.",
+        "Cuando un investigador gana un Hechizo, coge una copia aleatoria de esa carta boca arriba (con la ilustración a la vista).",
+        "Los Hechizos son pertenencias. Como tales, pueden soltarse, recogerse o intercambiarse mediante la acción de intercambio.",
+        {
+          "text": "Los Hechizos tienen dos caras. Estas cartas tienen información tanto en el anverso como en el reverso.",
+          "items": [
+            "Un investigador no puede mirar el reverso de un Hechizo a menos que un efecto le haga girar esa carta.",
+            "Cuando un investigador gira un Hechizo, resuelve inmediatamente los efectos del reverso de esa carta. Normalmente esto incluye descartar la carta y ganar otra copia de ese Hechizo."
+          ]
+        },
+        "Algunos Hechizos, llamados hechizos de ataque, tienen un icono de ataque y un valor de daño. Estos Hechizos pueden usarse para atacar a monstruos.",
+        "Cuando un investigador descarta un Hechizo, lo devuelve al mazo de Hechizos.",
+        "Los investigadores no pueden mirar el reverso de ninguna carta del mazo de Hechizos."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "items",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Items",
+      "es": "Objetos"
+    },
+    "summary": {
+      "en": "“Items” means both Common Items and Unique Items.",
+      "es": "“Objetos” se refiere tanto a los Objetos comunes como a los Objetos únicos."
+    },
+    "body": {
+      "en": [
+        "Spells are not Items, though they are also possessions.",
+        "An effect on “an Item” (for example, dropping a random Item) can affect any Common or Unique Item."
+      ],
+      "es": [
+        "Los Hechizos no son Objetos, aunque también son pertenencias.",
+        "Un efecto sobre “un Objeto” (por ejemplo, soltar un Objeto aleatorio) puede afectar a cualquier Objeto común o único."
+      ]
+    },
+    "related": [
+      "common-item",
+      "unique-item",
+      "possessions"
+    ],
+    "detail": {
+      "en": [
+        "The word “Items” is a collective term that refers to both Common Items and Unique Items."
+      ],
+      "es": [
+        "La palabra “Objetos” es un término colectivo que se refiere tanto a los Objetos comunes como a los Objetos únicos."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "common-item",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Common Item",
+      "es": "Objeto común"
+    },
+    "summary": {
+      "en": "Objects and tools found during the investigation; claimed faceup. They are possessions.",
+      "es": "Objetos y herramientas que se encuentran durante la investigación; se cogen boca arriba. Son pertenencias."
+    },
+    "body": {
+      "en": [
+        "Weapons have an attack icon and a damage value and can be used to attack.",
+        "Double-sided: you may look at the back any time; while flipped, the back's name, effects, attack icon and damage replace the front's.",
+        "Discarded Common Items return to their deck; keep it sorted alphabetically."
+      ],
+      "es": [
+        "Las armas tienen icono de ataque y valor de daño y sirven para atacar.",
+        "De dos caras: puedes mirar el reverso cuando quieras; mientras está girado, el nombre, efectos, icono de ataque y daño del reverso sustituyen a los del anverso.",
+        "Los Objetos comunes descartados vuelven a su mazo; mantenlo ordenado alfabéticamente."
+      ]
+    },
+    "related": [
+      "items",
+      "unique-item",
+      "possessions",
+      "attack-action",
+      "double-sided-cards",
+      "trade-action",
+      "traits"
+    ],
+    "detail": {
+      "en": [
+        "Common Items represent the various objects and tools the investigators encounter during their investigation.",
+        "When an investigator gains a Common Item, he claims the card faceup (art side up).",
+        "Common Items are possessions. As such, they can be dropped, picked up, or traded using the trade action.",
+        "Some Common Items, called weapons, have an attack icon and a damage value. Such cards can be used to attack monsters.",
+        {
+          "text": "Some Common Items are double-sided. Such cards have information on both the front and back of the card.",
+          "items": [
+            "An investigator can look at the back of a Common Item at any time unless an effect states that he cannot.",
+            "While a Common Item is flipped, the name, effects, attack icon, and damage value on the card's back replace those on its front."
+          ]
+        },
+        "When an investigator discards a Common Item, he returns it to the Common Item deck.",
+        "The Common Item deck should be organized alphabetically for ease of use during the game."
+      ],
+      "es": [
+        "Los Objetos comunes representan los diversos objetos y herramientas que los investigadores encuentran durante su investigación.",
+        "Cuando un investigador gana un Objeto común, coge la carta boca arriba (con la ilustración a la vista).",
+        "Los Objetos comunes son pertenencias. Como tales, pueden soltarse, recogerse o intercambiarse mediante la acción de intercambio.",
+        "Algunos Objetos comunes, llamados armas, tienen un icono de ataque y un valor de daño. Estas cartas pueden usarse para atacar a monstruos.",
+        {
+          "text": "Algunos Objetos comunes tienen dos caras. Estas cartas tienen información tanto en el anverso como en el reverso.",
+          "items": [
+            "Un investigador puede mirar el reverso de un Objeto común en cualquier momento, a menos que un efecto indique que no puede.",
+            "Mientras un Objeto común está girado, el nombre, los efectos, el icono de ataque y el valor de daño del reverso de la carta sustituyen a los del anverso."
+          ]
+        },
+        "Cuando un investigador descarta un Objeto común, lo devuelve al mazo de Objetos comunes.",
+        "El mazo de Objetos comunes debe mantenerse ordenado alfabéticamente para facilitar su uso durante la partida."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "unique-item",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Unique Item",
+      "es": "Objeto único"
+    },
+    "summary": {
+      "en": "Objects and tools found during the investigation; claimed faceup. They are possessions.",
+      "es": "Objetos y herramientas que se encuentran durante la investigación; se cogen boca arriba. Son pertenencias."
+    },
+    "body": {
+      "en": [
+        "Weapons have an attack icon and a damage value and can be used to attack.",
+        "Double-sided: you may look at the back any time; while flipped, the back's name, effects, attack icon and damage replace the front's.",
+        "Discarded Unique Items return to their deck; keep it sorted alphabetically."
+      ],
+      "es": [
+        "Las armas tienen icono de ataque y valor de daño y sirven para atacar.",
+        "De dos caras: puedes mirar el reverso cuando quieras; mientras está girado, el nombre, efectos, icono de ataque y daño del reverso sustituyen a los del anverso.",
+        "Los Objetos únicos descartados vuelven a su mazo; mantenlo ordenado alfabéticamente."
+      ]
+    },
+    "related": [
+      "items",
+      "common-item",
+      "possessions",
+      "attack-action",
+      "component-actions",
+      "double-sided-cards",
+      "trade-action",
+      "traits"
+    ],
+    "detail": {
+      "en": [
+        "Unique Items represent the various objects and tools the investigators encounter during their investigation.",
+        "When an investigator gains a Unique Item, he claims the card faceup (art side up).",
+        "Unique Items are possessions. As such, they can be dropped, picked up, or traded using the trade action.",
+        "Some Unique Items, called weapons, have an attack icon and a damage value. Such cards can be used to attack monsters.",
+        {
+          "text": "Some Unique Items are double-sided. Such cards have information on both the front and back of the card.",
+          "items": [
+            "An investigator can look at the back of a Unique Item at any time unless an effect states that he cannot.",
+            "While a Unique Item is flipped, the name, effects, attack icon, and damage value on the card's back replace those on its front."
+          ]
+        },
+        "When an investigator discards a Unique Item, he returns it to the Unique Item deck.",
+        "The Unique Item deck should be organized alphabetically for ease of use during the game."
+      ],
+      "es": [
+        "Los Objetos únicos representan los diversos objetos y herramientas que los investigadores encuentran durante su investigación.",
+        "Cuando un investigador gana un Objeto único, coge la carta boca arriba (con la ilustración a la vista).",
+        "Los Objetos únicos son pertenencias. Como tales, pueden soltarse, recogerse o intercambiarse mediante la acción de intercambio.",
+        "Algunos Objetos únicos, llamados armas, tienen un icono de ataque y un valor de daño. Estas cartas pueden usarse para atacar a monstruos.",
+        {
+          "text": "Algunos Objetos únicos tienen dos caras. Estas cartas tienen información tanto en el anverso como en el reverso.",
+          "items": [
+            "Un investigador puede mirar el reverso de un Objeto único en cualquier momento, a menos que un efecto indique que no puede.",
+            "Mientras un Objeto único está girado, el nombre, los efectos, el icono de ataque y el valor de daño del reverso de la carta sustituyen a los del anverso."
+          ]
+        },
+        "Cuando un investigador descarta un Objeto único, lo devuelve al mazo de Objetos únicos.",
+        "El mazo de Objetos únicos debe mantenerse ordenado alfabéticamente para facilitar su uso durante la partida."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "double-sided-cards",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Double-sided Cards",
+      "es": "Cartas de dos caras"
+    },
+    "summary": {
+      "en": "You may look at the back of a double-sided card at any time, unless an effect says you cannot.",
+      "es": "Puedes mirar el reverso de una carta de dos caras en cualquier momento, salvo que un efecto diga que no puedes."
+    },
+    "body": {
+      "en": [
+        "Spells: never look at the back until an effect flips the card.",
+        "Conditions: do not look at the back unless an effect allows it; Insane lets you look, but you cannot show it to the others."
+      ],
+      "es": [
+        "Hechizos: nunca mires el reverso hasta que un efecto gire la carta.",
+        "Estados: no mires el reverso salvo que un efecto lo permita; Loco te deja mirarlo, pero no puedes enseñárselo a los demás."
+      ]
+    },
+    "related": [
+      "flip",
+      "spells",
+      "conditions",
+      "insane",
+      "common-item",
+      "unique-item"
+    ],
+    "detail": {
+      "en": [
+        "Some cards are double-sided. Such cards have information on both the front and back of the card. An investigator can look at the back of a double-sided card at any time unless an effect states that he cannot.",
+        "An investigator cannot look at the back of a Spell unless an effect causes him to flip that card.",
+        "An investigator cannot reveal the back of his Insane Condition to the other investigators unless an effect specifically allows him to do so."
+      ],
+      "es": [
+        "Algunas cartas tienen dos caras. Estas cartas tienen información tanto en el anverso como en el reverso. Un investigador puede mirar el reverso de una carta de dos caras en cualquier momento, a menos que un efecto indique que no puede.",
+        "Un investigador no puede mirar el reverso de un Hechizo a menos que un efecto le haga girar esa carta.",
+        "Un investigador no puede revelar el reverso de su estado Loco a los demás investigadores a menos que un efecto se lo permita específicamente."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "discard",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Discard",
+      "es": "Descartar"
+    },
+    "summary": {
+      "en": "Discarded cards go back to their deck; discarded tokens go back to their pool.",
+      "es": "Las cartas descartadas vuelven a su mazo; las fichas descartadas vuelven a su reserva."
+    },
+    "body": {
+      "en": [
+        "Damage and Horror are shuffled back into their deck.",
+        "Discarded monsters are set aside; discarded map tiles return to the pool of available tiles."
+      ],
+      "es": [
+        "El Daño y el Horror se barajan de nuevo en su mazo.",
+        "Los monstruos descartados se dejan a un lado; los módulos de tablero descartados vuelven a la reserva de módulos disponibles."
+      ]
+    },
+    "related": [
+      "spend",
+      "damage-horror",
+      "monster",
+      "map-tile"
+    ],
+    "detail": {
+      "en": [
+        "When a Common Item, Unique Item, Spell, or Condition is discarded, it is returned to its respective deck.",
+        "When a Damage or Horror is discarded, it is shuffled into the Damage deck or Horror deck, respectively.",
+        "When a token is discarded, it is returned to its respective token pool."
+      ],
+      "es": [
+        "Cuando se descarta un Objeto común, un Objeto único, un Hechizo o un Estado, se devuelve a su mazo correspondiente.",
+        "Cuando se descarta un Daño o un Horror, se baraja en el mazo de Daño o en el mazo de Horror, respectivamente.",
+        "Cuando se descarta una ficha, se devuelve a su reserva de fichas correspondiente."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "flip",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Flip",
+      "es": "Girar"
+    },
+    "summary": {
+      "en": "A card stays faceup or facedown until an effect flips it.",
+      "es": "Una carta permanece boca arriba o boca abajo hasta que un efecto la gire."
+    },
+    "body": {
+      "en": [
+        "Flipping a Spell: resolve its back immediately.",
+        "Flipping a Damage or Horror faceup: if it has Resolve Immediately, resolve it now.",
+        "While a double-sided Item is flipped, its back replaces its front."
+      ],
+      "es": [
+        "Al girar un Hechizo, resuelve su reverso de inmediato.",
+        "Al girar boca arriba un Daño u Horror: si tiene Resolver inmediatamente, resuélvelo ya.",
+        "Mientras un Objeto de dos caras está girado, su reverso sustituye al anverso."
+      ]
+    },
+    "related": [
+      "damage-horror",
+      "double-sided-cards",
+      "spells",
+      "common-item",
+      "unique-item"
+    ],
+    "detail": {
+      "en": [
+        "Some effects cause cards to be flipped faceup or facedown. A card remains faceup or facedown until an effect flips it.",
+        "When an investigator flips a Spell, he immediately resolves the effects on the back of that card.",
+        "When an investigator flips a Damage or Horror faceup, if it has the Resolve Immediately trait, he immediately resolves the effects of that card."
+      ],
+      "es": [
+        "Algunos efectos hacen que las cartas se giren boca arriba o boca abajo. Una carta permanece boca arriba o boca abajo hasta que un efecto la gire.",
+        "Cuando un investigador gira un Hechizo, resuelve inmediatamente los efectos del reverso de esa carta.",
+        "Cuando un investigador gira boca arriba un Daño o un Horror, si tiene el rasgo Resolver inmediatamente, resuelve inmediatamente los efectos de esa carta."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "forfeit",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Forfeit",
+      "es": "Renunciar"
+    },
+    "summary": {
+      "en": "Forfeiting an action means losing it without resolving its effects.",
+      "es": "Renunciar a una acción significa perderla sin resolver sus efectos."
+    },
+    "body": {
+      "en": [
+        "Mostly caused by evade checks.",
+        "If it happens while moving, you lose the rest of the movement and stay in your space.",
+        "Forfeiting an action in a space with Fire deals you 1 facedown Damage."
+      ],
+      "es": [
+        "Lo provocan sobre todo las tiradas de evasión.",
+        "Si ocurre mientras te mueves, pierdes el resto del movimiento y te quedas en tu espacio.",
+        "Renunciar a una acción en un espacio con Fuego te hace sufrir 1 Daño boca abajo."
+      ]
+    },
+    "related": [
+      "action",
+      "evade-check",
+      "fire",
+      "push-action",
+      "steal-action"
+    ],
+    "detail": {
+      "en": [
+        "Some effects—primarily evade checks—cause investigators to forfeit their actions.",
+        "When an investigator forfeits his action, he loses his action without resolving its effects.",
+        "If an investigator forfeits his action while moving, he loses any remaining movement and does not leave his space."
+      ],
+      "es": [
+        "Algunos efectos (sobre todo las tiradas de evasión) hacen que los investigadores renuncien a sus acciones.",
+        "Cuando un investigador renuncia a su acción, pierde esa acción sin resolver sus efectos.",
+        "Si un investigador renuncia a su acción mientras se mueve, pierde el movimiento que le quede y no sale de su espacio."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "gain",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Gain",
+      "es": "Ganar"
+    },
+    "summary": {
+      "en": "Gained cards go faceup in your play area; a Spell is a random copy.",
+      "es": "Las cartas ganadas van boca arriba a tu zona de juego; un Hechizo es una copia aleatoria."
+    },
+    "body": {
+      "en": [
+        "Common Items, Unique Items and Conditions: claim the card faceup.",
+        "Spells: claim a random copy faceup (art side up).",
+        "Clues: claim the token and place it in your play area."
+      ],
+      "es": [
+        "Objetos comunes, Objetos únicos y Estados: coge la carta boca arriba.",
+        "Hechizos: coge una copia aleatoria boca arriba (con la ilustración a la vista).",
+        "Pistas: coge la ficha y colócala en tu zona de juego."
+      ]
+    },
+    "related": [
+      "common-item",
+      "unique-item",
+      "conditions",
+      "spells",
+      "clues"
+    ],
+    "detail": {
+      "en": [
+        "When an investigator gains a Common Item, Unique Item, or Condition, he claims that card, placing it faceup in his play area.",
+        "When an investigator gains a Spell, he claims a random copy of that card, placing it faceup (art side up) in his play area.",
+        "When an investigator gains a Clue, he claims that token, placing it in his play area."
+      ],
+      "es": [
+        "Cuando un investigador gana un Objeto común, un Objeto único o un Estado, coge esa carta y la coloca boca arriba en su zona de juego.",
+        "Cuando un investigador gana un Hechizo, coge una copia aleatoria de esa carta y la coloca boca arriba (con la ilustración a la vista) en su zona de juego.",
+        "Cuando un investigador gana una Pista, coge esa ficha y la coloca en su zona de juego."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "spend",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Spend",
+      "es": "Gastar"
+    },
+    "summary": {
+      "en": "Spending a component means discarding it as the cost of an effect.",
+      "es": "Gastar un componente significa descartarlo como coste de un efecto."
+    },
+    "body": {
+      "en": [
+        "You cannot spend a component you do not have.",
+        "Effects that let you spend a component are always optional."
+      ],
+      "es": [
+        "No puedes gastar un componente que no tengas.",
+        "Los efectos que permiten gastar un componente son siempre opcionales."
+      ]
+    },
+    "related": [
+      "discard",
+      "clues",
+      "darkness"
+    ],
+    "detail": {
+      "en": [
+        "Some effects allow investigators to spend Clues or other components as part of a cost to use that effect.",
+        "When an investigator spends a component, he discards that component as a cost to resolve the effect.",
+        "An investigator cannot spend a component he does not have.",
+        "Any effect that allows an investigator to spend a component is optional."
+      ],
+      "es": [
+        "Algunos efectos permiten a los investigadores gastar Pistas u otros componentes como parte del coste de usar ese efecto.",
+        "Cuando un investigador gasta un componente, lo descarta como coste para resolver el efecto.",
+        "Un investigador no puede gastar un componente que no tenga.",
+        "Cualquier efecto que permita a un investigador gastar un componente es opcional."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "traits",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Traits",
+      "es": "Rasgos"
+    },
+    "summary": {
+      "en": "Keywords in italics (Firearm, Light Source, Evidence…) that other effects refer to.",
+      "es": "Palabras clave en cursiva (Arma de fuego, Fuente de luz, Prueba…) a las que se refieren otros efectos."
+    },
+    "body": {
+      "en": [
+        "Traits have no effect of their own.",
+        "They appear on Items, Damage, Horror and other cards."
+      ],
+      "es": [
+        "Los rasgos no tienen efecto propio.",
+        "Aparecen en Objetos, Daños, Horrores y otras cartas."
+      ]
+    },
+    "related": [
+      "common-item",
+      "unique-item",
+      "damage-horror",
+      "set-fire-action",
+      "darkness",
+      "monster-traits"
+    ],
+    "detail": {
+      "en": [
+        "Traits—such as Firearm, Light Source, and Evidence—appear on Items, Damage, Horror, and other cards.",
+        "Traits appear in text in italics.",
+        "Traits have no inherent effects of their own.",
+        "Some effects refer to cards by their traits. For example, “You may explore only if you have a Light Source.”"
+      ],
+      "es": [
+        "Los rasgos (como Arma de fuego, Fuente de luz o Prueba) aparecen en Objetos, Daños, Horrores y otras cartas.",
+        "Los rasgos aparecen en cursiva en el texto.",
+        "Los rasgos no tienen efectos propios.",
+        "Algunos efectos se refieren a las cartas por sus rasgos. Por ejemplo, “Solo puedes explorar si tienes una Fuente de luz”."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "investigator",
+    "category": "general",
+    "expansion": "core",
+    "title": {
+      "en": "Investigator",
+      "es": "Investigador"
+    },
+    "summary": {
+      "en": "A character, plus its card, its figure and the player who controls it.",
+      "es": "Un personaje, junto con su carta, su miniatura y el jugador que lo controla."
+    },
+    "body": {
+      "en": [
+        "The active investigator is the one taking his turn or performing an action.",
+        "The card shows an ability, health, sanity and six skills; the back tells the character's story."
+      ],
+      "es": [
+        "El investigador activo es el que está jugando su turno o realizando una acción.",
+        "La carta muestra una capacidad, la Vida, la Cordura y seis atributos; el reverso cuenta la historia del personaje."
+      ]
+    },
+    "related": [
+      "health-sanity",
+      "skills",
+      "turn",
+      "eliminated"
+    ],
+    "detail": {
+      "en": [
+        "The word “investigator” is a collective term that refers to a character, that character’s corresponding card, figure, and the player who controls that character.",
+        "“Active investigator” refers to the investigator currently taking his turn or performing an action.",
+        "Each investigator has an ability printed on his card that he can benefit from during the game.",
+        "Each investigator's card lists his health and sanity and six skills—strength ({strength}), agility ({agility}), observation ({observation}), lore ({lore}), influence ({influence}), and will ({will}).",
+        "The back of each investigator's card contains the character’s background story."
+      ],
+      "es": [
+        "La palabra “investigador” es un término colectivo que se refiere a un personaje, a su carta correspondiente, a su miniatura y al jugador que controla a ese personaje.",
+        "“Investigador activo” se refiere al investigador que está jugando su turno o realizando una acción en ese momento.",
+        "Cada investigador tiene una capacidad impresa en su carta de la que puede beneficiarse durante la partida.",
+        "La carta de cada investigador indica su Vida, su Cordura y seis atributos: Fuerza ({strength}), Agilidad ({agility}), Observación ({observation}), Saber ({lore}), Influencia ({influence}) y Voluntad ({will}).",
+        "El reverso de la carta de cada investigador contiene la historia del personaje."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "person",
+    "category": "general",
+    "expansion": "core",
+    "title": {
+      "en": "Person",
+      "es": "Personaje"
+    },
+    "summary": {
+      "en": "Person tokens on the board match those in the app; interact with one from its space.",
+      "es": "Las fichas de Personaje del tablero se corresponden con las de la aplicación; se interactúa con ellas desde su espacio."
+    },
+    "body": {
+      "en": [
+        "Common Person tokens show a silhouette, are double-sided and represent unnamed characters.",
+        "Unique Person tokens have full-color art; the character's name is on the back."
+      ],
+      "es": [
+        "Las fichas de Personaje comunes muestran una silueta, tienen dos caras y representan personajes sin nombre.",
+        "Las fichas de Personaje únicas tienen ilustración a todo color; el nombre del personaje figura en el reverso."
+      ]
+    },
+    "related": [
+      "interact-action"
+    ],
+    "detail": {
+      "en": [
+        "Person tokens on the board correspond to Person tokens in the app.",
+        "An investigator can perform an interact action of a Person only if he occupies the same space as that Person.",
+        "Each Person token features different art to allow investigators to easily distinguish between them.",
+        {
+          "text": "There are two categories of Person tokens—common Person tokens and unique Person tokens.",
+          "items": [
+            "A common Person token features a silhouette. These tokens are double-sided and represent unnamed characters.",
+            "A unique Person token features full-color art. Each such token represents a different named character whose name appears on the back of the token."
+          ]
+        }
+      ],
+      "es": [
+        "Las fichas de Personaje del tablero se corresponden con las fichas de Personaje de la aplicación.",
+        "Un investigador solo puede realizar una acción de interacción de un Personaje si ocupa el mismo espacio que ese Personaje.",
+        "Cada ficha de Personaje tiene una ilustración distinta para que los investigadores puedan distinguirlas fácilmente.",
+        {
+          "text": "Hay dos categorías de fichas de Personaje: fichas de Personaje comunes y fichas de Personaje únicas.",
+          "items": [
+            "Una ficha de Personaje común muestra una silueta. Estas fichas tienen dos caras y representan personajes sin nombre.",
+            "Una ficha de Personaje única muestra una ilustración a todo color. Cada una de estas fichas representa un personaje con nombre distinto, cuyo nombre aparece en el reverso de la ficha."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 14
+      }
+    ]
+  }
+]

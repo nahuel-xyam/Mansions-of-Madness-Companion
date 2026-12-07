@@ -1,0 +1,534 @@
+[
+  {
+    "id": "app",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "App",
+      "es": "Aplicación"
+    },
+    "summary": {
+      "en": "The app plays the Keeper: it builds the map and generates mythos events, monster activations and the outcome.",
+      "es": "La aplicación hace de Guardián: genera el mapa, los eventos de los Mitos, las activaciones de monstruos y el desenlace."
+    },
+    "body": {
+      "en": [
+        "The app is a hidden antagonist that leads the investigators through each scenario.",
+        "It generates the map, mythos events and monster activations, and decides when investigators win or lose.",
+        "Options with the action icon cost an action; everything else in the app is free."
+      ],
+      "es": [
+        "La aplicación es un antagonista oculto que guía a los investigadores a través de cada escenario.",
+        "Genera el mapa, los eventos de los Mitos y las activaciones de monstruos, y decide cuándo ganan o pierden los investigadores.",
+        "Las opciones con el icono de acción cuestan una acción; todo lo demás en la aplicación es gratuito."
+      ]
+    },
+    "related": [
+      "app-screen",
+      "action-icon",
+      "collection-manager",
+      "component-actions",
+      "in-game-menu",
+      "inventory",
+      "message-log",
+      "monster-drawer",
+      "mythos-phase",
+      "objective",
+      "puzzle",
+      "save-quit"
+    ],
+    "detail": {
+      "en": [
+        "The Mansions of Madness app plays the role of the Keeper, a hidden antagonist that leads the investigators through each scenario. This includes generating the map for each scenario, generating mythos events, generating monster activations, and determining when investigators win or lose the game.",
+        "See \"App Screen Anatomy\" on page 20."
+      ],
+      "es": [
+        "La aplicación de Las Mansiones de la Locura hace el papel del Guardián, un antagonista oculto que guía a los investigadores a través de cada escenario. Esto incluye generar el mapa de cada escenario, generar los eventos de los Mitos, generar las activaciones de los monstruos y determinar cuándo ganan o pierden la partida los investigadores.",
+        "Consulta «Anatomía de la pantalla de la aplicación» en la página 20."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "collection-manager",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "Collection Manager",
+      "es": "Gestor de colección"
+    },
+    "summary": {
+      "en": "Enable the products and expansions you own; the app only uses enabled ones.",
+      "es": "Activa los productos y expansiones que tengas; la aplicación solo usa los activados."
+    },
+    "body": {
+      "en": [
+        "Open it from the main menu: More → My Collection.",
+        "Select a product and toggle its Enabled/Disabled button.",
+        "Check it before each game: components of disabled products are never used."
+      ],
+      "es": [
+        "Se abre desde el menú principal: Más → Mi colección.",
+        "Selecciona un producto y cambia su botón Activado/Desactivado.",
+        "Revísalo antes de cada partida: nunca se usan componentes de productos desactivados."
+      ]
+    },
+    "related": [
+      "setup",
+      "app"
+    ],
+    "detail": {
+      "en": [
+        "The collection manager allows the players to add or remove Mansions of Madness products and expansions to their collection. A player can access the collection manager from the main menu by selecting \"More\" and then \"My Collection.\"",
+        {
+          "text": "Before each game, players should ensure that all products and expansions they want to play with are enabled in the collection manager.",
+          "items": [
+            "A player can enable or disable a specific product by selecting it and toggling the \"Enabled\"/\"Disabled\" button."
+          ]
+        },
+        "The app will not use components of products or expansions that have not been enabled."
+      ],
+      "es": [
+        "El gestor de colección permite a los jugadores añadir o quitar productos y expansiones de Las Mansiones de la Locura de su colección. Un jugador puede acceder al gestor de colección desde el menú principal seleccionando «Más» y después «Mi colección».",
+        {
+          "text": "Antes de cada partida, los jugadores deben comprobar que estén activados en el gestor de colección todos los productos y expansiones con los que quieran jugar.",
+          "items": [
+            "Un jugador puede activar o desactivar un producto concreto seleccionándolo y cambiando el botón «Activado»/«Desactivado»."
+          ]
+        },
+        "La aplicación no usará componentes de productos o expansiones que no se hayan activado."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "in-game-menu",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "In-game Menu",
+      "es": "Menú de juego"
+    },
+    "summary": {
+      "en": "Menu button (bottom-left): objective, message log, save & quit and other options, at any time.",
+      "es": "Botón de menú (abajo a la izquierda): objetivo, historial de mensajes, guardar y salir y otras opciones, en cualquier momento."
+    },
+    "body": {
+      "en": [
+        "Press the menu button in the bottom-left corner of the in-game screen.",
+        "It can be opened at any time.",
+        "From it you can check the objective and the message log, save and quit, or report an eliminated investigator."
+      ],
+      "es": [
+        "Pulsa el botón de menú de la esquina inferior izquierda de la pantalla de juego.",
+        "Se puede abrir en cualquier momento.",
+        "Desde él se consulta el objetivo y el historial de mensajes, se guarda y sale, o se indica que un investigador fue eliminado."
+      ]
+    },
+    "related": [
+      "app",
+      "message-log",
+      "objective",
+      "save-quit",
+      "winning-losing"
+    ],
+    "detail": {
+      "en": [
+        "The in-game menu contains various options the players may wish to access during the game.",
+        {
+          "text": "An investigator can access the in-game menu by pressing the menu button in the bottom-left corner of the in-game screen.",
+          "items": [
+            "The in-game menu can be accessed at any time."
+          ]
+        }
+      ],
+      "es": [
+        "El menú de juego contiene varias opciones a las que los jugadores pueden querer acceder durante la partida.",
+        {
+          "text": "Un investigador puede acceder al menú de juego pulsando el botón de menú de la esquina inferior izquierda de la pantalla de juego.",
+          "items": [
+            "Se puede acceder al menú de juego en cualquier momento."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "inventory",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "Inventory",
+      "es": "Inventario"
+    },
+    "summary": {
+      "en": "The app's inventory holds the possessions you can inspect with the app.",
+      "es": "El inventario de la aplicación guarda las pertenencias que se pueden inspeccionar con la aplicación."
+    },
+    "body": {
+      "en": [
+        "Open it with the inventory button in the bottom-left corner of the in-game screen.",
+        "It only contains possessions the app lets you inspect, not every card you hold.",
+        "Options with the action icon there are component actions and cost an action."
+      ],
+      "es": [
+        "Se abre con el botón de inventario de la esquina inferior izquierda de la pantalla de juego.",
+        "Solo contiene las pertenencias que la aplicación permite inspeccionar, no todas tus cartas.",
+        "Las opciones con el icono de acción que hay allí son acciones de componente y cuestan una acción."
+      ]
+    },
+    "related": [
+      "app",
+      "possessions",
+      "component-actions"
+    ],
+    "detail": {
+      "en": [
+        "Possessions that investigators collect during a scenario are stored in the inventory in the app.",
+        "An investigator can access the inventory by pressing the inventory button in the bottom-left corner of the in-game screen.",
+        "The inventory contains only possessions that the investigators can use the app to inspect."
+      ],
+      "es": [
+        "Las pertenencias que los investigadores reúnen durante un escenario se guardan en el inventario de la aplicación.",
+        "Un investigador puede acceder al inventario pulsando el botón de inventario de la esquina inferior izquierda de la pantalla de juego.",
+        "El inventario solo contiene las pertenencias que los investigadores pueden inspeccionar usando la aplicación."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "message-log",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "Message Log",
+      "es": "Historial de mensajes"
+    },
+    "summary": {
+      "en": "Every app message and investigator choice is recorded, one page per round.",
+      "es": "Se registran todos los mensajes de la aplicación y las decisiones de los investigadores, una página por ronda."
+    },
+    "body": {
+      "en": [
+        "Open it from the in-game menu (\"Message Log\").",
+        "It can be checked at any time.",
+        "Each round's messages are on a separate page."
+      ],
+      "es": [
+        "Se abre desde el menú de juego («Historial de mensajes»).",
+        "Se puede consultar en cualquier momento.",
+        "Los mensajes de cada ronda están en una página distinta."
+      ]
+    },
+    "related": [
+      "app",
+      "in-game-menu"
+    ],
+    "detail": {
+      "en": [
+        "During the game, all messages displayed by the app and choices made by investigators are recorded in the message log. An investigator can access the message log by selecting “Message Log” from the in-game menu.",
+        "The message log can be accessed at any time.",
+        "The message log is split into multiple pages. All of the messages from each round are recorded on a separate page."
+      ],
+      "es": [
+        "Durante la partida, todos los mensajes que muestra la aplicación y las decisiones que toman los investigadores quedan registrados en el historial de mensajes. Un investigador puede acceder al historial de mensajes seleccionando «Historial de mensajes» en el menú de juego.",
+        "Se puede acceder al historial de mensajes en cualquier momento.",
+        "El historial de mensajes se divide en varias páginas. Todos los mensajes de cada ronda se registran en una página distinta."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "monster-drawer",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "Monster Drawer",
+      "es": "Cajón de monstruos"
+    },
+    "summary": {
+      "en": "Spawned monsters live in the app's monster drawer; select one to open its monster menu.",
+      "es": "Los monstruos que aparecen se guardan en el cajón de monstruos de la aplicación; selecciona uno para abrir su menú de monstruo."
+    },
+    "body": {
+      "en": [
+        "Open it with the monster drawer button in the bottom-left corner of the in-game screen.",
+        "Select a monster there to attack it, evade it, resolve a horror check or track its damage."
+      ],
+      "es": [
+        "Se abre con el botón del cajón de monstruos de la esquina inferior izquierda de la pantalla de juego.",
+        "Selecciona allí un monstruo para atacarlo, evitarlo, hacer una tirada de Horror o anotar su daño."
+      ]
+    },
+    "related": [
+      "app",
+      "monster",
+      "app-screen",
+      "attack-action",
+      "evade-check",
+      "horror-check"
+    ],
+    "detail": {
+      "en": [
+        "Monsters that have spawned during a scenario are stored in the monster drawer in the app.",
+        "An investigator can access the monster drawer by pressing the monster drawer button in the bottom-left corner of the in-game screen."
+      ],
+      "es": [
+        "Los monstruos que han aparecido durante un escenario se guardan en el cajón de monstruos de la aplicación.",
+        "Un investigador puede acceder al cajón de monstruos pulsando el botón del cajón de monstruos de la esquina inferior izquierda de la pantalla de juego."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "objective",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "Objective",
+      "es": "Objetivo"
+    },
+    "summary": {
+      "en": "The in-game menu shows your current objective: what to do and/or how to win.",
+      "es": "El menú de juego muestra vuestro objetivo actual: qué hacer y/o cómo ganar."
+    },
+    "body": {
+      "en": [
+        "Check it at any time from the in-game menu.",
+        "The app only tracks the basic objectives; take notes of your findings."
+      ],
+      "es": [
+        "Consultadlo en cualquier momento desde el menú de juego.",
+        "La aplicación solo registra los objetivos básicos; tomad notas de vuestros hallazgos."
+      ]
+    },
+    "related": [
+      "app",
+      "in-game-menu",
+      "winning-losing"
+    ],
+    "detail": {
+      "en": [
+        "During the game, investigators can view their objective by accessing the in-game menu in the app.",
+        "The objective indicates what the investigator should be doing and/or how they can win the game.",
+        "The app will track only the basic objectives that investigators must accomplish to finish the scenario. Players are advised to take notes about their in-game findings as needed."
+      ],
+      "es": [
+        "Durante la partida, los investigadores pueden ver su objetivo accediendo al menú de juego de la aplicación.",
+        "El objetivo indica lo que deberían estar haciendo los investigadores y/o cómo pueden ganar la partida.",
+        "La aplicación solo registra los objetivos básicos que los investigadores deben cumplir para terminar el escenario. Se recomienda a los jugadores tomar notas de sus hallazgos durante la partida según lo necesiten."
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "save-quit",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "Save & Quit",
+      "es": "Guardar y salir"
+    },
+    "summary": {
+      "en": "Save from the in-game menu and resume later with Continue; only one save is kept.",
+      "es": "Guarda desde el menú de juego y reanuda más tarde con Continuar; solo se conserva una partida guardada."
+    },
+    "body": {
+      "en": [
+        "Write down your possessions, Damage, Horror and where figures, monsters and possessions are on the board.",
+        "The app records the map tiles and tokens itself.",
+        "Starting a new game overwrites the saved game."
+      ],
+      "es": [
+        "Anotad vuestras pertenencias, Daño, Horror y la posición en el tablero de figuras, monstruos y pertenencias.",
+        "La aplicación ya registra los módulos de tablero y las fichas.",
+        "Empezar una partida nueva sobrescribe la partida guardada."
+      ]
+    },
+    "related": [
+      "app",
+      "in-game-menu",
+      "setup"
+    ],
+    "detail": {
+      "en": [
+        "Players can save the progress of the current scenario and quit to the main menu. They can resume playing during another session.",
+        "A player can save and quit by selecting the option from the in-game menu in the app.",
+        {
+          "text": "If players intend to resume the game at a later time, they should record their possessions, Damage and Horror, and the positions of their figures, monsters, and possessions on the board.",
+          "items": [
+            "Map tiles and tokens on the board are recorded by the app."
+          ]
+        },
+        "Players can resume a saved game by selecting “Continue” from the main menu during setup.",
+        {
+          "text": "The app will keep record of only a single saved game at a time.",
+          "items": [
+            "Starting a new game will overwrite any previously saved game data."
+          ]
+        }
+      ],
+      "es": [
+        "Los jugadores pueden guardar el progreso del escenario actual y salir al menú principal. Pueden reanudar la partida en otra sesión.",
+        "Un jugador puede guardar y salir seleccionando esa opción en el menú de juego de la aplicación.",
+        {
+          "text": "Si los jugadores piensan reanudar la partida más adelante, deben anotar sus pertenencias, su Daño y Horror, y la posición en el tablero de sus figuras, los monstruos y las pertenencias.",
+          "items": [
+            "La aplicación registra los módulos de tablero y las fichas que hay en el tablero."
+          ]
+        },
+        "Los jugadores pueden reanudar una partida guardada seleccionando «Continuar» en el menú principal durante la preparación.",
+        {
+          "text": "La aplicación solo conserva una partida guardada a la vez.",
+          "items": [
+            "Empezar una partida nueva sobrescribe los datos de cualquier partida guardada anteriormente."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "app-screen",
+    "category": "app",
+    "expansion": "core",
+    "title": {
+      "en": "App Screen Anatomy",
+      "es": "Anatomía de la pantalla de la aplicación"
+    },
+    "summary": {
+      "en": "What each part of the in-game screen and of the monster menu does.",
+      "es": "Para qué sirve cada parte de la pantalla de juego y del menú de monstruo."
+    },
+    "body": {
+      "en": [
+        "In-game screen: map in the centre; menu, monster drawer and inventory buttons bottom-left; end phase button bottom-right; settings top-right.",
+        "Monster menu: opened by selecting a monster in the monster drawer; shows its health, ID icon and damage, with Attack and Evade buttons.",
+        "Use \"+\" and \"–\" in the monster menu to track the damage a monster has suffered."
+      ],
+      "es": [
+        "Pantalla de juego: mapa en el centro; botones de menú, cajón de monstruos e inventario abajo a la izquierda; botón de fin de la fase abajo a la derecha; ajustes arriba a la derecha.",
+        "Menú de monstruo: se abre al seleccionar un monstruo en el cajón de monstruos; muestra su Vida, su icono de ID y su daño, con los botones Atacar y Evitar.",
+        "Usa «+» y «–» en el menú de monstruo para anotar el daño que ha sufrido un monstruo."
+      ]
+    },
+    "related": [
+      "app",
+      "in-game-menu",
+      "monster-drawer",
+      "inventory",
+      "message-log",
+      "save-quit",
+      "attack-action",
+      "evade-check",
+      "monster"
+    ],
+    "detail": {
+      "en": [
+        {
+          "text": "In-game Interface: During the game, players will primarily interact with the in-game user interface.",
+          "items": [
+            "1. Map: The majority of the screen is the map. As players explore the scenario location and reveal more of the map, those tiles and the tokens on them will be displayed in the central area of the screen. Only those tokens players use the app to interact with are displayed on the map.",
+            "2. In-game Menu Button: A player can press this button to open the in-game menu at any time. From the in-game menu, players can consult the message log or save their scenario progress to resume play at a later time.",
+            "3. Monster Drawer Button: A player can press this button to open or close the monster drawer during the game. Monsters can be selected from the monster drawer to open the monster menu.",
+            "4. Inventory Button: A player can press this button to open or close the inventory during the game. When investigators find items that can be interacted with using the app, those items appear in the inventory.",
+            "5. Monster Drawer/Inventory: The monster drawer and inventory appear along the bottom of the screen when opened.",
+            "6. End Phase Button: A player can press this button to end the current phase and begin the next phase or round.",
+            "7. Settings Menu Button: A player can press this button to open the settings menu at any time."
+          ]
+        },
+        {
+          "text": "Monster Menu Interface: Selecting a monster from the monster drawer opens the monster menu for that monster. Players can use this menu to interact with monsters during the game.",
+          "items": [
+            "1. Name and Image: The name and image indicate which monster is selected. All information in the monster menu pertains to the selected monster.",
+            "2. Health: The monster's maximum health is displayed in the top-left corner of the screen.",
+            "3. ID Icon: The monster's ID icon (if it has one) is displayed beside the monster's image. This ID icon corresponds to the ID token placed on the monster figure's base.",
+            "4. Damage: The amount of damage the monster has suffered is displayed below its name. A player can use the \"+\" and \"–\" buttons to add or remove damage.",
+            "5. Attack Button: A player can press the attack button to attack the monster.",
+            "6. Evade Button: A player presses this button to generate an evade check when attempting to evade a monster.",
+            "7. Effect Panel: Effects relating to the monster appear in the panel to the right. Game effects appear here whenever a player attacks a monster, evades a monster, or the monster activates.",
+            "8. Monster Drawer: A player can select a monster by pressing its image in the monster drawer. The monster menu can be closed by pressing the image of the currently selected monster."
+          ]
+        }
+      ],
+      "es": [
+        {
+          "text": "Pantalla de juego: Durante la partida, los jugadores interactúan principalmente con la interfaz de la pantalla de juego.",
+          "items": [
+            "1. Mapa: La mayor parte de la pantalla es el mapa. A medida que los jugadores exploran el lugar del escenario y revelan más partes del mapa, esos módulos y las fichas que hay en ellos se muestran en la zona central de la pantalla. En el mapa solo se muestran las fichas con las que los jugadores interactúan mediante la aplicación.",
+            "2. Botón del menú de juego: Un jugador puede pulsar este botón para abrir el menú de juego en cualquier momento. Desde el menú de juego, los jugadores pueden consultar el historial de mensajes o guardar el progreso del escenario para reanudar la partida más adelante.",
+            "3. Botón del cajón de monstruos: Un jugador puede pulsar este botón para abrir o cerrar el cajón de monstruos durante la partida. Se pueden seleccionar monstruos en el cajón de monstruos para abrir el menú de monstruo.",
+            "4. Botón de inventario: Un jugador puede pulsar este botón para abrir o cerrar el inventario durante la partida. Cuando los investigadores encuentran objetos con los que se puede interactuar mediante la aplicación, esos objetos aparecen en el inventario.",
+            "5. Cajón de monstruos/inventario: El cajón de monstruos y el inventario aparecen a lo largo de la parte inferior de la pantalla cuando se abren.",
+            "6. Botón de fin de la fase: Un jugador puede pulsar este botón para terminar la fase actual y empezar la siguiente fase o ronda.",
+            "7. Botón del menú de ajustes: Un jugador puede pulsar este botón para abrir el menú de ajustes en cualquier momento."
+          ]
+        },
+        {
+          "text": "Menú de monstruo: Al seleccionar un monstruo en el cajón de monstruos se abre el menú de ese monstruo. Los jugadores pueden usar este menú para interactuar con los monstruos durante la partida.",
+          "items": [
+            "1. Nombre e imagen: El nombre y la imagen indican qué monstruo está seleccionado. Toda la información del menú de monstruo se refiere al monstruo seleccionado.",
+            "2. Vida: La Vida máxima del monstruo se muestra en la esquina superior izquierda de la pantalla.",
+            "3. Icono de ID: El icono de ID del monstruo (si lo tiene) se muestra junto a su imagen. Este icono de ID corresponde a la ficha de ID colocada en la peana de la figura del monstruo.",
+            "4. Daño: La cantidad de daño que ha sufrido el monstruo se muestra debajo de su nombre. Un jugador puede usar los botones «+» y «–» para añadir o quitar daño.",
+            "5. Botón Atacar: Un jugador puede pulsar el botón de ataque para atacar al monstruo.",
+            "6. Botón Evitar: Un jugador pulsa este botón para generar una tirada de evasión cuando intenta evitar a un monstruo.",
+            "7. Panel de efectos: Los efectos relacionados con el monstruo aparecen en el panel de la derecha. Aquí aparecen los efectos de juego cada vez que un jugador ataca a un monstruo, lo evita o el monstruo se activa.",
+            "8. Cajón de monstruos: Un jugador puede seleccionar un monstruo pulsando su imagen en el cajón de monstruos. El menú de monstruo se cierra pulsando la imagen del monstruo seleccionado en ese momento."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "doc": "rr",
+        "page": 20
+      },
+      {
+        "doc": "rr",
+        "page": 21
+      }
+    ]
+  }
+]

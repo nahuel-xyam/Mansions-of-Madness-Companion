@@ -1,0 +1,371 @@
+[
+  {
+    "id": "golden-rules",
+    "category": "general",
+    "expansion": "core",
+    "title": {
+      "en": "The Golden Rules",
+      "es": "Reglas de oro"
+    },
+    "summary": {
+      "en": "The Rules Reference is the final word, but component effects (cards, the app) override it.",
+      "es": "La Guía de referencia es la fuente definitiva, pero los efectos de los componentes (cartas, aplicación) prevalecen sobre ella."
+    },
+    "body": {
+      "en": [
+        "If the Rules Reference contradicts the Learn to Play booklet, the Rules Reference wins.",
+        "If a card or the app contradicts the Rules Reference, the card or app wins.",
+        "\"Cannot\" is absolute unless another effect specifically contradicts it.",
+        "Players are called \"investigators\" and make all decisions for the investigators they control."
+      ],
+      "es": [
+        "Si la Guía de referencia contradice el cuaderno Aprende a jugar, prevalece la Guía de referencia.",
+        "Si una carta o la aplicación contradice la Guía de referencia, prevalece la carta o la aplicación.",
+        "\"No puede\" es absoluto salvo que otro efecto lo contradiga específicamente.",
+        "A los jugadores se les llama \"investigadores\" y toman todas las decisiones de los investigadores que controlan."
+      ]
+    },
+    "related": [
+      "terminology",
+      "conflicts"
+    ],
+    "detail": {
+      "en": [
+        "The following rules are fundamental concepts on which all other rules and effects are built.",
+        "This Rules Reference is the definitive source of rules information. If something in this reference contradicts the Learn to Play booklet, this reference takes precedence.",
+        "Effects of components, such as cards or the app, sometimes contradict rules found in this reference. In such a case, the component’s effect takes precedence.",
+        "If an effect uses the word “cannot,” that effect is absolute unless another effect specifically contradicts it.",
+        "During the game, players control and are referred to as “investigators.” A player makes all decisions and manipulates all game components for the investigator or investigators he controls."
+      ],
+      "es": [
+        "Las siguientes reglas son conceptos fundamentales sobre los que se construyen todas las demás reglas y efectos.",
+        "Esta Guía de referencia es la fuente definitiva de información sobre las reglas. Si algo de esta guía contradice el cuaderno Aprende a jugar, prevalece esta guía.",
+        "Los efectos de los componentes, como las cartas o la aplicación, a veces contradicen reglas de esta guía. En ese caso, prevalece el efecto del componente.",
+        "Si un efecto usa las palabras «no puede», ese efecto es absoluto salvo que otro efecto lo contradiga específicamente.",
+        "Durante la partida, los jugadores controlan a los «investigadores» y se les llama así. Cada jugador toma todas las decisiones y maneja todos los componentes de juego del investigador o los investigadores que controla."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 2 }
+    ]
+  },
+  {
+    "id": "terminology",
+    "category": "general",
+    "expansion": "core",
+    "title": {
+      "en": "Terminology",
+      "es": "Terminología"
+    },
+    "summary": {
+      "en": "\"Can\" gives an option during normal play; \"may\" is an optional effect resolved immediately or not at all.",
+      "es": "\"Puede\" (can) da una opción durante el juego normal; \"puede\" (may) es un efecto opcional que se resuelve en el acto o se pierde."
+    },
+    "body": {
+      "en": [
+        "\"Can\": an option the investigator could choose during the normal course of play (e.g. performing an action).",
+        "\"May\": the investigator can resolve the effect immediately if he chooses; if he declines, the effect ends."
+      ],
+      "es": [
+        "\"Puede\" (en inglés can): una opción que el investigador podría elegir durante el desarrollo normal de la partida (p. ej., realizar una acción).",
+        "\"Puede\" (en inglés may): el investigador puede resolver el efecto inmediatamente si quiere; si no lo hace, el efecto termina."
+      ]
+    },
+    "related": [
+      "golden-rules",
+      "movement"
+    ],
+    "detail": {
+      "en": [
+        "Effects in Mansions of Madness use the words “can” and “may” in specific ways.",
+        {
+          "text": "An effect that uses the word “can” grants an investigator an option that he could choose during the normal course of play.",
+          "items": [
+            "For example, the effect “An investigator can perform the attack action to attack a monster in his space or within range” gives an investigator the option to perform the attack action as one of his two actions during his turn."
+          ]
+        },
+        {
+          "text": "An effect that uses the word “may” allows an investigator to immediately resolve that effect if he so chooses. Effects that use the word “may” are optional.",
+          "items": [
+            "For example, the effect “You may move 1 space into the explored area” allows the investigator to move immediately as part of the effect. If he chooses not to, the effect ends, and he can no longer perform that movement unless another effect allows him to do so."
+          ]
+        }
+      ],
+      "es": [
+        "Los efectos de Las Mansiones de la Locura usan las palabras inglesas «can» y «may» (ambas se traducen como «puede») de formas específicas.",
+        {
+          "text": "Un efecto que usa la palabra «can» (puede, como opción disponible) concede al investigador una opción que podría elegir durante el desarrollo normal de la partida.",
+          "items": [
+            "Por ejemplo, el efecto «Un investigador puede realizar la acción de ataque para atacar a un monstruo en su espacio o a su alcance» da al investigador la opción de realizar la acción de ataque como una de sus dos acciones durante su turno."
+          ]
+        },
+        {
+          "text": "Un efecto que usa la palabra «may» (puede, como efecto inmediato) permite al investigador resolver ese efecto inmediatamente si así lo decide. Los efectos que usan la palabra «may» son opcionales.",
+          "items": [
+            "Por ejemplo, el efecto «Puedes moverte 1 espacio hacia la zona explorada» permite al investigador moverse inmediatamente como parte del efecto. Si decide no hacerlo, el efecto termina y ya no puede realizar ese movimiento salvo que otro efecto se lo permita."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 2 }
+    ]
+  },
+  {
+    "id": "conflicts",
+    "category": "general",
+    "expansion": "core",
+    "title": {
+      "en": "Conflicts",
+      "es": "Conflictos"
+    },
+    "summary": {
+      "en": "Investigators decide as a group; if they can't agree, a random investigator decides.",
+      "es": "Los investigadores deciden en grupo; si no se ponen de acuerdo, decide un investigador al azar."
+    },
+    "body": {
+      "en": [
+        "If an effect has more than one possible outcome, the investigators as a group choose the outcome.",
+        "If several effects happen at the same time, the investigators as a group choose the order.",
+        "If they cannot reach a group decision, an investigator chosen at random decides."
+      ],
+      "es": [
+        "Si un efecto tiene más de un desenlace posible, los investigadores deciden en grupo el resultado.",
+        "Si varios efectos ocurren a la vez, los investigadores deciden en grupo el orden.",
+        "Si no logran ponerse de acuerdo, decide un investigador elegido al azar."
+      ]
+    },
+    "related": [
+      "golden-rules",
+      "random"
+    ],
+    "detail": {
+      "en": [
+        "During the game, some game effects may lead to conflicts within the game or between the investigators.",
+        "It is possible for a game effect to have more than one possible outcome. In such a case, investigators as a group determine the outcome of that effect.",
+        "It is possible for multiple game effects to occur at the same time. In such a case, investigators as a group determine the order in which those effects are resolved.",
+        "It is possible that investigators have differing intentions and goals. If this prevents investigators from reaching a decision as a group, the decision is determined by an investigator chosen at random."
+      ],
+      "es": [
+        "Durante la partida, algunos efectos de juego pueden provocar conflictos dentro del juego o entre los investigadores.",
+        "Es posible que un efecto de juego tenga más de un desenlace posible. En ese caso, los investigadores deciden en grupo el resultado de dicho efecto.",
+        "Es posible que varios efectos de juego ocurran al mismo tiempo. En ese caso, los investigadores deciden en grupo el orden en que se resuelven dichos efectos.",
+        "Es posible que los investigadores tengan intenciones y objetivos diferentes. Si esto les impide tomar una decisión en grupo, la decisión la toma un investigador elegido al azar."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 2 }
+    ]
+  },
+  {
+    "id": "component-limitations",
+    "category": "general",
+    "expansion": "core",
+    "title": {
+      "en": "Component Limitations",
+      "es": "Límites de los componentes"
+    },
+    "summary": {
+      "en": "Clues, Darkness and Fire are unlimited; everything else is limited to the components in the box.",
+      "es": "Las Pistas, la Oscuridad y el Fuego son ilimitados; todo lo demás se limita a los componentes de la caja."
+    },
+    "body": {
+      "en": [
+        "If you run out of Clue, Darkness or Fire tokens, track them on paper or with a coin.",
+        "All other components are limited to the quantities provided."
+      ],
+      "es": [
+        "Si se acaban las fichas de Pista, Oscuridad o Fuego, se anotan en papel o con una moneda.",
+        "Todos los demás componentes se limitan a las cantidades incluidas."
+      ]
+    },
+    "related": [
+      "clues",
+      "darkness",
+      "fire"
+    ],
+    "detail": {
+      "en": [
+        "Clues, Darkness, and Fire are not limited by the number of components provided. If there are no remaining tokens of the needed type, track those tokens on paper or with a small object such as a coin.",
+        "All other components are limited by the quantities provided."
+      ],
+      "es": [
+        "Las Pistas, la Oscuridad y el Fuego no están limitados por el número de componentes incluidos. Si no quedan fichas del tipo necesario, se lleva la cuenta de esas fichas en papel o con un objeto pequeño, como una moneda.",
+        "Todos los demás componentes están limitados por las cantidades incluidas."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 2 }
+    ]
+  },
+  {
+    "id": "setup",
+    "category": "general",
+    "expansion": "core",
+    "title": {
+      "en": "Setup",
+      "es": "Preparación de la partida"
+    },
+    "summary": {
+      "en": "Prepare decks, tiles, monsters and tokens, then let the app guide scenario, investigators and starting board.",
+      "es": "Prepara mazos, módulos, monstruos y fichas; después la aplicación guía el escenario, los investigadores y el tablero inicial."
+    },
+    "body": {
+      "en": [
+        "Shuffle the Damage and Horror decks facedown; sort Common Item, Unique Item, Spell and Condition cards alphabetically, faceup.",
+        "Organize map tiles by size, check each monster figure has its token, and sort tokens into pools.",
+        "In the app, enable your products (More → My Collection), then choose a scenario (New Game) or Continue a saved game.",
+        "Choose investigators (a solo player controls two) and share out the starting possessions as you like.",
+        "Read the prologue and place tiles, figures and tokens as the app says; it then starts the first investigator phase."
+      ],
+      "es": [
+        "Baraja boca abajo los mazos de Daño y Horror; ordena alfabéticamente y boca arriba las cartas de Objeto común, Objeto único, Hechizo y Estado.",
+        "Organiza los módulos de tablero por tamaño, comprueba que cada figura de monstruo tenga su ficha y separa las fichas en reservas.",
+        "En la aplicación, activa tus productos (Más → Mi colección) y elige un escenario (Nueva partida) o reanuda una partida guardada (Continuar).",
+        "Elegid investigadores (un jugador en solitario controla dos) y repartid las pertenencias iniciales como queráis.",
+        "Leed el prólogo y colocad módulos, figuras y fichas según indique la aplicación; después empieza la primera fase de los Investigadores."
+      ]
+    },
+    "related": [
+      "collection-manager",
+      "save-quit",
+      "investigator",
+      "possessions",
+      "investigator-phase"
+    ],
+    "detail": {
+      "en": [
+        "Before playing each game, perform the following steps in order.",
+        {
+          "text": "1. Create Card Decks: Separate the Investigator cards from all other cards. They will be used later during setup. Then separate all other cards into decks by card type.",
+          "items": [
+            "Shuffle the Damage and Horror decks individually and place them facedown in the central play area.",
+            "Organize the cards in the Common Item, Unique Item, Spell, and Condition decks alphabetically and place them faceup within reach of all players. This will make it easier to find cards when they are needed during the game."
+          ]
+        },
+        "2. Organize Map Tiles: Gather all map tiles and organize them by tile size. This will make it easier to find tiles when needed during the game.",
+        "3. Organize Monsters: Make sure that each monster figure has a matching token slotted into its base.",
+        "4. Create Token Pools: Separate all non-monster tokens into pools by token type.",
+        "5. Update Collection: Run the Mansions of Madness app. From the main menu, select \"More\" and then \"My Collection.\" Ensure that all products and expansions players want to play with are enabled. To enable a product or expansion, a player selects the specific product and presses \"Disabled.\" Pressing \"Enabled\" will disable a selected product.",
+        {
+          "text": "6. Choose Scenario: From the main menu, select “New Game.” Players as a group decide which story to play and input their selection in the app.",
+          "items": [
+            "Alternately, players may resume a saved game by selecting “Continue” from the main menu. In such a case, the app loads the saved game state as it was as of the most recent save. See \"Save & Quit\" on page 16."
+          ]
+        },
+        {
+          "text": "7. Choose Investigators: Each player chooses an investigator, taking the card and figure for that investigator. Then input the selected investigators in the app. Hereafter, players will be referred to as “investigators.”",
+          "items": [
+            "If playing with only a single player, that player chooses two investigators and controls both of them.",
+            "The cards and figures belonging to the unused investigators are returned to the game box."
+          ]
+        },
+        {
+          "text": "8. Gain Starting Possessions: Investigators as a group gain the specific Common Items, Spells, or other possessions as instructed by the app.",
+          "items": [
+            "These possessions may be distributed among the investigators however they decide."
+          ]
+        },
+        {
+          "text": "9. Read Prologue and Reveal Entrance: Perform the following steps to complete setup:",
+          "items": [
+            "A. Read aloud the scenario’s prologue as shown by the app. The story’s prologue may provide hints at what is to come.",
+            "B. Place the starting map tile or tiles and the investigators' figures as instructed by the app.",
+            "C. Place features, Search tokens, and Explore tokens on the game board as instructed by the app.",
+            "D. Perform any other steps as instructed by the app.",
+            "When setup is complete, the app will automatically progress to the first round’s investigator phase."
+          ]
+        }
+      ],
+      "es": [
+        "Antes de cada partida, realiza los siguientes pasos en orden.",
+        {
+          "text": "1. Crear los mazos de cartas: Separa las cartas de Investigador del resto de cartas; se usarán más adelante durante la preparación. Después separa todas las demás cartas en mazos según su tipo.",
+          "items": [
+            "Baraja por separado los mazos de Daño y de Horror y colócalos boca abajo en la zona de juego central.",
+            "Ordena alfabéticamente las cartas de los mazos de Objetos comunes, Objetos únicos, Hechizos y Estados y colócalas boca arriba al alcance de todos los jugadores. Así será más fácil encontrar las cartas cuando se necesiten durante la partida."
+          ]
+        },
+        "2. Organizar los módulos de tablero: Reúne todos los módulos de tablero y organízalos por tamaño. Así será más fácil encontrarlos cuando se necesiten durante la partida.",
+        "3. Organizar los monstruos: Comprueba que cada figura de monstruo tenga encajada en su peana la ficha correspondiente.",
+        "4. Crear las reservas de fichas: Separa todas las fichas que no sean de monstruo en reservas según su tipo.",
+        "5. Actualizar la colección: Inicia la aplicación de Las Mansiones de la Locura. En el menú principal, selecciona «Más» y después «Mi colección». Comprueba que estén activados todos los productos y expansiones con los que los jugadores quieran jugar. Para activar un producto o expansión, el jugador selecciona ese producto y pulsa «Desactivado». Pulsar «Activado» desactiva el producto seleccionado.",
+        {
+          "text": "6. Elegir un escenario: En el menú principal, selecciona «Nueva partida». Los jugadores deciden en grupo qué historia jugar e introducen su elección en la aplicación.",
+          "items": [
+            "Como alternativa, los jugadores pueden reanudar una partida guardada seleccionando «Continuar» en el menú principal. En ese caso, la aplicación carga el estado de la partida tal como estaba en el último guardado. Consulta «Guardar y salir» en la página 16."
+          ]
+        },
+        {
+          "text": "7. Elegir a los investigadores: Cada jugador elige un investigador y coge su carta y su figura. Después introducid en la aplicación los investigadores elegidos. A partir de aquí, a los jugadores se les llama «investigadores».",
+          "items": [
+            "Si juega un único jugador, este elige dos investigadores y controla a ambos.",
+            "Las cartas y figuras de los investigadores que no se usan se devuelven a la caja del juego."
+          ]
+        },
+        {
+          "text": "8. Recibir las pertenencias iniciales: Los investigadores, en grupo, reciben los Objetos comunes, Hechizos u otras pertenencias concretas que indique la aplicación.",
+          "items": [
+            "Los investigadores pueden repartirse estas pertenencias como decidan."
+          ]
+        },
+        {
+          "text": "9. Leer el prólogo y revelar la entrada: Realiza los siguientes pasos para completar la preparación:",
+          "items": [
+            "A. Lee en voz alta el prólogo del escenario que muestra la aplicación. El prólogo de la historia puede dar pistas sobre lo que está por venir.",
+            "B. Coloca el módulo o los módulos de tablero iniciales y las figuras de los investigadores según indique la aplicación.",
+            "C. Coloca en el tablero los elementos, las fichas de Búsqueda y las fichas de Exploración según indique la aplicación.",
+            "D. Realiza cualquier otro paso que indique la aplicación.",
+            "Cuando la preparación termina, la aplicación pasa automáticamente a la fase de los Investigadores de la primera ronda."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 3 }
+    ]
+  },
+  {
+    "id": "random",
+    "category": "general",
+    "expansion": "core",
+    "title": {
+      "en": "Random",
+      "es": "Aleatorio"
+    },
+    "summary": {
+      "en": "A random outcome is decided purely by chance, with every outcome equally likely.",
+      "es": "Un resultado aleatorio se decide únicamente por azar, y todos los resultados tienen la misma probabilidad."
+    },
+    "body": {
+      "en": [
+        "Random investigator: roll a die with one side per investigator, or play rock-paper-scissors.",
+        "Random Item: roll a die with one side per Item, or shuffle the cards and have another player pick one without looking."
+      ],
+      "es": [
+        "Investigador aleatorio: tirad un dado asignando una cara a cada investigador, o jugad a piedra, papel o tijera.",
+        "Objeto aleatorio: tira un dado asignando una cara a cada Objeto, o baraja las cartas y que otro jugador elija una sin mirar."
+      ]
+    },
+    "related": [
+      "conflicts",
+      "possessions",
+      "dice"
+    ],
+    "detail": {
+      "en": [
+        "Some effects have a random outcome. An effect that uses the word \"random\" has its outcome decided entirely by chance. All possible outcomes of an effect are given the same chance of occurring. Some examples are given below:",
+        "To determine a random investigator, a player could roll a die where each side corresponds to a different investigator. Alternately, all investigators could play rock-paper-scissors.",
+        "If an effect causes an investigator to drop a random Item, he could roll a die where each side corresponds to a different Item. Alternately, he could shuffle the cards and have another player select one without looking."
+      ],
+      "es": [
+        "Algunos efectos tienen un resultado aleatorio. Un efecto que usa la palabra «aleatorio» decide su resultado totalmente por azar. Todos los resultados posibles de un efecto tienen la misma probabilidad de ocurrir. A continuación se dan algunos ejemplos:",
+        "Para determinar un investigador aleatorio, un jugador podría tirar un dado en el que cada cara corresponda a un investigador distinto. Como alternativa, todos los investigadores podrían jugar a piedra, papel o tijera.",
+        "Si un efecto obliga a un investigador a soltar un Objeto aleatorio, este podría tirar un dado en el que cada cara corresponda a un Objeto distinto. Como alternativa, podría barajar las cartas y pedir a otro jugador que elija una sin mirar."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 15 }
+    ]
+  }
+]

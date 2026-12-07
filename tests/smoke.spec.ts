@@ -50,6 +50,24 @@ test('rules search works across languages and opens a detail page', async ({ pag
   await expect(page).toHaveURL(/#\/rules\/(?!evade-check)/)
 })
 
+test('a rule switches to the full Rules Reference text, and the choice is remembered', async ({ page }, info) => {
+  const es = isEs(info.project.use.locale)
+  await page.goto('./#/rules/attack-action')
+  const toggle = page.locator('.rule-view')
+  await expect(toggle.getByRole('button', { name: es ? 'Resumen' : 'Summary' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.locator('.rule-full')).toHaveCount(0)
+  await toggle.getByRole('button', { name: es ? 'Detallado' : 'Detailed' }).click()
+  const full = page.locator('.rule-full')
+  await expect(full).toContainText(es ? /Elegir el tipo de ataque/i : /Select Attack Type/i)
+  await expect(full.locator('.detail-list .detail-list').first()).toBeVisible() // nested sub-cases
+  await expect(full).toContainText(es ? /Guía de referencia.*p\. 4/ : /Rules Reference.*p\. 4/)
+  // Remembered after a reload and on another rule
+  await page.reload()
+  await expect(page.locator('.rule-full')).toBeVisible()
+  await page.goto('./#/rules/move-action')
+  await expect(page.locator('.rule-full')).toBeVisible()
+})
+
 test('monsters: sort, trait filter and expanding a row', async ({ page }) => {
   await page.goto('./#/monsters')
   await expect(page.locator('.monster')).toHaveCount(40)
@@ -165,7 +183,8 @@ test('expansion rules follow the collection (including rules shared by several p
   await page.getByRole('searchbox').fill('rift')
   await expect(page.locator('.rule-title', { hasText: /^(Rift|Brecha Dimensional)/ })).toHaveCount(0)
   await page.getByRole('searchbox').fill('moving tiles')
-  await expect(page.locator('.rule-row')).toHaveCount(1)
+  const movingTiles = page.locator('.rule-title', { hasText: /^(Moving Tiles|Desplazamiento de Módulos)/ })
+  await expect(movingTiles).toHaveCount(1)
 
   // Disable the other two: Moving Tiles is gone too
   await page.goto('./#/settings')
@@ -174,7 +193,7 @@ test('expansion rules follow the collection (including rules shared by several p
   }
   await page.goto('./#/rules')
   await page.getByRole('searchbox').fill('moving tiles')
-  await expect(page.locator('.rule-row')).toHaveCount(0)
+  await expect(movingTiles).toHaveCount(0)
 })
 
 test('turn guide: a toggle switches between the two phases, with links to the rules', async ({ page }) => {

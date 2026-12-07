@@ -38,6 +38,7 @@
     "cardsDesc": "Objetos, hechizos y estados"
   },
   "categories": {
+    "general": "Generales",
     "turn": "Ronda y fases",
     "actions": "Acciones",
     "tests": "Tiradas y dados",
@@ -45,6 +46,7 @@
     "damage": "Daño y Horror",
     "cards": "Cartas",
     "board": "Tablero y elementos",
+    "app": "La aplicación",
     "faq": "Dudas resueltas"
   },
   "monster": {
@@ -115,6 +117,23 @@
       "outdoor": "Exterior",
       "trapdoor-indoor": "Trampilla, interior",
       "trapdoor-outdoor": "Trampilla, exterior"
+    },
+    "view": {
+      "label": "Vista de la regla",
+      "summary": "Resumen",
+      "detail": "Detallado"
+    },
+    "source": "Fuente",
+    "page": "p. {{page}}",
+    "unofficialEs": "Traducción propia de la app del texto oficial en inglés (no es la Guía de referencia oficial en español).",
+    "sources": {
+      "rr": "Guía de referencia (Rules Reference)",
+      "btt": "Reglas de Más allá del Umbral",
+      "soa": "Reglas de Calles de Arkham",
+      "sot": "Reglas de El Santuario del Crepúsculo",
+      "hj": "Reglas de Viajes Escalofriantes",
+      "pots": "Reglas de La Senda de la Serpiente",
+      "ck": "Reglas del Kit de conversión"
     }
   },
   "scenario": {
