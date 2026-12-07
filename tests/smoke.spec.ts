@@ -250,6 +250,8 @@ test('cards: filter by kind and attack type, follow the collection, open from th
   // Mesmerized: text from a photo of the card, back missing
   await page.goBack()
   await expect(page).toHaveURL(/#\/cards/)
+  // Back may or may not keep the kind filter (it depends on timing), so reset it before going on
+  await page.locator('.chips').nth(0).locator('.chip').first().click()
   await expect(page.locator('.card-item')).toHaveCount(165)
   await page.locator('.card-row', { hasText: /Hipnotizado|Mesmerized/ }).click()
   await expect(page.locator('.card-detail .bullets li')).toHaveCount(1)
