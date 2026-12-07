@@ -3,13 +3,15 @@ import { Link, useParams } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { BackButton, Chip, ExpansionTag, SearchBox } from '../components/bits'
 import { useCollection } from '../collection'
-import { ruleArt, ruleAvailable, ruleById, rules } from '../data'
+import { ruleArt, ruleAvailable, ruleById, rules, ruleSearchText } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { RuleCategory } from '../types'
 import { GameText } from '../components/GameText'
+import { RuleText } from '../components/RuleText'
+import { useRuleView } from '../ruleView'
 
-const CATEGORIES: RuleCategory[] = ['turn', 'actions', 'tests', 'monsters', 'damage', 'cards', 'board', 'faq']
+const CATEGORIES: RuleCategory[] = ['general', 'turn', 'actions', 'tests', 'monsters', 'damage', 'cards', 'board', 'app', 'faq']
 
 export function Rules() {
   const { t } = useTranslation()
@@ -19,12 +21,12 @@ export function Rules() {
   const [category, setCategory] = useState<RuleCategory | 'all'>('all')
 
   const list = useMemo(() => {
-    const other = lang === 'es' ? 'en' : 'es'
     return rules
       .filter((r) => ruleAvailable(r, has))
       .filter((r) => category === 'all' || r.category === category)
-      // Search both languages, so English terms work in Spanish mode and vice versa.
-      .filter((r) => matches(query, r.title[lang], r.summary[lang], ...r.body[lang], r.title[other]))
+      // Titles and aliases in both languages, so English terms work in Spanish mode and vice versa;
+      // the full text too, so a word that only appears in the detailed view still finds the rule.
+      .filter((r) => matches(query, ...ruleSearchText(r, lang)))
       .sort((a, b) => loc(a.title).localeCompare(loc(b.title), lang))
   }, [query, category, lang, has, loc])
 
@@ -62,6 +64,7 @@ export function RuleDetail() {
   const { t } = useTranslation()
   const { lang, loc } = useLang()
   const { has } = useCollection()
+  const { view, setView } = useRuleView()
   const rule = ruleById[id]
   if (!rule) return <div className="page"><BackButton /><p className="empty">{t('common.noResults')}</p></div>
   const art = ruleArt(rule.id)
@@ -86,9 +89,30 @@ export function RuleDetail() {
           ))}
         </div>
       )}
-      <ul className="bullets">
-        {rule.body[lang].map((line, i) => <li key={i}><GameText text={line} /></li>)}
-      </ul>
+      {rule.detail && (
+        <div className="segmented rule-view" role="group" aria-label={t('rule.view.label')}>
+          {(['summary', 'detail'] as const).map((v) => (
+            <button key={v} className={view === v ? 'active' : ''} aria-pressed={view === v} onClick={() => setView(v)}>
+              {t(`rule.view.${v}`)}
+            </button>
+          ))}
+        </div>
+      )}
+      {rule.detail && view === 'detail' ? (
+        <section className="rule-full">
+          <RuleText items={rule.detail[lang]} />
+          {rule.sources && (
+            <p className="source">
+              {t('rule.source')}: {rule.sources.map((s) => `${t(`rule.sources.${s.doc}`)} ${t('rule.page', { page: s.page })}`).join(' · ')}
+            </p>
+          )}
+          {lang === 'es' && <p className="note">⚠ {t('rule.unofficialEs')}</p>}
+        </section>
+      ) : (
+        <ul className="bullets">
+          {rule.body[lang].map((line, i) => <li key={i}><GameText text={line} /></li>)}
+        </ul>
+      )}
       {rule.related.some((r) => ruleById[r] && ruleAvailable(ruleById[r], has)) && (
         <section className="related">
           <h3>{t('common.related')}</h3>

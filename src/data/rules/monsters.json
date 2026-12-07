@@ -1,0 +1,331 @@
+[
+  {
+    "id": "evade-check",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Evade Check",
+      "es": "Tirada de Evasión"
+    },
+    "summary": {
+      "en": "Needed to leave a monster's space voluntarily or take any action other than attack or move.",
+      "es": "Necesaria para salir voluntariamente del espacio de un monstruo o hacer cualquier acción que no sea atacar o moverse."
+    },
+    "body": {
+      "en": [
+        "Evade only the monster in your space with the highest awareness (green value); on a tie, choose one.",
+        "Select it in the monster drawer and press \"Evade\".",
+        "Failing usually makes you forfeit the action; if moving, you lose the rest of your movement.",
+        "Involuntary movement out of the space does not need an evade check."
+      ],
+      "es": [
+        "Solo evitas al monstruo de tu espacio con mayor Percepción (valor verde); si hay empate, eliges uno.",
+        "Selecciónalo en el Cajón de monstruos y pulsa \"Evitar\".",
+        "Si fallas, normalmente renuncias a la acción; si te movías, pierdes el resto del movimiento.",
+        "El movimiento involuntario fuera del espacio no requiere tirada de evasión."
+      ]
+    },
+    "related": [
+      "monster",
+      "forfeit",
+      "move-action",
+      "movement",
+      "monster-drawer",
+      "restraint"
+    ],
+    "detail": {
+      "en": [
+        "If an investigator in a monster's space attempts to move out of the monster's space voluntarily or perform any action other than the attack action or move action, that investigator must resolve an evade check against the monster in his space. He does so by following these steps:",
+        {
+          "text": "1. Determine Monster: The investigator must evade only the monster in his space with the highest awareness—the green value in the top-right corner of the monster token.",
+          "items": [
+            "If multiple monsters in his space have the highest awareness, he chooses one of them."
+          ]
+        },
+        {
+          "text": "2. Resolve Evade Check: The investigator selects the monster from the monster drawer. Then he presses \"Evade\" and resolves the effect as instructed by the app.",
+          "items": [
+            "Any effects generated from this selection are part of the investigator's evade check.",
+            "An evade check may cause an investigator to forfeit his action."
+          ]
+        },
+        "An investigator that moves out of a monster's space involuntarily does not resolve an evade check."
+      ],
+      "es": [
+        "Si un investigador que está en el espacio de un monstruo intenta salir voluntariamente de ese espacio o realizar cualquier acción que no sea la acción de ataque o la acción de movimiento, debe resolver una tirada de evasión contra el monstruo de su espacio. Para ello sigue estos pasos:",
+        {
+          "text": "1. Determinar el monstruo: El investigador solo debe evitar al monstruo de su espacio con mayor Percepción, el valor verde de la esquina superior derecha de la ficha del monstruo.",
+          "items": [
+            "Si varios monstruos de su espacio empatan a mayor Percepción, elige uno de ellos."
+          ]
+        },
+        {
+          "text": "2. Resolver la tirada de evasión: El investigador selecciona al monstruo en el Cajón de monstruos. Después pulsa \"Evitar\" y resuelve el efecto según las instrucciones de la aplicación.",
+          "items": [
+            "Cualquier efecto generado por esta selección forma parte de la tirada de evasión del investigador.",
+            "Una tirada de evasión puede hacer que el investigador renuncie a su acción."
+          ]
+        },
+        "Un investigador que sale involuntariamente del espacio de un monstruo no resuelve una tirada de evasión."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 8 }
+    ]
+  },
+  {
+    "id": "horror-check",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Horror Check",
+      "es": "Tirada de Horror"
+    },
+    "summary": {
+      "en": "In the horror step, check against the monster within range with the highest horror (blue).",
+      "es": "En el paso de Horror, tira contra el monstruo a tu alcance con mayor Horror (azul)."
+    },
+    "body": {
+      "en": [
+        "Range is up to 3 spaces and does not need line of sight, but is blocked by walls and doors.",
+        "On a tie for highest horror, choose one. Select it in the monster drawer and follow the app.",
+        "If several investigators face the same monster, they all resolve the same check.",
+        "No monster within range: no horror check."
+      ],
+      "es": [
+        "El alcance es de hasta 3 espacios y no necesita línea de visión, pero lo bloquean paredes y puertas.",
+        "Si hay empate a mayor Horror, eliges uno. Selecciónalo en el Cajón de monstruos y sigue la aplicación.",
+        "Si varios investigadores se enfrentan al mismo monstruo, todos resuelven la misma tirada.",
+        "Sin monstruos al alcance no hay tirada de Horror."
+      ]
+    },
+    "related": [
+      "range",
+      "horror-step",
+      "mythos-phase",
+      "monster",
+      "monster-drawer",
+      "damage-horror"
+    ],
+    "detail": {
+      "en": [
+        "During the horror step of the mythos phase, each investigator resolves a horror check against a monster within range. He does so by following these steps:",
+        {
+          "text": "1. Determine Monster: The investigator must resolve a horror check against only the monster within range with the highest horror rating—the blue value in the bottom-right corner of the front of the monster's token.",
+          "items": [
+            "If multiple monsters within range have the highest horror rating, he chooses one of them."
+          ]
+        },
+        {
+          "text": "2. Resolve Horror Check: The investigator selects the monster from the monster drawer and resolves the effect as instructed by the app.",
+          "items": [
+            "Any effects generated from this selection are part of the investigator's horror check.",
+            "A horror check typically causes an investigator to suffer Horror."
+          ]
+        }
+      ],
+      "es": [
+        "Durante el paso de Horror de la fase de los Mitos, cada investigador resuelve una tirada de Horror contra un monstruo a su alcance. Para ello sigue estos pasos:",
+        {
+          "text": "1. Determinar el monstruo: El investigador solo debe resolver una tirada de Horror contra el monstruo a su alcance con la puntuación de Horror más alta, el valor azul de la esquina inferior derecha del anverso de la ficha del monstruo.",
+          "items": [
+            "Si varios monstruos a su alcance empatan a mayor puntuación de Horror, elige uno de ellos."
+          ]
+        },
+        {
+          "text": "2. Resolver la tirada de Horror: El investigador selecciona al monstruo en el Cajón de monstruos y resuelve el efecto según las instrucciones de la aplicación.",
+          "items": [
+            "Cualquier efecto generado por esta selección forma parte de la tirada de Horror del investigador.",
+            "Una tirada de Horror normalmente hace que el investigador sufra Horror."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 10 }
+    ]
+  },
+  {
+    "id": "monster",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Monsters",
+      "es": "Monstruos"
+    },
+    "summary": {
+      "en": "Awareness (green) for evading, Horror (blue) for horror checks, Brawn (red) for barricades and pushes.",
+      "es": "Percepción (verde) para evadir, Horror (azul) para tiradas de Horror, Agresividad (roja) para obstrucciones y empujones."
+    },
+    "body": {
+      "en": [
+        "When a monster spawns, place it as the app says; if one of the same type is already on the board, put the ID token the app shows on its base.",
+        "Monsters activate in the monster step: they move toward investigators and attack.",
+        "A monster's health is shown in the top corner of its monster menu in the app; at that much damage it is defeated and set aside.",
+        "Some monsters have abilities on the back of their token: aquatic, flying, phasing, unstoppable."
+      ],
+      "es": [
+        "Cuando aparece un monstruo, colócalo como indique la aplicación; si ya hay otro del mismo tipo en el tablero, pon en su peana la ficha de identificación que muestre la aplicación.",
+        "Los monstruos se activan en el paso de monstruos: se mueven hacia los investigadores y atacan.",
+        "La Vida del monstruo aparece en la esquina superior de su menú en la aplicación; con ese daño es derrotado y se aparta.",
+        "Algunos monstruos tienen capacidades en el reverso de su ficha: acuático, volador, incorpóreo, imparable."
+      ]
+    },
+    "related": [
+      "monster-traits",
+      "monster-step",
+      "monster-drawer",
+      "evade-check",
+      "horror-check",
+      "horror-step",
+      "attack-action",
+      "movement",
+      "app"
+    ],
+    "detail": {
+      "en": [
+        "\"Monster\" refers to a monster's token, figure, its corresponding ID token if it has one, and the digital representation in the app.",
+        {
+          "text": "When an effect spawns a monster, place a copy of that monster as indicated by the effect.",
+          "items": [
+            "If another monster of the same type is already present on the board, the app will indicate an ID token. Place the indicated ID token on the monster's base."
+          ]
+        },
+        "Monsters activate during the monster step of the mythos phase. During a monster's activation, it will move toward and attack investigators.",
+        "Some monsters have abilities on the back of their tokens—such as aquatic or flying.",
+        {
+          "text": "During the horror step of the mythos phase, each investigator must resolve a horror check against one monster within range.",
+          "items": [
+            "If an investigator is within range of multiple monsters, he resolves a horror check against only the monster with the highest horror rating—the blue value in the bottom-right corner of the front of the monster's token."
+          ]
+        },
+        "An investigator can attack a monster using the attack action.",
+        {
+          "text": "If an investigator in a monster's space attempts to move out of the monster's space voluntarily or perform any action other than the attack action or move action, that investigator must resolve an evade check against the monster in his space.",
+          "items": [
+            "If an investigator is in a space containing multiple monsters, he resolves an evade check against only the monster with the highest awareness—the green value in the top-right corner of the front of the monster's token."
+          ]
+        },
+        "A monster's brawn—the red value in the bottom-right corner of the back of the monster's token—is referenced by various effects.",
+        {
+          "text": "If a monster suffers damage equal to its health—the value shown in the top corner of the monster menu—that monster is defeated and discarded.",
+          "items": [
+            "When a monster is discarded, it is set aside until it is used by another effect."
+          ]
+        }
+      ],
+      "es": [
+        "\"Monstruo\" se refiere a la ficha de un monstruo, su miniatura, su ficha de identificación correspondiente si la tiene y su representación digital en la aplicación.",
+        {
+          "text": "Cuando un efecto hace aparecer un monstruo, coloca una copia de ese monstruo como indique el efecto.",
+          "items": [
+            "Si ya hay en el tablero otro monstruo del mismo tipo, la aplicación indicará una ficha de identificación. Coloca la ficha de identificación indicada en la peana del monstruo."
+          ]
+        },
+        "Los monstruos se activan durante el paso de monstruos de la fase de los Mitos. Durante su activación, un monstruo se moverá hacia los investigadores y los atacará.",
+        "Algunos monstruos tienen capacidades en el reverso de su ficha, como acuático o volador.",
+        {
+          "text": "Durante el paso de Horror de la fase de los Mitos, cada investigador debe resolver una tirada de Horror contra un monstruo a su alcance.",
+          "items": [
+            "Si un investigador está al alcance de varios monstruos, solo resuelve una tirada de Horror contra el monstruo con la puntuación de Horror más alta, el valor azul de la esquina inferior derecha del anverso de la ficha del monstruo."
+          ]
+        },
+        "Un investigador puede atacar a un monstruo mediante la acción de ataque.",
+        {
+          "text": "Si un investigador que está en el espacio de un monstruo intenta salir voluntariamente de ese espacio o realizar cualquier acción que no sea la acción de ataque o la acción de movimiento, debe resolver una tirada de evasión contra el monstruo de su espacio.",
+          "items": [
+            "Si un investigador está en un espacio con varios monstruos, solo resuelve una tirada de evasión contra el monstruo con mayor Percepción, el valor verde de la esquina superior derecha del anverso de la ficha del monstruo."
+          ]
+        },
+        "Diversos efectos hacen referencia a la Agresividad del monstruo, el valor rojo de la esquina inferior derecha del reverso de su ficha.",
+        {
+          "text": "Si un monstruo sufre tanto daño como su Vida (el valor que aparece en la esquina superior del menú de monstruo), es derrotado y descartado.",
+          "items": [
+            "Cuando se descarta un monstruo, se aparta hasta que otro efecto lo utilice."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 12 }
+    ]
+  },
+  {
+    "id": "monster-step",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Monster Step",
+      "es": "Paso de monstruos"
+    },
+    "summary": {
+      "en": "Second step of the mythos phase: the app gives instructions to activate each monster.",
+      "es": "Segundo paso de la fase de los Mitos: la aplicación da instrucciones para activar a cada monstruo."
+    },
+    "body": {
+      "en": [
+        "Resolve each monster's activation as the app instructs (it usually moves toward investigators and attacks).",
+        "When all monsters have been activated, the app moves on to the horror step by itself."
+      ],
+      "es": [
+        "Resuelve la activación de cada monstruo según indique la aplicación (normalmente se mueve hacia los investigadores y ataca).",
+        "Cuando se han activado todos los monstruos, la aplicación pasa sola al paso de Horror."
+      ]
+    },
+    "related": [
+      "mythos-phase",
+      "event-step",
+      "horror-step",
+      "monster",
+      "app"
+    ],
+    "detail": {
+      "en": [
+        "The monster step is the second of three steps that are resolved during each mythos phase.",
+        "During the monster step, the app will generate a set of instructions for activating each monster to be resolved by the investigators.",
+        "When all monsters have been activated, the app will automatically progress to the horror step."
+      ],
+      "es": [
+        "El paso de monstruos es el segundo de los tres pasos que se resuelven en cada fase de los Mitos.",
+        "Durante el paso de monstruos, la aplicación genera una serie de instrucciones para activar a cada monstruo, que los investigadores deben resolver.",
+        "Cuando se han activado todos los monstruos, la aplicación pasa automáticamente al paso de Horror."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 13 }
+    ]
+  },
+  {
+    "id": "monster-traits",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Monster Abilities",
+      "es": "Capacidades de Monstruos"
+    },
+    "summary": {
+      "en": "Aquatic, Flying, Phasing and Unstoppable change how monsters move.",
+      "es": "Acuático, Volador, Incorpóreo e Imparable cambian cómo se mueven los monstruos."
+    },
+    "body": {
+      "en": [
+        "Aquatic: can move through impassable borders that represent water.",
+        "Flying: can move through impassable borders.",
+        "Phasing: can move through impassable borders and walls.",
+        "Unstoppable: converts all Investigations {investigation} into Successes {success} when trying to destroy a Barricade."
+      ],
+      "es": [
+        "Acuático: puede atravesar bordes infranqueables que representan agua.",
+        "Volador: puede atravesar bordes infranqueables.",
+        "Incorpóreo: puede atravesar bordes infranqueables y paredes.",
+        "Imparable: convierte todas las Investigaciones {investigation} en Éxitos {success} al intentar destruir una Obstrucción."
+      ]
+    },
+    "related": [
+      "monster",
+      "barricade",
+      "movement",
+      "impassable-border"
+    ]
+  }
+]

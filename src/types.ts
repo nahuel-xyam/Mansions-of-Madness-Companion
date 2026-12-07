@@ -41,7 +41,13 @@ export interface Investigator {
   esVerified: boolean
 }
 
-export type RuleCategory = 'turn' | 'actions' | 'tests' | 'monsters' | 'damage' | 'cards' | 'board' | 'faq'
+export type RuleCategory = 'general' | 'turn' | 'actions' | 'tests' | 'monsters' | 'damage' | 'cards' | 'board' | 'app' | 'faq'
+
+/** A paragraph, or a step with its sub-cases (nested as deep as the rulebook goes). */
+export type DetailItem = string | { text: string; items: DetailItem[] }
+
+/** Rulebooks a rule's full text comes from: Rules Reference, each expansion's rules sheet, Conversion Kit. */
+export type SourceDoc = 'rr' | 'btt' | 'soa' | 'sot' | 'hj' | 'pots' | 'ck'
 
 export interface Rule {
   id: string
@@ -53,6 +59,12 @@ export interface Rule {
   summary: Localized
   body: LocalizedList
   related: string[]
+  /** Full rulebook text, same structure in both languages. Shown in the "detailed" view. */
+  detail?: Record<Lang, DetailItem[]>
+  /** Where the full text comes from, for settling disputes at the table. */
+  sources?: { doc: SourceDoc; page: number }[]
+  /** Rulebook topics folded into this entry (e.g. Pick Up and Drop in Possessions), for search. */
+  aliases?: Localized[]
 }
 
 export interface Scenario {
