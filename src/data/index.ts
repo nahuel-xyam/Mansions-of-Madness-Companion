@@ -6,6 +6,7 @@ import investigatorsJson from './investigators.json'
 import monstersJson from './monsters.json'
 import scenariosJson from './scenarios.json'
 import turnJson from './turn.json'
+import { titleRank } from '../lib/text'
 
 export const expansions = expansionsJson as Expansion[]
 export const monsters = monstersJson as Monster[]
@@ -74,4 +75,10 @@ export function ruleArt(id: string): { src: string; variant?: RuleArtVariant }[]
   const base = `../assets/official/features/${id}`
   if (artFiles[`${base}.webp`]) return [{ src: artFiles[`${base}.webp`] }]
   return RULE_ART_VARIANTS.filter((v) => artFiles[`${base}-${v}.webp`]).map((v) => ({ src: artFiles[`${base}-${v}.webp`], variant: v }))
+}
+
+/** How well a query matches a rule's title in either language (0 = exact); a grouped topic (alias) ranks just below. */
+export function ruleRank(query: string, r: Rule): number {
+  const aliases = (r.aliases ?? []).flatMap((a) => [a.en, a.es])
+  return Math.min(titleRank(query, r.title.en, r.title.es), titleRank(query, ...aliases) + 0.5)
 }

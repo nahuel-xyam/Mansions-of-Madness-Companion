@@ -50,6 +50,17 @@ test('rules search works across languages and opens a detail page', async ({ pag
   await expect(page).toHaveURL(/#\/rules\/(?!evade-check)/)
 })
 
+test('search puts the best title match first', async ({ page }) => {
+  await page.goto('./#/rules')
+  await page.getByRole('searchbox').fill('fire')
+  // Fire itself first, ahead of Set Fire Action and the rules that only mention fire (in either language)
+  await expect(page.locator('.rule-row .rule-title').first()).toHaveText(/^(Fire|Fuego)/)
+  await page.getByRole('searchbox').fill('set fire')
+  await expect(page.locator('.rule-row .rule-title').first()).toHaveText(/^(Set Fire Action|Prender Fuego)/)
+  await page.goto('./#/search?q=fire')
+  await expect(page.locator('.search-hit').first()).toContainText(/Fire|Fuego/)
+})
+
 test('a rule switches to the full Rules Reference text, and the choice is remembered', async ({ page }, info) => {
   const es = isEs(info.project.use.locale)
   await page.goto('./#/rules/attack-action')
