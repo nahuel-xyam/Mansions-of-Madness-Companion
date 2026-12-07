@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { BackButton, Chip, ExpansionTag, SearchBox } from '../components/bits'
 import { useCollection } from '../collection'
-import { ruleArt, ruleAvailable, ruleById, rules, ruleSearchText } from '../data'
+import { ruleArt, ruleAvailable, ruleById, ruleRank, rules, ruleSearchText } from '../data'
 import { useLang } from '../i18n'
 import { matches } from '../lib/text'
 import type { RuleCategory } from '../types'
@@ -27,7 +27,10 @@ export function Rules() {
       // Titles and aliases in both languages, so English terms work in Spanish mode and vice versa;
       // the full text too, so a word that only appears in the detailed view still finds the rule.
       .filter((r) => matches(query, ...ruleSearchText(r, lang)))
-      .sort((a, b) => loc(a.title).localeCompare(loc(b.title), lang))
+      // Best title match first (so "fire" puts Fire above the rules that only mention it), then A–Z
+      .map((r) => ({ r, rank: ruleRank(query, r) }))
+      .sort((a, b) => a.rank - b.rank || loc(a.r.title).localeCompare(loc(b.r.title), lang))
+      .map(({ r }) => r)
   }, [query, category, lang, has, loc])
 
   return (
