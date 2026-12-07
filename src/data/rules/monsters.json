@@ -1,0 +1,128 @@
+[
+  {
+    "id": "evade-check",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Evade Check",
+      "es": "Tirada de Evasión"
+    },
+    "summary": {
+      "en": "Needed to leave a monster's space or take any action other than attack or move.",
+      "es": "Necesaria para salir del espacio de un monstruo o hacer cualquier acción que no sea atacar o moverse."
+    },
+    "body": {
+      "en": [
+        "Evade only the monster in your space with the highest awareness (green value).",
+        "Select it in the monster drawer and press \"Evade\".",
+        "Failing usually makes you forfeit the action; if moving, you lose the rest of your movement.",
+        "Involuntary movement out of the space does not need an evade check."
+      ],
+      "es": [
+        "Solo evitas al monstruo de tu espacio con mayor Percepción (valor verde).",
+        "Selecciónalo en el Cajón de monstruos y pulsa \"Evitar\".",
+        "Si fallas, normalmente renuncias a la acción; si te movías, pierdes el resto del movimiento.",
+        "El movimiento involuntario fuera del espacio no requiere tirada de evasión."
+      ]
+    },
+    "related": [
+      "monster",
+      "move-action",
+      "movement",
+      "restraint"
+    ]
+  },
+  {
+    "id": "horror-check",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Horror Check",
+      "es": "Tirada de Horror"
+    },
+    "summary": {
+      "en": "In the horror step, check against the monster within range with the highest horror (blue).",
+      "es": "En el paso de Horror, tira contra el monstruo a tu alcance con mayor Horror (azul)."
+    },
+    "body": {
+      "en": [
+        "Range is up to 3 spaces and does not need line of sight, but is blocked by walls and doors.",
+        "If several investigators face the same monster, they all resolve the same check.",
+        "No monster within range: no horror check."
+      ],
+      "es": [
+        "El alcance es de hasta 3 espacios y no necesita línea de visión, pero lo bloquean paredes y puertas.",
+        "Si varios investigadores se enfrentan al mismo monstruo, todos resuelven la misma tirada.",
+        "Sin monstruos al alcance no hay tirada de Horror."
+      ]
+    },
+    "related": [
+      "range",
+      "mythos-phase",
+      "monster"
+    ]
+  },
+  {
+    "id": "monster",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Monsters",
+      "es": "Monstruos"
+    },
+    "summary": {
+      "en": "Awareness (green) for evading, Horror (blue) for horror checks, Brawn (red) for barricades and pushes.",
+      "es": "Percepción (verde) para evadir, Horror (azul) para tiradas de Horror, Agresividad (roja) para obstrucciones y empujones."
+    },
+    "body": {
+      "en": [
+        "Monsters activate in the monster step: they move toward investigators and attack.",
+        "A monster's health is shown in the monster menu in the app; at that much damage it is defeated.",
+        "Some monsters have abilities on the back of their token: aquatic, flying, phasing, unstoppable."
+      ],
+      "es": [
+        "Los monstruos se activan en el paso de monstruos: se mueven hacia los investigadores y atacan.",
+        "La Vida del monstruo aparece en su menú en la aplicación; con ese daño es derrotado.",
+        "Algunos monstruos tienen capacidades en el reverso de su ficha: acuático, volador, incorpóreo, imparable."
+      ]
+    },
+    "related": [
+      "monster-traits",
+      "evade-check",
+      "horror-check",
+      "attack-action"
+    ]
+  },
+  {
+    "id": "monster-traits",
+    "category": "monsters",
+    "expansion": "core",
+    "title": {
+      "en": "Monster Abilities",
+      "es": "Capacidades de Monstruos"
+    },
+    "summary": {
+      "en": "Aquatic, Flying, Phasing and Unstoppable change how monsters move.",
+      "es": "Acuático, Volador, Incorpóreo e Imparable cambian cómo se mueven los monstruos."
+    },
+    "body": {
+      "en": [
+        "Aquatic: can move through impassable borders that represent water.",
+        "Flying: can move through impassable borders.",
+        "Phasing: can move through impassable borders and walls.",
+        "Unstoppable: converts all Investigations {investigation} into Successes {success} when trying to destroy a Barricade."
+      ],
+      "es": [
+        "Acuático: puede atravesar bordes infranqueables que representan agua.",
+        "Volador: puede atravesar bordes infranqueables.",
+        "Incorpóreo: puede atravesar bordes infranqueables y paredes.",
+        "Imparable: convierte todas las Investigaciones {investigation} en Éxitos {success} al intentar destruir una Obstrucción."
+      ]
+    },
+    "related": [
+      "monster",
+      "barricade",
+      "movement"
+    ]
+  }
+]

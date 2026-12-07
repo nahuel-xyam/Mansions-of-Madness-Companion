@@ -1,0 +1,132 @@
+[
+  {
+    "id": "test",
+    "category": "tests",
+    "expansion": "core",
+    "title": {
+      "en": "Attribute Test",
+      "es": "Tirada de Atributo"
+    },
+    "summary": {
+      "en": "Roll dice equal to the attribute ± modifiers; each Success {success} counts.",
+      "es": "Lanza tantos dados como el atributo ± modificadores; cada Éxito {success} cuenta."
+    },
+    "body": {
+      "en": [
+        "Dice pool = printed attribute, plus or minus the test modifier and other effects. Minimum 1 die.",
+        "After rolling, reroll or convert results (e.g., spend Clues to turn Investigations {investigation} into Successes {success}).",
+        "Your result is the number of Successes {success}. A number after a semicolon is the difficulty you need.",
+        "\"Negates\": each Success {success} prevents 1 Damage or 1 Horror."
+      ],
+      "es": [
+        "Reserva de dados = atributo impreso, más o menos el modificador y otros efectos. Mínimo 1 dado.",
+        "Tras tirar, puedes repetir o convertir resultados (por ejemplo, gastar Pistas para convertir Investigaciones {investigation} en Éxitos {success}).",
+        "Tu resultado es la cantidad de Éxitos {success}. Un número tras un punto y coma es la dificultad necesaria.",
+        "\"Anula\": cada Éxito {success} evita 1 de Daño o 1 de Horror."
+      ]
+    },
+    "related": [
+      "dice",
+      "clues",
+      "improvements"
+    ]
+  },
+  {
+    "id": "dice",
+    "category": "tests",
+    "expansion": "core",
+    "title": {
+      "en": "Dice",
+      "es": "Dados"
+    },
+    "summary": {
+      "en": "8-sided: 3 Successes {success}, 2 Investigations {investigation} (magnifying glass), 3 blanks.",
+      "es": "8 caras: 3 Éxitos {success}, 2 Investigaciones {investigation} (lupa), 3 en blanco."
+    },
+    "body": {
+      "en": [
+        "Chance of a Success {success} per die is 3/8 (37.5%); converting Investigations {investigation} with Clues, up to 5/8 (62.5%).",
+        "If you need more dice than available, roll, note results and roll again."
+      ],
+      "es": [
+        "Probabilidad de Éxito {success} por dado: 3/8 (37,5 %); convirtiendo Investigaciones {investigation} con Pistas, hasta 5/8 (62,5 %).",
+        "Si necesitas más dados de los que hay, tira, anota y vuelve a tirar."
+      ]
+    },
+    "related": [
+      "test",
+      "clues"
+    ]
+  },
+  {
+    "id": "clues",
+    "category": "tests",
+    "expansion": "core",
+    "title": {
+      "en": "Clues",
+      "es": "Pistas"
+    },
+    "summary": {
+      "en": "Spend them to convert Investigations {investigation} into Successes {success} during a test, or for extra puzzle steps.",
+      "es": "Se gastan para convertir Investigaciones {investigation} en Éxitos {success} en una tirada o para hacer pasos extra de rompecabezas."
+    },
+    "body": {
+      "en": [
+        "When you gain a Clue, take the token and place it in your play area.",
+        "Clues are not possessions: they cannot be dropped or traded unless an effect allows it.",
+        "While resolving a test, you may discard any number of Clues to convert the same number of Investigations {investigation} into Successes {success}.",
+        "While attempting a puzzle, you may discard any number of Clues to perform the same number of additional puzzle steps.",
+        "Discarded Clues go back to the Clue pool.",
+        "You cannot spend Clues while in Darkness (unless the Darkness is ignored)."
+      ],
+      "es": [
+        "Cuando ganas una Pista, coges la ficha y la colocas en tu zona de juego.",
+        "Las Pistas no son pertenencias: no se pueden soltar ni intercambiar salvo que un efecto lo permita.",
+        "Al resolver una tirada, puedes descartar cualquier cantidad de Pistas para convertir la misma cantidad de Investigaciones {investigation} en Éxitos {success}.",
+        "Al intentar un rompecabezas, puedes descartar cualquier cantidad de Pistas para realizar la misma cantidad de pasos adicionales.",
+        "Las Pistas descartadas vuelven a la reserva de Pistas.",
+        "No puedes gastar Pistas en un espacio con Oscuridad (salvo que se ignore)."
+      ]
+    },
+    "related": [
+      "test",
+      "puzzle",
+      "darkness",
+      "dice"
+    ]
+  },
+  {
+    "id": "puzzle",
+    "category": "tests",
+    "expansion": "core",
+    "title": {
+      "en": "Puzzles",
+      "es": "Rompecabezas"
+    },
+    "summary": {
+      "en": "Puzzle steps = the indicated attribute; spend Clues for extra steps.",
+      "es": "Pasos de rompecabezas = el atributo indicado; gasta Pistas para pasos extra."
+    },
+    "body": {
+      "en": [
+        "Slide: swap two adjacent pieces to rebuild the image.",
+        "Lock: slide pieces along their orientation until the goal piece exits on the right.",
+        "Code: guess the code; Success {success} = right piece in the right place, Investigation {investigation} = right piece in the wrong place.",
+        "Progress is saved when you close an unsolved puzzle. Other investigators can give advice."
+      ],
+      "es": [
+        "Mosaico: intercambia dos piezas adyacentes para reconstruir la imagen.",
+        "Mecanismo: desliza piezas en su orientación hasta que la pieza objetivo salga por la derecha.",
+        "Código: adivina el código; Éxito {success} = pieza correcta en su sitio, Investigación {investigation} = pieza correcta en otro sitio.",
+        "El progreso se guarda al cerrar un rompecabezas sin resolver. Los demás investigadores pueden aconsejar."
+      ]
+    },
+    "related": [
+      "clues",
+      "darkness",
+      "tower-puzzle",
+      "line-puzzle",
+      "ring-puzzle"
+    ]
+  }
+]

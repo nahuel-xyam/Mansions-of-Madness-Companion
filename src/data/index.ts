@@ -1,18 +1,18 @@
-import type { Card, Expansion, ExpansionId, Investigator, Monster, Rule, Scenario, TurnStep } from '../types'
+import type { Card, DetailItem, Expansion, ExpansionId, Investigator, Lang, Monster, Rule, Scenario, TurnStep } from '../types'
 import cardTextsJson from './card-texts.json'
 import cardsJson from './cards.json'
 import expansionsJson from './expansions.json'
 import investigatorsJson from './investigators.json'
 import monstersJson from './monsters.json'
-import rulesExpansionsJson from './rules-expansions.json'
-import rulesJson from './rules.json'
 import scenariosJson from './scenarios.json'
 import turnJson from './turn.json'
 
 export const expansions = expansionsJson as Expansion[]
 export const monsters = monstersJson as Monster[]
 export const investigators = investigatorsJson as Investigator[]
-export const rules = [...rulesJson, ...rulesExpansionsJson] as Rule[]
+// One file per category of core rules, plus expansions.json for the expansions' rules sheets.
+const ruleFiles = import.meta.glob<Rule[]>('./rules/*.json', { eager: true, import: 'default' })
+export const rules = Object.values(ruleFiles).flat()
 export const scenarios = scenariosJson as Scenario[]
 export const turnSteps = turnJson as TurnStep[]
 // cards.json is generated from the Steam app (names only); card-texts.json is written by hand.
@@ -22,6 +22,22 @@ export const cards = (cardsJson as Card[]).map((c) => ({ ...c, ...cardTexts[c.id
 export const expansionById = Object.fromEntries(expansions.map((e) => [e.id, e])) as Record<ExpansionId, Expansion>
 /** A rule is shown if the user owns its expansion or any other product that uses it. */
 export const ruleAvailable = (r: Rule, has: (id: ExpansionId) => boolean) => has(r.expansion) || (r.alsoIn ?? []).some(has)
+
+function flatten(items: DetailItem[]): string[] {
+  return items.flatMap((i) => (typeof i === 'string' ? [i] : [i.text, ...flatten(i.items)]))
+}
+
+/** Everything searchable in a rule: titles and aliases in both languages, the rest in the current one. */
+export function ruleSearchText(r: Rule, lang: Lang): string[] {
+  return [
+    r.title.en,
+    r.title.es,
+    ...(r.aliases ?? []).flatMap((a) => [a.en, a.es]),
+    r.summary[lang],
+    ...r.body[lang],
+    ...flatten(r.detail?.[lang] ?? []),
+  ]
+}
 
 export const ruleById = Object.fromEntries(rules.map((r) => [r.id, r])) as Record<string, Rule>
 

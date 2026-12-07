@@ -1,0 +1,205 @@
+[
+  {
+    "id": "range",
+    "category": "board",
+    "expansion": "core",
+    "title": {
+      "en": "Range",
+      "es": "Alcance"
+    },
+    "summary": {
+      "en": "\"Within range\" means up to 3 spaces away.",
+      "es": "\"Al alcance\" significa hasta 3 espacios de distancia."
+    },
+    "body": {
+      "en": [
+        "Counted through impassable borders, but not through walls, doors or Secret Passages unless an effect allows it.",
+        "It does not need to be a straight line."
+      ],
+      "es": [
+        "Se cuenta a través de bordes infranqueables, pero no a través de paredes, puertas ni Pasadizos secretos salvo que un efecto lo permita.",
+        "No necesita ser en línea recta."
+      ]
+    },
+    "related": [
+      "horror-check",
+      "attack-action",
+      "secret-passage"
+    ]
+  },
+  {
+    "id": "movement",
+    "category": "board",
+    "expansion": "core",
+    "title": {
+      "en": "Movement",
+      "es": "Movimiento"
+    },
+    "summary": {
+      "en": "One space at a time; never through walls, impassable borders or barricaded doors.",
+      "es": "De a un espacio; nunca a través de paredes, bordes infranqueables ni puertas obstruidas."
+    },
+    "body": {
+      "en": [
+        "Voluntary movement uses \"may\" or \"up to\"; leaving a monster's space voluntarily requires an evade check.",
+        "When moved \"to\" a specific space, the component is placed there directly, ignoring what is in between."
+      ],
+      "es": [
+        "El movimiento voluntario usa \"puede\" o \"hasta\"; salir voluntariamente del espacio de un monstruo requiere tirada de evasión.",
+        "Cuando algo se mueve \"a\" un espacio concreto, se coloca directamente ahí, ignorando lo que haya en medio."
+      ]
+    },
+    "related": [
+      "move-action",
+      "evade-check",
+      "barricade",
+      "water",
+      "moving-tiles"
+    ]
+  },
+  {
+    "id": "barricade",
+    "category": "board",
+    "expansion": "core",
+    "title": {
+      "en": "Barricade",
+      "es": "Obstrucción"
+    },
+    "summary": {
+      "en": "As an action, block or unblock a door or Secret Passage from the Barricade's space.",
+      "es": "Como acción, bloquea o desbloquea una puerta o Pasadizo secreto desde el espacio de la Obstrucción."
+    },
+    "body": {
+      "en": [
+        "Nobody can move through a blocked door or Secret Passage.",
+        "From the other side: as an action, test Strength {strength}; with 2+ Successes {success}, move it away and you may step through.",
+        "A monster trying to pass rolls dice equal to its brawn: with 2+ Successes {success} the Barricade is discarded and it moves; otherwise it forfeits its movement."
+      ],
+      "es": [
+        "Nadie puede atravesar una puerta o Pasadizo secreto obstruido.",
+        "Desde el otro lado: como acción, haz una tirada de Fuerza {strength}; con 2 o más Éxitos {success} la retiras y puedes pasar.",
+        "Un monstruo que intenta pasar tira tantos dados como su Agresividad: con 2 o más Éxitos {success} se descarta la Obstrucción y se mueve; si no, pierde su movimiento."
+      ]
+    },
+    "related": [
+      "movement",
+      "monster-traits"
+    ]
+  },
+  {
+    "id": "darkness",
+    "category": "board",
+    "expansion": "core",
+    "title": {
+      "en": "Darkness",
+      "es": "Oscuridad"
+    },
+    "summary": {
+      "en": "You cannot spend Clues in a space with Darkness.",
+      "es": "No puedes gastar Pistas en un espacio con Oscuridad."
+    },
+    "body": {
+      "en": [
+        "Ignored in or adjacent to a space with a Light Source or Fire. Light passes through doors, not walls.",
+        "Darkness cannot be placed in a space that already has Darkness."
+      ],
+      "es": [
+        "Se ignora en un espacio con Fuente de luz o Fuego, o adyacente a él. La luz atraviesa puertas, no paredes.",
+        "No se puede colocar Oscuridad en un espacio que ya tenga Oscuridad."
+      ]
+    },
+    "related": [
+      "clues",
+      "fire"
+    ]
+  },
+  {
+    "id": "fire",
+    "category": "board",
+    "expansion": "core",
+    "title": {
+      "en": "Fire",
+      "es": "Fuego"
+    },
+    "summary": {
+      "en": "Entering or acting in Fire: 1 facedown Damage. Spreads each mythos phase.",
+      "es": "Entrar o actuar en un espacio con Fuego: 1 Daño boca abajo. Se propaga cada fase de los Mitos."
+    },
+    "body": {
+      "en": [
+        "You suffer 1 facedown Damage when you move into Fire, perform a non-move action in it, or forfeit an action in it.",
+        "Monsters suffer 1 damage when they start their activation in or move into Fire.",
+        "Extinguish: as an action, test Agility {agility}; each Success {success} discards 1 Fire in your space or a space you move into this round.",
+        "Spread: at the start of each mythos phase place 1 Fire adjacent to an existing Fire (just one, regardless of how many fires)."
+      ],
+      "es": [
+        "Sufres 1 Daño boca abajo al entrar en Fuego, al realizar en él una acción que no sea moverte o al renunciar a una acción en él.",
+        "Los monstruos sufren 1 de daño si empiezan su activación en Fuego o entran en él.",
+        "Apagar: como acción, haz una tirada de Agilidad {agility}; cada Éxito {success} descarta 1 Fuego de tu espacio o de uno al que entres esta ronda.",
+        "Propagación: al principio de cada fase de los Mitos se coloca 1 Fuego adyacente a uno existente (solo uno, haya los focos que haya)."
+      ]
+    },
+    "related": [
+      "set-fire-action",
+      "darkness",
+      "mythos-phase",
+      "water",
+      "overgrowth"
+    ]
+  },
+  {
+    "id": "secret-passage",
+    "category": "board",
+    "expansion": "core",
+    "title": {
+      "en": "Secret Passage",
+      "es": "Pasadizo Secreto"
+    },
+    "summary": {
+      "en": "Every space with a Secret Passage is adjacent to every other one.",
+      "es": "Cada espacio con Pasadizo secreto es adyacente a todos los demás que tengan uno."
+    },
+    "body": {
+      "en": [
+        "Investigators and monsters can move through unless it is blocked by a Barricade.",
+        "Range cannot be counted through a Secret Passage.",
+        "In the app, a Secret Passage may be drawn as a trapdoor; it works the same."
+      ],
+      "es": [
+        "Investigadores y monstruos pueden atravesarlo salvo que esté obstruido.",
+        "El alcance no se cuenta a través de un Pasadizo secreto.",
+        "En la app, un Pasadizo secreto puede aparecer como una trampilla; funciona igual."
+      ]
+    },
+    "related": [
+      "range",
+      "barricade"
+    ]
+  },
+  {
+    "id": "sight-token",
+    "category": "board",
+    "expansion": "core",
+    "title": {
+      "en": "Sight Token",
+      "es": "Ficha de Vistazo"
+    },
+    "summary": {
+      "en": "Inspecting a Sight token does not cost an action.",
+      "es": "Inspeccionar una ficha de Vistazo no cuesta una acción."
+    },
+    "body": {
+      "en": [
+        "Usually placed on a space edge. Resolve it as the app instructs.",
+        "Explore and Sight tokens are two sides of the same token."
+      ],
+      "es": [
+        "Suele colocarse en el borde de un espacio. Resuélvela como indique la aplicación.",
+        "Las fichas de Exploración y de Vistazo son las dos caras de la misma ficha."
+      ]
+    },
+    "related": [
+      "explore-action"
+    ]
+  }
+]

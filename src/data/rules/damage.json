@@ -1,0 +1,120 @@
+[
+  {
+    "id": "damage-horror",
+    "category": "damage",
+    "expansion": "core",
+    "title": {
+      "en": "Damage & Horror",
+      "es": "Daño y Horror"
+    },
+    "summary": {
+      "en": "Draw from the Damage/Horror deck; faceup unless stated otherwise.",
+      "es": "Se roba del mazo de Daño/Horror; boca arriba salvo que se indique lo contrario."
+    },
+    "body": {
+      "en": [
+        "\"Resolve Immediately\" cards are resolved at once (usually then flipped facedown). \"Keep Faceup\" cards apply a constant effect.",
+        "When told to flip cards faceup, pick them at random from your facedown ones.",
+        "When you may discard one, choose a faceup card or a random facedown one; discarded cards are shuffled back into the deck."
+      ],
+      "es": [
+        "Las cartas \"Resolver inmediatamente\" se resuelven al momento (normalmente se ponen boca abajo después). Las de \"Mantener boca arriba\" tienen un efecto continuo.",
+        "Si debes poner cartas boca arriba, elígelas al azar entre las que tengas boca abajo.",
+        "Si puedes descartar una, elige una boca arriba o una al azar boca abajo; las descartadas se barajan de nuevo en el mazo."
+      ]
+    },
+    "related": [
+      "wounded",
+      "insane"
+    ]
+  },
+  {
+    "id": "wounded",
+    "category": "damage",
+    "expansion": "core",
+    "title": {
+      "en": "Wounded",
+      "es": "Herido"
+    },
+    "summary": {
+      "en": "Damage ≥ health: gain the Wounded Condition and discard facedown Damage.",
+      "es": "Daño ≥ Vida: adquieres el estado Herido y descartas el Daño boca abajo."
+    },
+    "body": {
+      "en": [
+        "Count both faceup and facedown Damage.",
+        "While Wounded you cannot perform the move action more than once per round.",
+        "If a Wounded investigator reaches their health in Damage again, they are eliminated."
+      ],
+      "es": [
+        "Cuentan las cartas de Daño boca arriba y boca abajo.",
+        "Estando Herido no puedes realizar la acción de movimiento más de una vez por ronda.",
+        "Si un investigador Herido vuelve a acumular tanto Daño como su Vida, queda eliminado."
+      ]
+    },
+    "related": [
+      "damage-horror",
+      "eliminated",
+      "insane"
+    ]
+  },
+  {
+    "id": "insane",
+    "category": "damage",
+    "expansion": "core",
+    "title": {
+      "en": "Insane",
+      "es": "Loco"
+    },
+    "summary": {
+      "en": "Horror ≥ sanity: gain the Insane Condition and discard facedown Horror.",
+      "es": "Horror ≥ Cordura: adquieres el estado Loco y descartas el Horror boca abajo."
+    },
+    "body": {
+      "en": [
+        "You may read the back of your Insane card but must keep it secret; it may change how you win or lose.",
+        "Each Insane card needs a minimum number of players (bottom-right of the back); if there are fewer, draw another.",
+        "If an Insane investigator reaches their sanity in Horror again, they are eliminated."
+      ],
+      "es": [
+        "Puedes leer el reverso de tu carta Loco, pero debes mantenerlo en secreto; puede cambiar cómo ganas o pierdes.",
+        "Cada carta Loco requiere un mínimo de jugadores (abajo a la derecha del reverso); si hay menos, coge otra.",
+        "Si un investigador Loco vuelve a acumular tanto Horror como su Cordura, queda eliminado."
+      ]
+    },
+    "related": [
+      "damage-horror",
+      "eliminated",
+      "wounded",
+      "agendas"
+    ]
+  },
+  {
+    "id": "eliminated",
+    "category": "damage",
+    "expansion": "core",
+    "title": {
+      "en": "Eliminated",
+      "es": "Eliminado"
+    },
+    "summary": {
+      "en": "Drop all possessions and remove your figure; the rest have until the end of the next investigator phase.",
+      "es": "Sueltas todas tus pertenencias y retiras tu miniatura; el resto tiene hasta el final de la siguiente fase de los Investigadores."
+    },
+    "body": {
+      "en": [
+        "If the investigation is not complete by then, select \"Investigator Eliminated\" in the in-game menu: everyone loses.",
+        "If all investigators are eliminated, the game ends immediately."
+      ],
+      "es": [
+        "Si para entonces no se completó la investigación, seleccionad \"Investigador eliminado\" en el menú de juego: todos pierden.",
+        "Si todos los investigadores son eliminados, la partida termina de inmediato."
+      ]
+    },
+    "related": [
+      "wounded",
+      "insane",
+      "winning-losing"
+    ]
+  }
+]

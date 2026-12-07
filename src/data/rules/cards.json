@@ -1,0 +1,88 @@
+[
+  {
+    "id": "conditions",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Conditions",
+      "es": "Estados"
+    },
+    "summary": {
+      "en": "Effects that say \"become…\" give you a Condition card, faceup.",
+      "es": "Los efectos que dicen \"adquiere el estado…\" te dan una carta de Estado boca arriba."
+    },
+    "body": {
+      "en": [
+        "You cannot have multiple copies of the same Condition.",
+        "Double-sided Conditions: take a random copy and do not look at the back unless an effect allows it."
+      ],
+      "es": [
+        "No puedes tener varias copias del mismo Estado.",
+        "Estados de dos caras: coge una copia al azar y no mires el reverso salvo que un efecto lo permita."
+      ]
+    },
+    "related": [
+      "wounded",
+      "insane",
+      "lost-in-time-space"
+    ]
+  },
+  {
+    "id": "possessions",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Possessions & Items",
+      "es": "Pertenencias y Objetos"
+    },
+    "summary": {
+      "en": "Common Items, Unique Items and Spells are possessions; nothing else is.",
+      "es": "Los Objetos comunes, Objetos únicos y Hechizos son pertenencias; nada más lo es."
+    },
+    "body": {
+      "en": [
+        "Possessions can be dropped, picked up or traded.",
+        "You can look at the back of a double-sided Item any time; while flipped, the back replaces the front.",
+        "Keep the Item decks sorted alphabetically."
+      ],
+      "es": [
+        "Las pertenencias se pueden soltar, recoger o intercambiar.",
+        "Puedes mirar el reverso de un Objeto de dos caras cuando quieras; mientras está girado, el reverso sustituye al anverso.",
+        "Mantén los mazos de Objetos ordenados alfabéticamente."
+      ]
+    },
+    "related": [
+      "trade-action",
+      "spells",
+      "key-token",
+      "elixirs"
+    ]
+  },
+  {
+    "id": "spells",
+    "category": "cards",
+    "expansion": "core",
+    "title": {
+      "en": "Spells",
+      "es": "Hechizos"
+    },
+    "summary": {
+      "en": "Take a random copy faceup; never look at the back until an effect flips it.",
+      "es": "Coge una copia al azar boca arriba; no mires el reverso hasta que un efecto lo gire."
+    },
+    "body": {
+      "en": [
+        "When flipped, resolve the back immediately; usually you then discard it and gain another copy of that Spell.",
+        "Attack spells have an attack icon and a damage value."
+      ],
+      "es": [
+        "Al girarlo, resuelve el reverso de inmediato; normalmente lo descartas y ganas otra copia de ese Hechizo.",
+        "Los hechizos de ataque tienen icono de ataque y valor de daño."
+      ]
+    },
+    "related": [
+      "possessions",
+      "attack-action"
+    ]
+  }
+]

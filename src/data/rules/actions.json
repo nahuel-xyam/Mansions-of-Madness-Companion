@@ -1,0 +1,306 @@
+[
+  {
+    "id": "move-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Move Action",
+      "es": "Acción de Movimiento"
+    },
+    "summary": {
+      "en": "Move up to two spaces; can be interrupted to perform another action.",
+      "es": "Moverse hasta dos espacios; se puede interrumpir para hacer otra acción."
+    },
+    "body": {
+      "en": [
+        "Move one space at a time into adjacent spaces, not through walls or impassable borders.",
+        "You may interrupt the move to perform another action, then finish moving.",
+        "Leaving a space with a monster requires an evade check first."
+      ],
+      "es": [
+        "Se avanza de a un espacio hacia espacios adyacentes, nunca a través de paredes ni bordes infranqueables.",
+        "Puedes interrumpir el movimiento para realizar otra acción y luego terminarlo.",
+        "Para salir de un espacio con un monstruo primero hay que hacer una tirada de evasión."
+      ]
+    },
+    "related": [
+      "movement",
+      "evade-check"
+    ]
+  },
+  {
+    "id": "explore-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Explore Action",
+      "es": "Acción de Exploración"
+    },
+    "summary": {
+      "en": "Reveal an adjacent room using an Explore token in the app.",
+      "es": "Revelar una habitación adyacente usando una ficha de Exploración en la aplicación."
+    },
+    "body": {
+      "en": [
+        "You must be in the token's space or in a space adjacent to the door it is on.",
+        "Usually places map tiles and tokens; the app may then let you move into the explored area."
+      ],
+      "es": [
+        "Debes estar en el espacio de la ficha o en un espacio adyacente a la puerta donde está.",
+        "Normalmente coloca módulos y fichas; después la aplicación puede permitirte entrar en la zona explorada."
+      ]
+    },
+    "related": [
+      "action-icon",
+      "sight-token"
+    ]
+  },
+  {
+    "id": "search-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Search Action",
+      "es": "Acción de Búsqueda"
+    },
+    "summary": {
+      "en": "Search your space using a Search token in the app.",
+      "es": "Buscar en tu espacio usando una ficha de Búsqueda en la aplicación."
+    },
+    "body": {
+      "en": [
+        "You must be in the same space as the Search token.",
+        "Usually involves a test and can grant possessions or Clues.",
+        "Search and Interact tokens are two sides of the same token."
+      ],
+      "es": [
+        "Debes estar en el mismo espacio que la ficha de Búsqueda.",
+        "Suele incluir una tirada y puede darte pertenencias o Pistas.",
+        "Las fichas de Búsqueda e Interacción son las dos caras de la misma ficha."
+      ]
+    },
+    "related": [
+      "interact-action",
+      "test"
+    ]
+  },
+  {
+    "id": "interact-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Interact Action",
+      "es": "Acción de Interacción"
+    },
+    "summary": {
+      "en": "Interact with a Person or object (Interact token) in your space.",
+      "es": "Interactuar con un Personaje u objeto (ficha de Interacción) en tu espacio."
+    },
+    "body": {
+      "en": [
+        "You must be in the same space as the Person or Interact token.",
+        "Usually involves a test and can grant possessions or Clues."
+      ],
+      "es": [
+        "Debes estar en el mismo espacio que el Personaje o la ficha de Interacción.",
+        "Suele incluir una tirada y puede darte pertenencias o Pistas."
+      ]
+    },
+    "related": [
+      "search-action",
+      "test"
+    ]
+  },
+  {
+    "id": "trade-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Trade Action",
+      "es": "Acción de Intercambio"
+    },
+    "summary": {
+      "en": "Give, pick up or drop any number of possessions in your space.",
+      "es": "Entregar, recoger o soltar cualquier cantidad de pertenencias en tu espacio."
+    },
+    "body": {
+      "en": [
+        "You and each investigator in your space may give possessions to each other.",
+        "Clues are not possessions and cannot be traded unless an effect allows it."
+      ],
+      "es": [
+        "Tú y cada investigador en tu espacio podéis daros pertenencias entre vosotros.",
+        "Las Pistas no son pertenencias y no se pueden intercambiar salvo que un efecto lo permita."
+      ]
+    },
+    "related": [
+      "possessions",
+      "clues"
+    ]
+  },
+  {
+    "id": "attack-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Attack Action",
+      "es": "Acción de Ataque"
+    },
+    "summary": {
+      "en": "Attack a monster with a weapon, spell or unarmed through the app.",
+      "es": "Atacar a un monstruo con un arma, un hechizo o desarmado a través de la aplicación."
+    },
+    "body": {
+      "en": [
+        "Melee or unarmed: the monster must be in your space. Ranged: any monster within range.",
+        "Select the monster in the monster drawer, press \"Attack\" and pick the attack type.",
+        "Track damage with the + / – buttons; at damage equal to its health the monster is defeated."
+      ],
+      "es": [
+        "Cuerpo a cuerpo o desarmado: el monstruo debe estar en tu espacio. A distancia: cualquier monstruo a tu alcance.",
+        "Selecciona el monstruo en el Cajón de monstruos, pulsa \"Atacar\" y elige el tipo de ataque.",
+        "Anota el daño con los botones + / –; cuando el daño iguala su Vida, el monstruo es derrotado."
+      ]
+    },
+    "related": [
+      "range",
+      "monster",
+      "test"
+    ]
+  },
+  {
+    "id": "push-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Push Action",
+      "es": "Empujar"
+    },
+    "summary": {
+      "en": "Push a monster or investigator in your space into an adjacent space.",
+      "es": "Empujar a un monstruo o investigador de tu espacio hacia un espacio adyacente."
+    },
+    "body": {
+      "en": [
+        "Choose an adjacent space and a monster or investigator in your space.",
+        "An investigator may move willingly; otherwise they test Strength {strength} and the difficulty is their result +1.",
+        "Against a monster, the difficulty is its brawn. Test Strength {strength}.",
+        "On success, the target moves 1 space toward the chosen space, then you may move 1 space too. On failure, forfeit the action."
+      ],
+      "es": [
+        "Elige un espacio adyacente y un monstruo o investigador de tu espacio.",
+        "Un investigador puede moverse voluntariamente; si se resiste, hace una tirada de Fuerza {strength} y la dificultad es su resultado +1.",
+        "Contra un monstruo, la dificultad es su Agresividad. Haz una tirada de Fuerza {strength}.",
+        "Si superas la tirada, el objetivo se mueve 1 espacio hacia el destino y luego tú puedes moverte 1 espacio. Si fallas, renuncias a la acción."
+      ]
+    },
+    "related": [
+      "test",
+      "movement"
+    ]
+  },
+  {
+    "id": "steal-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Steal Action",
+      "es": "Robar"
+    },
+    "summary": {
+      "en": "Take possessions from another investigator with an opposed test.",
+      "es": "Quitar pertenencias a otro investigador con una tirada enfrentada."
+    },
+    "body": {
+      "en": [
+        "Choose another investigator in your space and Strength {strength}, Agility {agility} or Observation {observation}; both test it.",
+        "Take 1 possession for each Success {success} you rolled above their result. If they tie or beat you, forfeit the action."
+      ],
+      "es": [
+        "Elige a otro investigador de tu espacio y Fuerza {strength}, Agilidad {agility} u Observación {observation}; ambos tiráis ese atributo.",
+        "Coges 1 pertenencia por cada Éxito {success} que saques por encima de su resultado. Si empata o te supera, renuncias a la acción."
+      ]
+    },
+    "related": [
+      "test",
+      "possessions"
+    ]
+  },
+  {
+    "id": "set-fire-action",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Set Fire Action",
+      "es": "Prender Fuego"
+    },
+    "summary": {
+      "en": "Place Fire in your space or an adjacent space; needs a Light Source.",
+      "es": "Colocar Fuego en tu espacio o en uno adyacente; requiere una Fuente de luz."
+    },
+    "body": {
+      "en": [
+        "Fire cannot be placed in a space that already contains Fire.",
+        "If there was no Fire on the board, select \"Set Fire\" in the in-game menu."
+      ],
+      "es": [
+        "No se puede colocar Fuego en un espacio que ya tenga Fuego.",
+        "Si no había Fuego en el tablero, selecciona \"Prender fuego\" en el menú de juego."
+      ]
+    },
+    "related": [
+      "fire",
+      "darkness"
+    ]
+  },
+  {
+    "id": "component-actions",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Component Actions",
+      "es": "Acciones de Componente"
+    },
+    "summary": {
+      "en": "Actions granted by cards (\"{action} Action:\" in bold), tokens or possessions in the app.",
+      "es": "Acciones que otorgan cartas (\"{action} Acción:\" en negrita), fichas o pertenencias en la aplicación."
+    },
+    "body": {
+      "en": [
+        "Some possessions are used from the app inventory: select the item and an option with the action icon.",
+        "Options in the app without the action icon do not cost an action."
+      ],
+      "es": [
+        "Algunas pertenencias se usan desde el Inventario de la aplicación: selecciona el objeto y una opción con el icono de acción.",
+        "Las opciones de la aplicación sin icono de acción no cuestan una acción."
+      ]
+    },
+    "related": [
+      "action-icon"
+    ]
+  },
+  {
+    "id": "action-icon",
+    "category": "actions",
+    "expansion": "core",
+    "title": {
+      "en": "Action Icon",
+      "es": "Icono de Acción"
+    },
+    "summary": {
+      "en": "App options marked with it cost one of your actions.",
+      "es": "Las opciones de la aplicación marcadas con él cuestan una de tus acciones."
+    },
+    "body": {
+      "en": [
+        "Any option in the app without the action icon can be selected for free."
+      ],
+      "es": [
+        "Cualquier opción de la aplicación sin el icono de acción se puede elegir gratis."
+      ]
+    },
+    "related": [
+      "component-actions"
+    ]
+  }
+]

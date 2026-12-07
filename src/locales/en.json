@@ -38,6 +38,7 @@
     "cardsDesc": "Items, spells and conditions"
   },
   "categories": {
+    "general": "General",
     "turn": "Round & phases",
     "actions": "Actions",
     "tests": "Tests & dice",
@@ -45,6 +46,7 @@
     "damage": "Damage & Horror",
     "cards": "Cards",
     "board": "Board & features",
+    "app": "The app",
     "faq": "FAQ"
   },
   "monster": {
@@ -115,6 +117,22 @@
       "outdoor": "Outdoor",
       "trapdoor-indoor": "Trapdoor, indoor",
       "trapdoor-outdoor": "Trapdoor, outdoor"
+    },
+    "view": {
+      "label": "Rule view",
+      "summary": "Summary",
+      "detail": "Detailed"
+    },
+    "source": "Source",
+    "page": "p. {{page}}",
+    "sources": {
+      "rr": "Rules Reference",
+      "btt": "Beyond the Threshold rules",
+      "soa": "Streets of Arkham rules",
+      "sot": "Sanctum of Twilight rules",
+      "hj": "Horrific Journeys rules",
+      "pots": "Path of the Serpent rules",
+      "ck": "Conversion Kit rules"
     }
   },
   "scenario": {
