@@ -14,18 +14,126 @@
     "body": {
       "en": [
         "\"Resolve Immediately\" cards are resolved at once (usually then flipped facedown). \"Keep Faceup\" cards apply a constant effect.",
-        "When told to flip cards faceup, pick them at random from your facedown ones.",
-        "When you may discard one, choose a faceup card or a random facedown one; discarded cards are shuffled back into the deck."
+        "When told to flip cards faceup, pick them at random from your facedown ones. You cannot look at the front of facedown cards.",
+        "When you may discard one, choose a faceup card or a random facedown one; discarded cards are shuffled back into the deck.",
+        "Damage ≥ health makes you Wounded; Horror ≥ sanity makes you Insane."
       ],
       "es": [
         "Las cartas \"Resolver inmediatamente\" se resuelven al momento (normalmente se ponen boca abajo después). Las de \"Mantener boca arriba\" tienen un efecto continuo.",
-        "Si debes poner cartas boca arriba, elígelas al azar entre las que tengas boca abajo.",
-        "Si puedes descartar una, elige una boca arriba o una al azar boca abajo; las descartadas se barajan de nuevo en el mazo."
+        "Si debes poner cartas boca arriba, elígelas al azar entre las que tengas boca abajo. No puedes mirar el anverso de las cartas boca abajo.",
+        "Si puedes descartar una, elige una boca arriba o una al azar boca abajo; las descartadas se barajan de nuevo en el mazo.",
+        "Daño ≥ Vida te deja Herido; Horror ≥ Cordura te vuelve Loco."
       ]
     },
     "related": [
       "wounded",
-      "insane"
+      "insane",
+      "health-sanity",
+      "eliminated",
+      "test",
+      "discard",
+      "traits"
+    ],
+    "detail": {
+      "en": [
+        "Many game effects cause investigators to suffer Damage or Horror. When an effect causes an investigator to suffer Damage or Horror, he claims the top card of the Damage deck or Horror deck, respectively.",
+        "All Damage and Horror are claimed faceup unless the effect causing the Damage or Horror specifies otherwise.",
+        "When an effect instructs an investigator to flip one or more Damage or Horror faceup, he selects those cards at random from among all of his facedown Damage or Horror cards.",
+        {
+          "text": "Each Damage or Horror has one of two traits—Resolve Immediately or Keep Faceup.",
+          "items": [
+            "When an investigator claims a Damage or Horror with the Resolve Immediately trait or flips one faceup, he immediately resolves the effects of that card, which typically includes flipping the card facedown.",
+            "A Damage or Horror with the Keep Faceup trait applies a constant effect on the investigator. Each of these cards is kept faceup until an effect causes it to be flipped facedown."
+          ]
+        },
+        "Investigators cannot look at the front of facedown Damage or Horror unless an effect specifically allows it.",
+        {
+          "text": "When an effect allows an investigator to discard a Damage or Horror, he may discard a faceup card of his choice or a random facedown card.",
+          "items": [
+            "When an investigator discards a Damage or Horror, he shuffles it into the Damage deck or the Horror deck, respectively."
+          ]
+        },
+        "The Damage deck and Horror deck are kept facedown. Investigators cannot look at the contents of the Damage deck or Horror deck unless an effect specifically allows it.",
+        "Wounded: If an investigator has suffered Damage—whether faceup or facedown—equal to or exceeding his health, that investigator becomes Wounded. See \"Wounded\".",
+        "Insane: If an investigator has suffered Horror—whether faceup or facedown—equal to or exceeding his sanity, that investigator becomes Insane. See \"Insane\"."
+      ],
+      "es": [
+        "Muchos efectos de juego hacen que los investigadores sufran Daño u Horror. Cuando un efecto hace que un investigador sufra Daño u Horror, este coge la primera carta del mazo de Daño o del mazo de Horror, respectivamente.",
+        "Todo el Daño y el Horror se recibe boca arriba salvo que el efecto que lo causa especifique lo contrario.",
+        "Cuando un efecto indica a un investigador que ponga boca arriba una o más cartas de Daño u Horror, las elige al azar de entre todas sus cartas de Daño u Horror boca abajo.",
+        {
+          "text": "Cada carta de Daño u Horror tiene uno de estos dos rasgos: Resolver inmediatamente o Mantener boca arriba.",
+          "items": [
+            "Cuando un investigador recibe una carta de Daño u Horror con el rasgo Resolver inmediatamente, o pone una boca arriba, resuelve de inmediato los efectos de esa carta, lo que normalmente incluye ponerla boca abajo.",
+            "Una carta de Daño u Horror con el rasgo Mantener boca arriba aplica un efecto continuo sobre el investigador. Cada una de estas cartas se mantiene boca arriba hasta que un efecto hace que se ponga boca abajo."
+          ]
+        },
+        "Los investigadores no pueden mirar el anverso de sus cartas de Daño u Horror boca abajo salvo que un efecto lo permita específicamente.",
+        {
+          "text": "Cuando un efecto permite a un investigador descartar una carta de Daño u Horror, puede descartar una carta boca arriba a su elección o una carta boca abajo al azar.",
+          "items": [
+            "Cuando un investigador descarta una carta de Daño u Horror, la baraja en el mazo de Daño o en el mazo de Horror, respectivamente."
+          ]
+        },
+        "Los mazos de Daño y de Horror se mantienen boca abajo. Los investigadores no pueden mirar el contenido del mazo de Daño ni del mazo de Horror salvo que un efecto lo permita específicamente.",
+        "Herido: Si un investigador ha sufrido Daño (boca arriba o boca abajo) igual o superior a su Vida, ese investigador queda Herido. Consulta \"Herido\".",
+        "Loco: Si un investigador ha sufrido Horror (boca arriba o boca abajo) igual o superior a su Cordura, ese investigador se vuelve Loco. Consulta \"Loco\"."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 7 },
+      { "doc": "rr", "page": 10 }
+    ],
+    "aliases": [
+      { "en": "Horror", "es": "Horror" },
+      { "en": "Damage", "es": "Daño" }
+    ]
+  },
+  {
+    "id": "health-sanity",
+    "category": "damage",
+    "expansion": "core",
+    "title": {
+      "en": "Health & Sanity",
+      "es": "Vida y Cordura"
+    },
+    "summary": {
+      "en": "Fixed values printed on the Investigator card; Damage and Horror never lower them.",
+      "es": "Valores fijos impresos en la carta de Investigador; el Daño y el Horror nunca los reducen."
+    },
+    "body": {
+      "en": [
+        "Compare your total Damage (faceup and facedown) with your health, and your total Horror with your sanity.",
+        "Reaching health in Damage makes you Wounded; reaching sanity in Horror makes you Insane."
+      ],
+      "es": [
+        "Compara tu Daño total (boca arriba y boca abajo) con tu Vida, y tu Horror total con tu Cordura.",
+        "Llegar a tu Vida en Daño te deja Herido; llegar a tu Cordura en Horror te vuelve Loco."
+      ]
+    },
+    "related": [
+      "damage-horror",
+      "wounded",
+      "insane",
+      "investigator"
+    ],
+    "detail": {
+      "en": [
+        "An investigator's health and sanity are printed on his Investigator card.",
+        "Health and sanity are fixed values. An investigator's health and sanity are not reduced when he suffers Damage or Horror."
+      ],
+      "es": [
+        "La Vida y la Cordura de un investigador están impresas en su carta de Investigador.",
+        "La Vida y la Cordura son valores fijos. La Vida y la Cordura de un investigador no se reducen cuando sufre Daño u Horror."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 10 },
+      { "doc": "rr", "page": 15 }
+    ],
+    "aliases": [
+      { "en": "Sanity", "es": "Cordura" },
+      { "en": "Health", "es": "Vida" }
     ]
   },
   {
@@ -43,19 +151,48 @@
     "body": {
       "en": [
         "Count both faceup and facedown Damage.",
-        "While Wounded you cannot perform the move action more than once per round.",
+        "If one effect deals Damage beyond your health, suffer all of it first, then become Wounded and discard facedown Damage.",
+        "While Wounded you cannot perform the move action more than once per round (Wounded card).",
         "If a Wounded investigator reaches their health in Damage again, they are eliminated."
       ],
       "es": [
         "Cuentan las cartas de Daño boca arriba y boca abajo.",
-        "Estando Herido no puedes realizar la acción de movimiento más de una vez por ronda.",
+        "Si un efecto inflige más Daño que tu Vida, sufres todo ese Daño antes de quedar Herido y descartar el Daño boca abajo.",
+        "Estando Herido no puedes realizar la acción de movimiento más de una vez por ronda (carta Herido).",
         "Si un investigador Herido vuelve a acumular tanto Daño como su Vida, queda eliminado."
       ]
     },
     "related": [
       "damage-horror",
+      "health-sanity",
+      "conditions",
       "eliminated",
       "insane"
+    ],
+    "detail": {
+      "en": [
+        "If an investigator has suffered Damage—whether faceup or facedown—equal to or exceeding his health, that investigator becomes Wounded.",
+        {
+          "text": "When an investigator becomes Wounded, he gains a Wounded Condition and discards all of his facedown Damage.",
+          "items": [
+            "If an effect causes an investigator to suffer Damage in excess of his health, he suffers all Damage from that effect before becoming Wounded and discarding his facedown Damage."
+          ]
+        },
+        "When a Wounded investigator has suffered Damage equal to or exceeding his health, that investigator is eliminated."
+      ],
+      "es": [
+        "Si un investigador ha sufrido Daño (boca arriba o boca abajo) igual o superior a su Vida, ese investigador queda Herido.",
+        {
+          "text": "Cuando un investigador queda Herido, adquiere el estado Herido y descarta todas sus cartas de Daño boca abajo.",
+          "items": [
+            "Si un efecto hace que un investigador sufra más Daño que su Vida, sufre todo el Daño de ese efecto antes de quedar Herido y descartar sus cartas de Daño boca abajo."
+          ]
+        },
+        "Cuando un investigador Herido ha sufrido Daño igual o superior a su Vida, ese investigador queda eliminado."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 7 }
     ]
   },
   {
@@ -72,11 +209,13 @@
     },
     "body": {
       "en": [
+        "Count both faceup and facedown Horror; if one effect deals Horror beyond your sanity, suffer all of it first.",
         "You may read the back of your Insane card but must keep it secret; it may change how you win or lose.",
         "Each Insane card needs a minimum number of players (bottom-right of the back); if there are fewer, draw another.",
         "If an Insane investigator reaches their sanity in Horror again, they are eliminated."
       ],
       "es": [
+        "Cuentan las cartas de Horror boca arriba y boca abajo; si un efecto inflige más Horror que tu Cordura, sufres todo ese Horror primero.",
         "Puedes leer el reverso de tu carta Loco, pero debes mantenerlo en secreto; puede cambiar cómo ganas o pierdes.",
         "Cada carta Loco requiere un mínimo de jugadores (abajo a la derecha del reverso); si hay menos, coge otra.",
         "Si un investigador Loco vuelve a acumular tanto Horror como su Cordura, queda eliminado."
@@ -84,9 +223,46 @@
     },
     "related": [
       "damage-horror",
+      "health-sanity",
+      "conditions",
+      "double-sided-cards",
       "eliminated",
       "wounded",
+      "winning-losing",
       "agendas"
+    ],
+    "detail": {
+      "en": [
+        "If an investigator has suffered Horror—whether faceup or facedown—equal to or exceeding his sanity, that investigator becomes Insane.",
+        {
+          "text": "When an investigator becomes Insane, he gains an Insane Condition and discards all of his facedown Horror.",
+          "items": [
+            "If an effect causes an investigator to suffer Horror in excess of his sanity, he suffers all Horror from that effect before becoming Insane and discarding his facedown Horror.",
+            "Each Insane Condition has a required number of players which is indicated on the bottom-right corner on the back of the card. When an investigator gains an Insane Condition, if the number of players is less than the required number of players, he discards that card and gains a different copy of the Insane Condition.",
+            "An investigator cannot reveal the back of his Insane Condition (the side without art) to the other investigators unless an effect specifically allows him to do so.",
+            "An investigator's Insane Condition can alter how that investigator wins or loses the game. In such a case, the investigator may wish to perform one or more of the rarely used actions. See \"Rarely Used Actions\" on page 24."
+          ]
+        },
+        "When an Insane investigator has suffered Horror equal to or exceeding his sanity, that investigator is eliminated.",
+        "The Insane Condition allows an investigator to look at the back of the card, but he cannot reveal the back of the card to the other investigators."
+      ],
+      "es": [
+        "Si un investigador ha sufrido Horror (boca arriba o boca abajo) igual o superior a su Cordura, ese investigador se vuelve Loco.",
+        {
+          "text": "Cuando un investigador se vuelve Loco, adquiere el estado Loco y descarta todas sus cartas de Horror boca abajo.",
+          "items": [
+            "Si un efecto hace que un investigador sufra más Horror que su Cordura, sufre todo el Horror de ese efecto antes de volverse Loco y descartar sus cartas de Horror boca abajo.",
+            "Cada carta de estado Loco requiere un número de jugadores, indicado en la esquina inferior derecha del reverso de la carta. Cuando un investigador adquiere un estado Loco, si el número de jugadores es menor que el requerido, descarta esa carta y adquiere otra copia distinta del estado Loco.",
+            "Un investigador no puede revelar el reverso de su carta de estado Loco (la cara sin ilustración) a los demás investigadores salvo que un efecto se lo permita específicamente.",
+            "La carta de estado Loco de un investigador puede alterar cómo gana o pierde la partida. En tal caso, puede que el investigador quiera realizar una o más de las acciones poco habituales. Consulta \"Acciones poco habituales\" en la página 24."
+          ]
+        },
+        "Cuando un investigador Loco ha sufrido Horror igual o superior a su Cordura, ese investigador queda eliminado.",
+        "La carta de estado Loco permite a un investigador mirar su reverso, pero no puede revelar el reverso de la carta a los demás investigadores."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 7 }
     ]
   },
   {
@@ -98,23 +274,55 @@
       "es": "Eliminado"
     },
     "summary": {
-      "en": "Drop all possessions and remove your figure; the rest have until the end of the next investigator phase.",
-      "es": "Sueltas todas tus pertenencias y retiras tu miniatura; el resto tiene hasta el final de la siguiente fase de los Investigadores."
+      "en": "Drop all possessions and remove your figure; the rest lose at the end of the next investigator phase.",
+      "es": "Sueltas todas tus pertenencias y retiras tu miniatura; el resto pierde al final de la siguiente fase de los Investigadores."
     },
     "body": {
       "en": [
-        "If the investigation is not complete by then, select \"Investigator Eliminated\" in the in-game menu: everyone loses.",
-        "If all investigators are eliminated, the game ends immediately."
+        "An eliminated investigator takes no turns and does not win, unless an effect says otherwise.",
+        "If the investigation is not complete by the end of the next investigator phase, select \"Investigator Eliminated\" in the in-game menu: everyone loses.",
+        "If all investigators are eliminated, the game ends immediately and everyone loses."
       ],
       "es": [
-        "Si para entonces no se completó la investigación, seleccionad \"Investigador eliminado\" en el menú de juego: todos pierden.",
-        "Si todos los investigadores son eliminados, la partida termina de inmediato."
+        "Un investigador eliminado no juega turnos ni gana, salvo que un efecto diga lo contrario.",
+        "Si al final de la siguiente fase de los Investigadores no se ha completado la investigación, seleccionad \"Investigador eliminado\" en el menú de juego: todos pierden.",
+        "Si todos los investigadores son eliminados, la partida termina de inmediato y todos pierden."
       ]
     },
     "related": [
       "wounded",
       "insane",
+      "damage-horror",
+      "possessions",
+      "in-game-menu",
       "winning-losing"
+    ],
+    "detail": {
+      "en": [
+        "When an investigator is eliminated, he drops all of his possessions in his space, then he removes his figure from the board.",
+        "An eliminated investigator does not take a turn or perform actions during the investigator phase.",
+        "An eliminated investigator does not win the game when the investigation is complete unless an effect states otherwise.",
+        {
+          "text": "When an investigator is eliminated, the remaining investigators lose the game at the end of the next investigator phase.",
+          "items": [
+            "If all investigators are eliminated, the game ends immediately, and all investigators lose the game."
+          ]
+        }
+      ],
+      "es": [
+        "Cuando un investigador es eliminado, suelta todas sus pertenencias en su espacio y después retira su miniatura del tablero.",
+        "Un investigador eliminado no juega turno ni realiza acciones durante la fase de los Investigadores.",
+        "Un investigador eliminado no gana la partida cuando se completa la investigación salvo que un efecto indique lo contrario.",
+        {
+          "text": "Cuando un investigador es eliminado, los investigadores restantes pierden la partida al final de la siguiente fase de los Investigadores.",
+          "items": [
+            "Si todos los investigadores son eliminados, la partida termina de inmediato y todos los investigadores pierden la partida."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 8 }
     ]
   }
 ]

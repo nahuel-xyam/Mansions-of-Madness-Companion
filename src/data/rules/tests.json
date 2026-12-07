@@ -16,19 +16,157 @@
         "Dice pool = printed attribute, plus or minus the test modifier and other effects. Minimum 1 die.",
         "After rolling, reroll or convert results (e.g., spend Clues to turn Investigations {investigation} into Successes {success}).",
         "Your result is the number of Successes {success}. A number after a semicolon is the difficulty you need.",
-        "\"Negates\": each Success {success} prevents 1 Damage or 1 Horror."
+        "\"Negates\": each Success {success} prevents 1 Damage or 1 Horror, your choice.",
+        "\"If you pass\" / \"if you fail\" only covers that sentence; what follows the period happens either way."
       ],
       "es": [
         "Reserva de dados = atributo impreso, más o menos el modificador y otros efectos. Mínimo 1 dado.",
         "Tras tirar, puedes repetir o convertir resultados (por ejemplo, gastar Pistas para convertir Investigaciones {investigation} en Éxitos {success}).",
         "Tu resultado es la cantidad de Éxitos {success}. Un número tras un punto y coma es la dificultad necesaria.",
-        "\"Anula\": cada Éxito {success} evita 1 de Daño o 1 de Horror."
+        "\"Anula\": cada Éxito {success} evita 1 de Daño o 1 de Horror, a tu elección.",
+        "\"Si superas\" / \"si fallas\" solo afecta a esa frase; lo que va tras el punto ocurre en cualquier caso."
       ]
     },
     "related": [
       "dice",
       "clues",
+      "skills",
+      "damage-horror",
+      "darkness",
+      "app",
       "improvements"
+    ],
+    "detail": {
+      "en": [
+        "Skill icons can appear embedded in parentheses following a short narrative. This is a test declaration; it indicates that the investigator must test the specified skill. When an investigator resolves a test, he performs the following steps:",
+        {
+          "text": "1. Determine Dice Pool: The investigator determines the number of dice he will roll. This number is his dice pool.",
+          "items": [
+            "He starts with the printed value of the skill being tested.",
+            "He adds or subtracts the test modifier. A test modifier is a number that follows the skill icon in the effect's text preceded by a plus sign (+) or a minus sign (–).",
+            "He adds or subtracts all dice as specified by other effects such as Items or Conditions."
+          ]
+        },
+        {
+          "text": "2. Roll Dice: He rolls a number of dice equal to his dice pool.",
+          "items": [
+            "If his dice pool is less than one, he rolls one die instead.",
+            "If his dice pool is greater than the number of dice available, he rolls as many dice as possible, records the results, and rolls the dice again until he has rolled dice equal to his dice pool."
+          ]
+        },
+        "3. Reroll & Convert Dice: He may use any effects that allow him to reroll dice or convert die results, including spending Clues to convert investigation results ({investigation}) to success results ({success}).",
+        {
+          "text": "4. Determine Result: The total number of {success} rolled is his test result. The consequences of passing or failing the test are determined by the effect that declared the test.",
+          "items": [
+            "A test declaration may include a number separated from the skill icon by a semicolon. This is the test difficulty. The test difficulty indicates the test result required to pass the test. If the test result is less than the test difficulty, the investigator fails the test.",
+            "A test declaration that includes the word \"negates\" following the skill icon indicates that the test prevents Damage or Horror. For each {success} rolled, the investigator prevents one Damage or one Horror."
+          ]
+        },
+        "Effects that are dependent on a test are preceded by \"if you pass\" or \"if you fail.\" Any effect in that sentence occurs only if the investigator passes or fails the test, respectively. Any effect after the period or part of a new paragraph is independent from previous effects.",
+        {
+          "text": "Negates: A test declaration that includes the word \"negates\" following the skill icon indicates that the test prevents Damage or Horror.",
+          "items": [
+            "For each success result ({success}) rolled, the investigator prevents one Damage or one Horror, his choice."
+          ]
+        }
+      ],
+      "es": [
+        "Los iconos de atributo pueden aparecer entre paréntesis tras un breve texto narrativo. Esto es una declaración de tirada: indica que el investigador debe hacer una tirada del atributo especificado. Cuando un investigador resuelve una tirada, sigue estos pasos:",
+        {
+          "text": "1. Determinar la reserva de dados: El investigador determina cuántos dados va a lanzar. Esta cantidad es su reserva de dados.",
+          "items": [
+            "Empieza con el valor impreso del atributo del que hace la tirada.",
+            "Suma o resta el modificador de la tirada. Un modificador de la tirada es un número que sigue al icono del atributo en el texto del efecto, precedido de un signo más (+) o menos (–).",
+            "Suma o resta todos los dados que indiquen otros efectos, como Objetos o Estados."
+          ]
+        },
+        {
+          "text": "2. Lanzar los dados: Lanza tantos dados como su reserva de dados.",
+          "items": [
+            "Si su reserva de dados es inferior a uno, lanza un dado.",
+            "Si su reserva de dados es mayor que la cantidad de dados disponibles, lanza todos los que pueda, anota los resultados y vuelve a lanzar hasta haber lanzado tantos dados como su reserva de dados."
+          ]
+        },
+        "3. Repetir y convertir dados: Puede usar cualquier efecto que le permita repetir dados o convertir resultados, incluido gastar Pistas para convertir resultados de Investigación ({investigation}) en resultados de Éxito ({success}).",
+        {
+          "text": "4. Determinar el resultado: La cantidad total de {success} obtenidos es el resultado de su tirada. Las consecuencias de superar o fallar la tirada las determina el efecto que la declaró.",
+          "items": [
+            "Una declaración de tirada puede incluir un número separado del icono del atributo por un punto y coma. Es la dificultad de la tirada, e indica el resultado necesario para superarla. Si el resultado de la tirada es inferior a la dificultad, el investigador falla la tirada.",
+            "Una declaración de tirada que incluye la palabra \"anula\" tras el icono del atributo indica que la tirada evita Daño u Horror. Por cada {success} obtenido, el investigador evita 1 de Daño o 1 de Horror."
+          ]
+        },
+        "Los efectos que dependen de una tirada van precedidos de \"si superas\" o \"si fallas\". Cualquier efecto de esa frase ocurre solo si el investigador supera o falla la tirada, respectivamente. Cualquier efecto tras el punto, o en un párrafo nuevo, es independiente de los efectos anteriores.",
+        {
+          "text": "Anula: Una declaración de tirada que incluye la palabra \"anula\" tras el icono del atributo indica que la tirada evita Daño u Horror.",
+          "items": [
+            "Por cada resultado de Éxito ({success}) obtenido, el investigador evita 1 de Daño o 1 de Horror, a su elección."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 18 },
+      { "doc": "rr", "page": 13 }
+    ],
+    "aliases": [
+      { "en": "Negates", "es": "Anula" },
+      { "en": "Test", "es": "Tirada" }
+    ]
+  },
+  {
+    "id": "skills",
+    "category": "tests",
+    "expansion": "core",
+    "title": {
+      "en": "Skills (Attributes)",
+      "es": "Atributos"
+    },
+    "summary": {
+      "en": "Six skills, each worth 2 to 5: the number of dice you roll when testing it.",
+      "es": "Seis atributos, cada uno de 2 a 5: los dados que lanzas al hacer una tirada de él."
+    },
+    "body": {
+      "en": [
+        "Strength {strength}: Heavy Weapons, resisting physical Damage. Agility {agility}: Bladed Weapons, Firearms, evading monsters.",
+        "Observation {observation}: searching, picking locks. Lore {lore}: casting Spells, collating information.",
+        "Influence {influence}: dealing with people. Will {will}: resisting Horror."
+      ],
+      "es": [
+        "Fuerza {strength}: Armas pesadas, resistir Daño físico. Agilidad {agility}: Armas de filo, Armas de fuego, evitar monstruos.",
+        "Observación {observation}: buscar, forzar cerraduras. Saber {lore}: lanzar Hechizos, cotejar información.",
+        "Influencia {influence}: tratar con personas. Voluntad {will}: resistir el Horror."
+      ]
+    },
+    "related": [
+      "test",
+      "investigator",
+      "puzzle",
+      "improvements"
+    ],
+    "detail": {
+      "en": [
+        "Investigators have six unique skills that represent their strengths, weaknesses, and talents. The six skills are as follows:",
+        "Strength ({strength}) represents an investigator's physical prowess and endurance. An investigator with high {strength} is well suited to making attacks with a Heavy Weapon and is less likely to suffer Damage from physical trauma.",
+        "Agility ({agility}) represents an investigator's physical speed and coordination. An investigator with high {agility} is well suited to making attacks with a Bladed Weapon or Firearm and is more likely to evade monsters.",
+        "Observation ({observation}) represents an investigator's attention to detail and spacial awareness. An investigator with high {observation} is well suited to searching for information and picking locks.",
+        "Lore ({lore}) represents an investigator's academic and arcane knowledge. An investigator with high {lore} is well suited to casting Spells and collating large amounts of information.",
+        "Influence ({influence}) represents an investigator's charisma and social acumen. An investigator with high {influence} is well suited to interacting with people.",
+        "Will ({will}) represents an investigator's discipline and moxie. An investigator with high {will} is less likely to suffer Horror from mental and social trauma.",
+        "A skill's value—a number ranging from two to five—indicates the number of dice the investigator rolls when testing that skill."
+      ],
+      "es": [
+        "Los investigadores tienen seis atributos distintos que representan sus puntos fuertes, sus debilidades y sus talentos. Los seis atributos son los siguientes:",
+        "Fuerza ({strength}) representa la destreza física y la resistencia del investigador. Un investigador con mucha {strength} es idóneo para atacar con un Arma pesada y tiene menos probabilidades de sufrir Daño por traumatismos físicos.",
+        "Agilidad ({agility}) representa la velocidad física y la coordinación del investigador. Un investigador con mucha {agility} es idóneo para atacar con un Arma de filo o un Arma de fuego y tiene más probabilidades de evitar a los monstruos.",
+        "Observación ({observation}) representa la atención al detalle y la percepción espacial del investigador. Un investigador con mucha {observation} es idóneo para buscar información y forzar cerraduras.",
+        "Saber ({lore}) representa los conocimientos académicos y arcanos del investigador. Un investigador con mucho {lore} es idóneo para lanzar Hechizos y cotejar grandes cantidades de información.",
+        "Influencia ({influence}) representa el carisma y la habilidad social del investigador. Un investigador con mucha {influence} es idóneo para interactuar con personas.",
+        "Voluntad ({will}) representa la disciplina y el coraje del investigador. Un investigador con mucha {will} tiene menos probabilidades de sufrir Horror por traumas mentales y sociales.",
+        "El valor de un atributo (un número entre dos y cinco) indica cuántos dados lanza el investigador al hacer una tirada de ese atributo."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 16 }
     ]
   },
   {
@@ -56,6 +194,19 @@
     "related": [
       "test",
       "clues"
+    ],
+    "detail": {
+      "en": [
+        "Investigators use dice to resolve tests and some other effects.",
+        "Mansions of Madness dice have eight sides in total. Three sides are success results ({success}), two sides are investigation results ({investigation}), and the remaining three sides are blank results (no icon)."
+      ],
+      "es": [
+        "Los investigadores usan los dados para resolver tiradas y algunos otros efectos.",
+        "Los dados de Las Mansiones de la Locura tienen ocho caras en total. Tres caras son resultados de Éxito ({success}), dos son resultados de Investigación ({investigation}) y las tres restantes son resultados en blanco (sin icono)."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 8 }
     ]
   },
   {
@@ -72,16 +223,14 @@
     },
     "body": {
       "en": [
-        "When you gain a Clue, take the token and place it in your play area.",
-        "Clues are not possessions: they cannot be dropped or traded unless an effect allows it.",
+        "When you gain a Clue, place the token in your play area. Clues are not possessions: they cannot be dropped or traded unless an effect allows it.",
         "While resolving a test, you may discard any number of Clues to convert the same number of Investigations {investigation} into Successes {success}.",
         "While attempting a puzzle, you may discard any number of Clues to perform the same number of additional puzzle steps.",
         "Discarded Clues go back to the Clue pool.",
         "You cannot spend Clues while in Darkness (unless the Darkness is ignored)."
       ],
       "es": [
-        "Cuando ganas una Pista, coges la ficha y la colocas en tu zona de juego.",
-        "Las Pistas no son pertenencias: no se pueden soltar ni intercambiar salvo que un efecto lo permita.",
+        "Cuando ganas una Pista, colocas la ficha en tu zona de juego. Las Pistas no son pertenencias: no se pueden soltar ni intercambiar salvo que un efecto lo permita.",
         "Al resolver una tirada, puedes descartar cualquier cantidad de Pistas para convertir la misma cantidad de Investigaciones {investigation} en Éxitos {success}.",
         "Al intentar un rompecabezas, puedes descartar cualquier cantidad de Pistas para realizar la misma cantidad de pasos adicionales.",
         "Las Pistas descartadas vuelven a la reserva de Pistas.",
@@ -92,7 +241,32 @@
       "test",
       "puzzle",
       "darkness",
-      "dice"
+      "dice",
+      "spend"
+    ],
+    "detail": {
+      "en": [
+        "Various game effects cause investigators to gain Clues.",
+        "When an investigator gains a Clue, he claims the token, placing it in his play area.",
+        "Clues are not possessions. Clues cannot be dropped or traded unless an effect specifically allows it.",
+        "An investigator may discard any number of Clues to convert an equal number of investigation results ({investigation}) to success results ({success}) while resolving a test.",
+        "An investigator may discard any number of Clues to perform an equal number of additional puzzle steps while attempting a puzzle.",
+        "When an investigator discards a Clue, he returns it to the Clue pool."
+      ],
+      "es": [
+        "Diversos efectos de juego hacen que los investigadores ganen Pistas.",
+        "Cuando un investigador gana una Pista, coge la ficha y la coloca en su zona de juego.",
+        "Las Pistas no son pertenencias. No se pueden soltar ni intercambiar salvo que un efecto lo permita específicamente.",
+        "Un investigador puede descartar cualquier cantidad de Pistas para convertir la misma cantidad de resultados de Investigación ({investigation}) en resultados de Éxito ({success}) mientras resuelve una tirada.",
+        "Un investigador puede descartar cualquier cantidad de Pistas para realizar la misma cantidad de pasos de rompecabezas adicionales mientras intenta resolver un rompecabezas.",
+        "Cuando un investigador descarta una Pista, la devuelve a la reserva de Pistas."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 5 }
+    ],
+    "aliases": [
+      { "en": "Clue", "es": "Pista" }
     ]
   },
   {
@@ -112,21 +286,294 @@
         "Slide: swap two adjacent pieces to rebuild the image.",
         "Lock: slide pieces along their orientation until the goal piece exits on the right.",
         "Code: guess the code; Success {success} = right piece in the right place, Investigation {investigation} = right piece in the wrong place.",
-        "Progress is saved when you close an unsolved puzzle. Other investigators can give advice."
+        "The app detects when the puzzle is solved. If not, press \"Close\": your progress is saved. Other investigators can give advice."
       ],
       "es": [
         "Mosaico: intercambia dos piezas adyacentes para reconstruir la imagen.",
         "Mecanismo: desliza piezas en su orientación hasta que la pieza objetivo salga por la derecha.",
         "Código: adivina el código; Éxito {success} = pieza correcta en su sitio, Investigación {investigation} = pieza correcta en otro sitio.",
-        "El progreso se guarda al cerrar un rompecabezas sin resolver. Los demás investigadores pueden aconsejar."
+        "La aplicación detecta cuándo se resuelve. Si no lo has resuelto, pulsa \"Cerrar\": tu progreso se guarda. Los demás investigadores pueden aconsejar."
       ]
     },
     "related": [
       "clues",
+      "skills",
       "darkness",
+      "app",
+      "slide-puzzle",
+      "lock-puzzle",
+      "code-puzzle",
       "tower-puzzle",
       "line-puzzle",
       "ring-puzzle"
+    ],
+    "detail": {
+      "en": [
+        "Some effects in the app allow an investigator to attempt a puzzle; each such effect indicates the skill the investigator uses to attempt the puzzle. When an investigator attempts a puzzle, he performs the following steps:",
+        {
+          "text": "1. Determine Puzzle Steps: The investigator determines the maximum number of puzzle steps he is allowed to perform, which is equal to the printed value of the indicated skill.",
+          "items": [
+            "Some effects allow the investigator to perform additional puzzle actions."
+          ]
+        },
+        {
+          "text": "2. Perform Puzzle Steps: The investigator performs a number of puzzle steps up to the maximum number of puzzle steps he is allowed.",
+          "items": [
+            "He may spend any number of Clues to perform an equal number of additional puzzle steps."
+          ]
+        },
+        {
+          "text": "3. Determine Result: The consequences of solving or not solving the puzzle are determined by the effect that prompted the puzzle.",
+          "items": [
+            "The app will automatically detect when the puzzle is solved.",
+            "If the puzzle has not been solved, the investigator presses \"Close,\" which ends his attempt.",
+            "All progress made will be saved by the app."
+          ]
+        },
+        "Multiple types of puzzles exist each with their own rules, including what types of puzzle steps an investigator can perform.",
+        {
+          "text": "Puzzle Step: A puzzle step is a single unit of progress toward solving a puzzle.",
+          "items": [
+            "The types of puzzle steps an investigator can perform are defined by the type of puzzle he is resolving.",
+            "When an investigator attempts a puzzle, the number of puzzle steps he has performed are recorded by the app."
+          ]
+        }
+      ],
+      "es": [
+        "Algunos efectos de la aplicación permiten a un investigador intentar resolver un rompecabezas; cada uno de esos efectos indica el atributo que usa el investigador para intentarlo. Cuando un investigador intenta resolver un rompecabezas, sigue estos pasos:",
+        {
+          "text": "1. Determinar los pasos de rompecabezas: El investigador determina la cantidad máxima de pasos de rompecabezas que puede realizar, que es igual al valor impreso del atributo indicado.",
+          "items": [
+            "Algunos efectos permiten al investigador realizar acciones de rompecabezas adicionales."
+          ]
+        },
+        {
+          "text": "2. Realizar los pasos de rompecabezas: El investigador realiza una cantidad de pasos de rompecabezas que no supere el máximo que tiene permitido.",
+          "items": [
+            "Puede gastar cualquier cantidad de Pistas para realizar la misma cantidad de pasos de rompecabezas adicionales."
+          ]
+        },
+        {
+          "text": "3. Determinar el resultado: Las consecuencias de resolver o no el rompecabezas las determina el efecto que lo provocó.",
+          "items": [
+            "La aplicación detecta automáticamente cuándo se ha resuelto el rompecabezas.",
+            "Si no se ha resuelto, el investigador pulsa \"Cerrar\", lo que pone fin a su intento.",
+            "La aplicación guarda todo el progreso realizado."
+          ]
+        },
+        "Existen varios tipos de rompecabezas, cada uno con sus propias reglas, incluidos los tipos de pasos de rompecabezas que puede realizar un investigador.",
+        {
+          "text": "Paso de rompecabezas: Un paso de rompecabezas es una unidad de progreso hacia la resolución de un rompecabezas.",
+          "items": [
+            "Los tipos de pasos de rompecabezas que puede realizar un investigador los define el tipo de rompecabezas que está resolviendo.",
+            "Cuando un investigador intenta resolver un rompecabezas, la aplicación registra la cantidad de pasos de rompecabezas que ha realizado."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 15 }
+    ],
+    "aliases": [
+      { "en": "Puzzle Step", "es": "Paso de rompecabezas" }
+    ]
+  },
+  {
+    "id": "slide-puzzle",
+    "category": "tests",
+    "expansion": "core",
+    "title": {
+      "en": "Slide Puzzle",
+      "es": "Rompecabezas de mosaico"
+    },
+    "summary": {
+      "en": "Rebuild an image split into 6 or more shuffled pieces by swapping adjacent pieces.",
+      "es": "Reconstruye una imagen dividida en 6 o más piezas mezcladas intercambiando piezas adyacentes."
+    },
+    "body": {
+      "en": [
+        "Each puzzle step: drag a piece onto an adjacent one to swap them.",
+        "Pieces are adjacent only if they share an edge (not diagonally).",
+        "Solved when every piece is in place and the image is complete."
+      ],
+      "es": [
+        "Cada paso de rompecabezas: arrastra una pieza sobre otra adyacente para intercambiarlas.",
+        "Las piezas son adyacentes solo si comparten un lado (no en diagonal).",
+        "Se resuelve cuando todas las piezas están en su sitio y la imagen está completa."
+      ]
+    },
+    "related": [
+      "puzzle",
+      "clues"
+    ],
+    "detail": {
+      "en": [
+        "A slide puzzle is a type of puzzle in which an investigator attempts to assemble an image that has been split into six or more pieces.",
+        "The pieces of a slide puzzle are displayed in a grid and randomized.",
+        {
+          "text": "As a puzzle step, an investigator can swap any two adjacent pieces by dragging one of them over the other.",
+          "items": [
+            "Two pieces are adjacent if they share an edge."
+          ]
+        },
+        "The puzzle is solved when all pieces of the puzzle are in the correct position and the puzzle's image is properly displayed."
+      ],
+      "es": [
+        "Un rompecabezas de mosaico es un tipo de rompecabezas en el que un investigador intenta recomponer una imagen dividida en seis o más piezas.",
+        "Las piezas de un rompecabezas de mosaico se muestran en una cuadrícula y en orden aleatorio.",
+        {
+          "text": "Como paso de rompecabezas, un investigador puede intercambiar dos piezas adyacentes cualesquiera arrastrando una de ellas sobre la otra.",
+          "items": [
+            "Dos piezas son adyacentes si comparten un lado."
+          ]
+        },
+        "El rompecabezas se resuelve cuando todas sus piezas están en la posición correcta y su imagen se muestra correctamente."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 17 }
+    ]
+  },
+  {
+    "id": "lock-puzzle",
+    "category": "tests",
+    "expansion": "core",
+    "title": {
+      "en": "Lock Puzzle",
+      "es": "Rompecabezas de mecanismo"
+    },
+    "summary": {
+      "en": "Slide pieces around a grid until the goal piece can be moved out on the right.",
+      "es": "Desliza piezas por una cuadrícula hasta poder sacar la pieza objetivo por la derecha."
+    },
+    "body": {
+      "en": [
+        "Pieces are 2 or 3 squares long and either vertical or horizontal; the goal piece looks different.",
+        "Each puzzle step: drag one piece, only along its orientation.",
+        "Pieces cannot overlap or pass through each other.",
+        "Solved when the goal piece reaches the far right side of the grid."
+      ],
+      "es": [
+        "Las piezas miden 2 o 3 casillas de largo y son verticales u horizontales; la pieza objetivo es distinta a las demás.",
+        "Cada paso de rompecabezas: arrastra una pieza, solo en su orientación.",
+        "Las piezas no pueden solaparse ni atravesarse.",
+        "Se resuelve cuando la pieza objetivo llega al extremo derecho de la cuadrícula."
+      ]
+    },
+    "related": [
+      "puzzle",
+      "clues"
+    ],
+    "detail": {
+      "en": [
+        "A lock puzzle is a type of puzzle in which an investigator attempts to maneuver pieces in a grid to allow a goal piece to be removed.",
+        {
+          "text": "Each piece in a lock puzzle has two attributes—length, either two or three times its width; and orientation, vertical or horizontal.",
+          "items": [
+            "The goal piece is visually distinct from the other pieces."
+          ]
+        },
+        {
+          "text": "As a puzzle step, an investigator can move any piece by dragging it.",
+          "items": [
+            "A piece can be moved only in the direction of its orientation—vertically or horizontally.",
+            "No two pieces can occupy the same space of the grid, and a piece cannot be moved through other pieces."
+          ]
+        },
+        "The puzzle is solved when the goal piece is moved to the far right side of the grid."
+      ],
+      "es": [
+        "Un rompecabezas de mecanismo es un tipo de rompecabezas en el que un investigador intenta mover piezas por una cuadrícula para poder sacar una pieza objetivo.",
+        {
+          "text": "Cada pieza de un rompecabezas de mecanismo tiene dos características: longitud, dos o tres veces su anchura; y orientación, vertical u horizontal.",
+          "items": [
+            "La pieza objetivo se distingue visualmente de las demás piezas."
+          ]
+        },
+        {
+          "text": "Como paso de rompecabezas, un investigador puede mover cualquier pieza arrastrándola.",
+          "items": [
+            "Una pieza solo puede moverse en la dirección de su orientación: en vertical o en horizontal.",
+            "Dos piezas no pueden ocupar la misma casilla de la cuadrícula, y una pieza no puede moverse a través de otras piezas."
+          ]
+        },
+        "El rompecabezas se resuelve cuando la pieza objetivo se mueve al extremo derecho de la cuadrícula."
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 12 }
+    ]
+  },
+  {
+    "id": "code-puzzle",
+    "category": "tests",
+    "expansion": "core",
+    "title": {
+      "en": "Code Puzzle",
+      "es": "Rompecabezas de código"
+    },
+    "summary": {
+      "en": "Guess a code of 3 or more numbers or runes; each wrong guess gives feedback with {success} and {investigation}.",
+      "es": "Adivina un código de 3 o más números o runas; cada intento fallido da pistas con {success} e {investigation}."
+    },
+    "body": {
+      "en": [
+        "The possible pieces are shown at the top of the screen; each can appear any number of times in the code.",
+        "Each puzzle step: drag one piece into each bracket and press \"Guess\".",
+        "Each Success {success} = one piece correct and in the right position.",
+        "Each Investigation {investigation} = one correct piece in the wrong position."
+      ],
+      "es": [
+        "Las piezas posibles se muestran en la parte superior de la pantalla; cada una puede aparecer cualquier número de veces en el código.",
+        "Cada paso de rompecabezas: arrastra una pieza a cada hueco y pulsa \"Adivinar\".",
+        "Cada Éxito {success} = una pieza correcta y en su posición.",
+        "Cada Investigación {investigation} = una pieza correcta en otra posición."
+      ]
+    },
+    "related": [
+      "puzzle",
+      "clues"
+    ],
+    "detail": {
+      "en": [
+        "A code puzzle is a type of puzzle in which an investigator attempts to determine a code made of three or more numbers or runes called pieces.",
+        {
+          "text": "Each code puzzle has two attributes—length, the number of pieces in the code; and variance, the number of unique pieces the code can use.",
+          "items": [
+            "The unique pieces that can make up the code are displayed at the top of the screen. Each piece can be used any number of times in the code."
+          ]
+        },
+        "As a puzzle step, an investigator can guess the code. He does so by dragging one piece into each of the current guess brackets and selecting \"Guess.\"",
+        "If the guess is correct, the puzzle is solved.",
+        {
+          "text": "If the guess is incorrect, the investigator will receive information about his guess. The app will mark each incorrect guess with a number of success results ({success}) and investigation results ({investigation}).",
+          "items": [
+            "Each {success} indicates a single piece of the guess is the correct piece and is correctly positioned within the code.",
+            "Each {investigation} indicates that the guess contains a single correct piece, but that piece is not in the correct position."
+          ]
+        }
+      ],
+      "es": [
+        "Un rompecabezas de código es un tipo de rompecabezas en el que un investigador intenta averiguar un código formado por tres o más números o runas, llamados piezas.",
+        {
+          "text": "Cada rompecabezas de código tiene dos características: longitud, la cantidad de piezas del código; y variedad, la cantidad de piezas distintas que puede usar el código.",
+          "items": [
+            "Las piezas distintas que pueden formar el código se muestran en la parte superior de la pantalla. Cada pieza puede usarse cualquier número de veces en el código."
+          ]
+        },
+        "Como paso de rompecabezas, un investigador puede intentar adivinar el código. Para ello arrastra una pieza a cada uno de los huecos del intento actual y selecciona \"Adivinar\".",
+        "Si el intento es correcto, el rompecabezas queda resuelto.",
+        {
+          "text": "Si el intento es incorrecto, el investigador recibe información sobre él. La aplicación marca cada intento incorrecto con una cantidad de resultados de Éxito ({success}) y de Investigación ({investigation}).",
+          "items": [
+            "Cada {success} indica que una pieza del intento es correcta y está en la posición correcta dentro del código.",
+            "Cada {investigation} indica que el intento contiene una pieza correcta, pero que no está en la posición correcta."
+          ]
+        }
+      ]
+    },
+    "sources": [
+      { "doc": "rr", "page": 6 }
     ]
   }
 ]
