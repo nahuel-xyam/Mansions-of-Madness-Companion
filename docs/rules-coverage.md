@@ -80,6 +80,7 @@ Each topic of the *Rules Reference* (RR) and the app rule that covers it, by id.
 | Puzzle | 15 | puzzle |
 | Puzzle Step | 15 | puzzle |
 | Random | 15 | random |
+| Remove From the Board | 15 | board |
 | Range | 15 | range |
 | Room | 15 | room |
 | Round | 15 | round |
